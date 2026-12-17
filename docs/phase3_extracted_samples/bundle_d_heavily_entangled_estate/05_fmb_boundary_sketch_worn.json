@@ -1,0 +1,37 @@
+{
+  "source_file": "05_fmb_boundary_sketch_worn.png",
+  "document_type": "FMB_SKETCH",
+  "language_detected": [
+    "ta",
+    "en"
+  ],
+  "extracted_fields": {
+    "document_number": null,
+    "registration_date": null,
+    "sro_name": null,
+    "patta_number": null,
+    "survey_numbers": [
+      "108/3A"
+    ],
+    "old_survey_numbers": [],
+    "resurvey_numbers": [
+      "108/3A"
+    ],
+    "extent": {
+      "raw_text": "2.14 ஏக்கர்",
+      "acres": 2.14,
+      "hectares": 0.866
+    },
+    "parties": [],
+    "boundaries_nsew": {
+      "north": "௪.எண் 109/1 (பாசன வாய்க்கால் / Irrigation Canal)",
+      "south": "ஊராட்டி வண்டிப் பாதை (Panchayat Cart Track)",
+      "east": null,
+      "west": null
+    },
+    "encumbrance_entries": [],
+    "handwritten_margin_notes": []
+  },
+  "anomalies_observed": [],
+  "extraction_confidence": 0.657
+}

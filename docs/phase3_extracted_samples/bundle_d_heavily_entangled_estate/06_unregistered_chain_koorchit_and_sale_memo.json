@@ -1,0 +1,69 @@
+[
+  {
+    "source_file": "06_unregistered_chain_koorchit_and_sale_memo.png",
+    "document_type": "FAMILY_KOORCHIT",
+    "language_detected": [
+      "ta",
+      "en"
+    ],
+    "extracted_fields": {
+      "document_number": null,
+      "registration_date": "14-04-2010",
+      "sro_name": null,
+      "patta_number": null,
+      "survey_numbers": [],
+      "old_survey_numbers": [],
+      "resurvey_numbers": [],
+      "extent": {
+        "raw_text": "1.07 ஏக்கர்",
+        "acres": 1.07,
+        "hectares": 0.433
+      },
+      "parties": [],
+      "boundaries_nsew": null,
+      "encumbrance_entries": [],
+      "handwritten_margin_notes": []
+    },
+    "anomalies_observed": [
+      "Recorded owner / pattadar reported deceased"
+    ],
+    "extraction_confidence": 0.689
+  },
+  {
+    "source_file": "06_unregistered_chain_koorchit_and_sale_memo.png",
+    "document_type": "PRIVATE_SALE_MEMO",
+    "language_detected": [
+      "ta",
+      "en"
+    ],
+    "extracted_fields": {
+      "document_number": null,
+      "registration_date": "22-06-2017",
+      "sro_name": null,
+      "patta_number": null,
+      "survey_numbers": [
+        "108/3A"
+      ],
+      "old_survey_numbers": [],
+      "resurvey_numbers": [],
+      "extent": {
+        "raw_text": "0.45 ஏக்கர்",
+        "acres": 0.45,
+        "hectares": 0.182
+      },
+      "parties": [
+        {
+          "role": "BUYER",
+          "name": "ஆர். கார்த்திகேயன்",
+          "father_or_spouse_name": null,
+          "status_note": null
+        }
+      ],
+      "boundaries_nsew": null,
+      "encumbrance_entries": [],
+      "handwritten_margin_notes": []
+    },
+    "anomalies_observed": [],
+    "extraction_confidence": 0.829
+  }
+]

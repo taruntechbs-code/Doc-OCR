@@ -1,0 +1,209 @@
+{
+  "bundle_id": "bundle_a_unpartitioned_estate",
+  "document_count": 7,
+  "extraction_count": 7,
+  "vlm_escalated_files": [
+    "03_vao_adangal_handwritten_note.png",
+    "05_fmb_boundary_sketch.png",
+    "06_unregistered_koorchit_2012.png"
+  ],
+  "fmb_spatial_reports": [
+    {
+      "filename": "05_fmb_boundary_sketch.png",
+      "resolution": "1785x1462",
+      "aspect_ratio": 1.221,
+      "solid_boundary_segments": 48,
+      "interior_hough_segments": 94,
+      "thin_dashed_row_hits": 23,
+      "worn_grid_cells": 4,
+      "luminance_p5": 202.0,
+      "laplacian_variance": 1243.9,
+      "dashed_partition_detected": true,
+      "worn_zone_detected": false,
+      "parsed_surveys": [
+        "142/3B"
+      ],
+      "parsed_resurveys": [],
+      "parsed_extent": {
+        "raw_text": "1.33 ஏக்கர்",
+        "acres": 1.33,
+        "hectares": 0.538
+      },
+      "parsed_boundaries_nsew": {
+        "north": "ச௪.எண் 142/3A (R. Venkataraman)",
+        "south": "௪.எண் 142/4 (வண்டிப் பாதை / Cart Track)",
+        "east": null,
+        "west": null
+      },
+      "needs_vlm_geometry_review": true
+    }
+  ],
+  "survey_lineage": {
+    "old_surveys": [],
+    "resurveys": [],
+    "primary_surveys": [
+      "141/2",
+      "142/3A",
+      "142/3B",
+      "142/4",
+      "143/1"
+    ],
+    "edges": []
+  },
+  "ocr_confusion_candidates": [
+    {
+      "raw_value": "142/38",
+      "canonical_candidate": "142/3B",
+      "source_files": [
+        "02_taluk_patta_chitta_2025.pdf",
+        "04_subregistrar_ec_1990_2026.pdf"
+      ],
+      "reason": "OCR homoglyph candidate (142/38 <-> 142/3B)"
+    }
+  ],
+  "entity_clusters": [
+    {
+      "canonical_name": "K. Subramanian",
+      "variants": [
+        "K. Subramanian",
+        "K. Subramaniyan"
+      ],
+      "roles": [
+        "APPLICANT",
+        "PATTADAR",
+        "VENDEE"
+      ],
+      "sources": [
+        "01_sale_deed_1994.pdf",
+        "02_taluk_patta_chitta_2025.pdf",
+        "07_lawyer_preliminary_note_2025.pdf"
+      ],
+      "notes": []
+    }
+  ],
+  "discrepancies": [
+    {
+      "discrepancy_id": "DISC-01",
+      "category": "UNMUTATED_DECEASED_PATTADAR",
+      "severity": "CRITICAL",
+      "resolution_track": "ADMINISTRATIVE_OR_CONSENSUAL",
+      "summary": "Revenue Patta still stands in deceased owner's name without completed legal-heir mutation.",
+      "conflicting_sources": [
+        "02_taluk_patta_chitta_2025.pdf",
+        "03_vao_adangal_handwritten_note.png",
+        "07_lawyer_preliminary_note_2025.pdf"
+      ],
+      "remediation_action": "Obtain Legal Heirship (Varisu) Certificate and process Tahsildar Patta mutation.",
+      "court_pattern_ref": "pattern_01_oral_partition_unmutated_patta_heirs"
+    },
+    {
+      "discrepancy_id": "DISC-02",
+      "category": "AREA_EXTENT_DRIFT",
+      "severity": "HIGH",
+      "resolution_track": "REVENUE_AUTHORITY_DECISION",
+      "summary": "Area drift detected across records: 1.40 Acres (01_sale_deed_1994.pdf) vs 1.33 Acres (03_vao_adangal_handwritten_note.png).",
+      "conflicting_sources": [
+        "01_sale_deed_1994.pdf",
+        "03_vao_adangal_handwritten_note.png"
+      ],
+      "remediation_action": "Commission Taluk Surveyor demarcation under TN Survey & Boundaries Act, 1923.",
+      "court_pattern_ref": "pattern_02_fmb_resurvey_boundary_drift"
+    },
+    {
+      "discrepancy_id": "DISC-03",
+      "category": "NAME_SPELLING_MISMATCH",
+      "severity": "MEDIUM",
+      "resolution_track": "ADMINISTRATIVE_OR_CONSENSUAL",
+      "summary": "Pattadar/owner spelling variant across documents: K. Subramanian vs K. Subramaniyan.",
+      "conflicting_sources": [
+        "01_sale_deed_1994.pdf",
+        "02_taluk_patta_chitta_2025.pdf",
+        "07_lawyer_preliminary_note_2025.pdf"
+      ],
+      "remediation_action": "Submit one-and-the-same identity affidavit and reconcile spelling in Taluk mutation.",
+      "court_pattern_ref": "pattern_01_oral_partition_unmutated_patta_heirs"
+    },
+    {
+      "discrepancy_id": "DISC-04",
+      "category": "ABSENT_CO_HEIR_UNPARTITIONED",
+      "severity": "CRITICAL",
+      "resolution_track": "ADMINISTRATIVE_OR_CONSENSUAL",
+      "summary": "Informal/oral family split or unauthorized FMB partition lines noted without registered Partition Deed in EC.",
+      "conflicting_sources": [
+        "03_vao_adangal_handwritten_note.png",
+        "05_fmb_boundary_sketch.png",
+        "06_unregistered_koorchit_2012.png"
+      ],
+      "remediation_action": "Obtain registered Partition Deed or Release Deed executed by all living legal heirs/branches.",
+      "court_pattern_ref": "pattern_01_oral_partition_unmutated_patta_heirs"
+    },
+    {
+      "discrepancy_id": "DISC-05",
+      "category": "UNRELEASED_MORTGAGE_ENCUMBRANCE",
+      "severity": "HIGH",
+      "resolution_track": "ADMINISTRATIVE_OR_CONSENSUAL",
+      "summary": "Active/undischarged mortgage entry reflected in Sub-Registrar Encumbrance Certificate.",
+      "conflicting_sources": [
+        "04_subregistrar_ec_1990_2026.pdf"
+      ],
+      "remediation_action": "Repay cooperative/bank dues and register formal Discharge Receipt at SRO.",
+      "court_pattern_ref": "pattern_03_ec_cooperative_mortgage_subdivision"
+    }
+  ],
+  "readiness_assessment": {
+    "collateral_status": "COLLATERAL_HOLD",
+    "bankability_score": 24,
+    "discrepancy_count": 5
+  },
+  "temenos_collateral_bridge": {
+    "bridgeVersion": "1.0.0",
+    "targetSystem": "Temenos Transact / Origination Collateral Management",
+    "caseReference": "BUNDLE_A_UNPARTITIONED_ESTATE",
+    "loanApplicationId": "TEM-LOS-2026-93503",
+    "collateralAssessment": {
+      "collateralId": "COL-TN-141-2",
+      "collateralType": "AGRICULTURAL_SEMI_URBAN_LAND",
+      "collateralStatus": "COLLATERAL_HOLD",
+      "bankabilityScore": 24,
+      "riskTier": "HIGH_RISK_HOLD",
+      "eligibleLtvPercent": 0,
+      "evaluatedExtentAcres": 1.33,
+      "deedExtentAcres": 1.4,
+      "valuationHoldReason": "Revenue Patta still stands in deceased owner's name without completed legal-heir mutation.; Area drift detected across records: 1.40 Acres (01_sale_deed_1994.pdf) vs 1.33 Acres (03_vao_adangal_handwritten_note.png).; Pattadar/owner spelling variant across documents: K. Subramanian vs K. Subramaniyan."
+    },
+    "detectedDiscrepancyFlags": [
+      {
+        "code": "UNMUTATED_DECEASED_PATTADAR",
+        "severity": "CRITICAL",
+        "detail": "Revenue Patta still stands in deceased owner's name without completed legal-heir mutation."
+      },
+      {
+        "code": "AREA_EXTENT_DRIFT",
+        "severity": "HIGH",
+        "detail": "Area drift detected across records: 1.40 Acres (01_sale_deed_1994.pdf) vs 1.33 Acres (03_vao_adangal_handwritten_note.png)."
+      },
+      {
+        "code": "NAME_SPELLING_MISMATCH",
+        "severity": "MEDIUM",
+        "detail": "Pattadar/owner spelling variant across documents: K. Subramanian vs K. Subramaniyan."
+      },
+      {
+        "code": "ABSENT_CO_HEIR_UNPARTITIONED",
+        "severity": "CRITICAL",
+        "detail": "Informal/oral family split or unauthorized FMB partition lines noted without registered Partition Deed in EC."
+      },
+      {
+        "code": "UNRELEASED_MORTGAGE_ENCUMBRANCE",
+        "severity": "HIGH",
+        "detail": "Active/undischarged mortgage entry reflected in Sub-Registrar Encumbrance Certificate."
+      }
+    ],
+    "collateralCureChecklist": [
+      "Obtain Legal Heirship (Varisu) Certificate and process Tahsildar Patta mutation.",
+      "Commission Taluk Surveyor demarcation under TN Survey & Boundaries Act, 1923.",
+      "Submit one-and-the-same identity affidavit and reconcile spelling in Taluk mutation.",
+      "Obtain registered Partition Deed or Release Deed executed by all living legal heirs/branches.",
+      "Repay cooperative/bank dues and register formal Discharge Receipt at SRO."
+    ]
+  }
+}

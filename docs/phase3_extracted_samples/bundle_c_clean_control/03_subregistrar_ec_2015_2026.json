@@ -1,0 +1,40 @@
+{
+  "source_file": "03_subregistrar_ec_2015_2026.pdf",
+  "document_type": "ENCUMBRANCE_CERTIFICATE",
+  "language_detected": [
+    "ta",
+    "en"
+  ],
+  "extracted_fields": {
+    "document_number": null,
+    "registration_date": "12-04-2026",
+    "sro_name": null,
+    "patta_number": null,
+    "survey_numbers": [
+      "205/1A2",
+      "205/1"
+    ],
+    "old_survey_numbers": [],
+    "resurvey_numbers": [],
+    "extent": {
+      "raw_text": "2.10 ஏக்கர்",
+      "acres": 2.1,
+      "hectares": 0.85
+    },
+    "parties": [],
+    "boundaries_nsew": null,
+    "encumbrance_entries": [
+      {
+        "doc_no_year": "4210/2018",
+        "nature": "Sale / Conveyance",
+        "executant": "G. Narayanan",
+        "claimant": "S. Anitha Bk1 V4102/210",
+        "amount_inr": 4850000.0,
+        "discharge_recorded": true
+      }
+    ],
+    "handwritten_margin_notes": []
+  },
+  "anomalies_observed": [],
+  "extraction_confidence": 0.856
+}

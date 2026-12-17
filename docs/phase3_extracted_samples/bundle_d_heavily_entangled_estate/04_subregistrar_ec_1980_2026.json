@@ -1,0 +1,63 @@
+{
+  "source_file": "04_subregistrar_ec_1980_2026.pdf",
+  "document_type": "ENCUMBRANCE_CERTIFICATE",
+  "language_detected": [
+    "ta",
+    "en"
+  ],
+  "extracted_fields": {
+    "document_number": "EC/KDR/2026/009142",
+    "registration_date": "14-04-2026",
+    "sro_name": "SRO Kundrathur",
+    "patta_number": null,
+    "survey_numbers": [
+      "108/3A"
+    ],
+    "old_survey_numbers": [
+      "64/2"
+    ],
+    "resurvey_numbers": [
+      "108/3A"
+    ],
+    "extent": {
+      "raw_text": "2.25 ஏக்கர்",
+      "acres": 2.25,
+      "hectares": 0.911
+    },
+    "parties": [],
+    "boundaries_nsew": null,
+    "encumbrance_entries": [
+      {
+        "doc_no_year": "742/1983",
+        "nature": "Sale / Conveyance",
+        "executant": "K. Thiruvengadam",
+        "claimant": "P. Velayutham",
+        "amount_inr": 48000.0,
+        "discharge_recorded": true
+      },
+      {
+        "doc_no_year": "1105/1998",
+        "nature": "Simple Mortgage",
+        "executant": "P. Velayutham",
+        "claimant": "Poonamallee Agricultural Co-op Society",
+        "amount_inr": 120000.0,
+        "discharge_recorded": false
+      },
+      {
+        "doc_no_year": "2219/2014",
+        "nature": "General Power of Attorney",
+        "executant": "V. Murugan; V. Kumar",
+        "claimant": "S. Gunasekaran (Broker / Agent)",
+        "amount_inr": null,
+        "discharge_recorded": false
+      }
+    ],
+    "handwritten_margin_notes": []
+  },
+  "anomalies_observed": [
+    "No registered partition deed recorded",
+    "Undischarged mortgage encumbrance active",
+    "Active unrevoked General Power of Attorney"
+  ],
+  "extraction_confidence": 0.938
+}

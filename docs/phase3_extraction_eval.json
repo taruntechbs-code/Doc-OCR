@@ -1,0 +1,1693 @@
+{
+  "summary": {
+    "total_documents": 23,
+    "classification_matches": 23,
+    "classification_accuracy": 1.0,
+    "total_gt_fields_checked": 46,
+    "total_gt_fields_matched": 44,
+    "field_recall": 0.9565,
+    "on_device_only_docs": 15,
+    "vlm_escalated_docs": 8
+  },
+  "documents": [
+    {
+      "bundle": "bundle_a_unpartitioned_estate",
+      "filename": "01_sale_deed_1994.pdf",
+      "gt_doc_type": "SALE_DEED",
+      "expected_schema_types": [
+        "SALE_DEED"
+      ],
+      "predicted_types": [
+        "SALE_DEED"
+      ],
+      "classification_match": true,
+      "is_compound": false,
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "checked_fields": [
+        "doc_no",
+        "vendee",
+        "survey_no",
+        "extent_acres"
+      ],
+      "matched_fields": [
+        "doc_no",
+        "vendee",
+        "survey_no",
+        "extent_acres"
+      ],
+      "missed_fields": [],
+      "extractions": [
+        {
+          "source_file": "01_sale_deed_1994.pdf",
+          "document_type": "SALE_DEED",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": "1482/1994",
+            "registration_date": "14-07-1994",
+            "sro_name": "SRO Tambaram",
+            "patta_number": "412",
+            "survey_numbers": [
+              "142/3B",
+              "142/3A",
+              "142/4",
+              "143/1",
+              "141/2"
+            ],
+            "old_survey_numbers": [],
+            "resurvey_numbers": [],
+            "extent": {
+              "raw_text": "1.40 ஏக்கர்",
+              "acres": 1.4,
+              "hectares": 0.565
+            },
+            "parties": [
+              {
+                "role": "VENDEE",
+                "name": "K. Subramanian",
+                "father_or_spouse_name": "Krishnamoorthy Iyer",
+                "status_note": null
+              }
+            ],
+            "boundaries_nsew": {
+              "north": "சர்வே எண் 142/3A (Survey No. 142/3A - R. Venkataraman நிலம்)",
+              "south": "சர்வே எண் 142/4 (Survey No. 142/4 - ஊராட்ச வண்டிப்",
+              "east": "சர்வே எண் 143/1 (Survey No. 143/1 - S. Natarajan புஞ்சை நிலம்)",
+              "west": "சர்வே எண் 141/2 (Survey No. 141/2 - வாய்க்கால் & P. Murugan"
+            },
+            "encumbrance_entries": [],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [],
+          "extraction_confidence": 0.919
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_a_unpartitioned_estate",
+      "filename": "02_taluk_patta_chitta_2025.pdf",
+      "gt_doc_type": "PATTA_CHITTA",
+      "expected_schema_types": [
+        "PATTA_CHITTA"
+      ],
+      "predicted_types": [
+        "PATTA_CHITTA"
+      ],
+      "classification_match": true,
+      "is_compound": false,
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "checked_fields": [
+        "patta_no",
+        "pattadar",
+        "survey_no",
+        "extent_acres"
+      ],
+      "matched_fields": [
+        "patta_no",
+        "pattadar",
+        "extent_acres"
+      ],
+      "missed_fields": [
+        "survey_no"
+      ],
+      "extractions": [
+        {
+          "source_file": "02_taluk_patta_chitta_2025.pdf",
+          "document_type": "PATTA_CHITTA",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": "TN-PAT-2025-814-1423B",
+            "registration_date": "18-11-2025",
+            "sro_name": null,
+            "patta_number": "814",
+            "survey_numbers": [
+              "142/38"
+            ],
+            "old_survey_numbers": [],
+            "resurvey_numbers": [],
+            "extent": {
+              "raw_text": "1.33 ஏக்கர்",
+              "acres": 1.33,
+              "hectares": 0.538
+            },
+            "parties": [
+              {
+                "role": "PATTADAR",
+                "name": "K. Subramaniyan",
+                "father_or_spouse_name": null,
+                "status_note": null
+              }
+            ],
+            "boundaries_nsew": null,
+            "encumbrance_entries": [],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [],
+          "extraction_confidence": 0.94
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_a_unpartitioned_estate",
+      "filename": "03_vao_adangal_handwritten_note.png",
+      "gt_doc_type": "VAO_ADANGAL",
+      "expected_schema_types": [
+        "VAO_ADANGAL"
+      ],
+      "predicted_types": [
+        "VAO_ADANGAL"
+      ],
+      "classification_match": true,
+      "is_compound": false,
+      "vlm_escalate": true,
+      "vlm_reasons": [
+        "HINT_HANDWRITTEN_NOTE"
+      ],
+      "checked_fields": [],
+      "matched_fields": [],
+      "missed_fields": [],
+      "extractions": [
+        {
+          "source_file": "03_vao_adangal_handwritten_note.png",
+          "document_type": "VAO_ADANGAL",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": null,
+            "registration_date": "04-12-2025",
+            "sro_name": null,
+            "patta_number": "814",
+            "survey_numbers": [],
+            "old_survey_numbers": [],
+            "resurvey_numbers": [],
+            "extent": {
+              "raw_text": "0.53.8 Ha",
+              "acres": 1.329,
+              "hectares": 0.538
+            },
+            "parties": [],
+            "boundaries_nsew": null,
+            "encumbrance_entries": [],
+            "handwritten_margin_notes": [
+              "VAO ஆய்வு & கிஸ்த குறிப்பு / Inspection Note (Handwritten):"
+            ]
+          },
+          "anomalies_observed": [
+            "Recorded owner / pattadar reported deceased",
+            "Oral / unregistered family partition noted",
+            "No registered partition deed recorded"
+          ],
+          "extraction_confidence": 0.755
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_a_unpartitioned_estate",
+      "filename": "04_subregistrar_ec_1990_2026.pdf",
+      "gt_doc_type": "ENCUMBRANCE_CERTIFICATE",
+      "expected_schema_types": [
+        "ENCUMBRANCE_CERTIFICATE"
+      ],
+      "predicted_types": [
+        "ENCUMBRANCE_CERTIFICATE"
+      ],
+      "classification_match": true,
+      "is_compound": false,
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "checked_fields": [
+        "active_mortgage_doc"
+      ],
+      "matched_fields": [
+        "active_mortgage_doc"
+      ],
+      "missed_fields": [],
+      "extractions": [
+        {
+          "source_file": "04_subregistrar_ec_1990_2026.pdf",
+          "document_type": "ENCUMBRANCE_CERTIFICATE",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": "EC/TBM/2026/004192",
+            "registration_date": "10-04-2026",
+            "sro_name": "SRO Tambaram",
+            "patta_number": null,
+            "survey_numbers": [
+              "142/38"
+            ],
+            "old_survey_numbers": [],
+            "resurvey_numbers": [],
+            "extent": {
+              "raw_text": "1.40 ஏக்கர்",
+              "acres": 1.4,
+              "hectares": 0.567
+            },
+            "parties": [],
+            "boundaries_nsew": null,
+            "encumbrance_entries": [
+              {
+                "doc_no_year": "1482/1994",
+                "nature": "Unknown",
+                "executant": "",
+                "claimant": "",
+                "amount_inr": null,
+                "discharge_recorded": false
+              },
+              {
+                "doc_no_year": "3915/2008",
+                "nature": "Simple Mortgage",
+                "executant": "M. Loganathan",
+                "claimant": "K. Subramanian; K. Subramanian",
+                "amount_inr": 350000.0,
+                "discharge_recorded": false
+              }
+            ],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [
+            "Undischarged mortgage encumbrance active"
+          ],
+          "extraction_confidence": 0.929
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_a_unpartitioned_estate",
+      "filename": "05_fmb_boundary_sketch.png",
+      "gt_doc_type": "FMB_SKETCH",
+      "expected_schema_types": [
+        "FMB_SKETCH"
+      ],
+      "predicted_types": [
+        "FMB_SKETCH"
+      ],
+      "classification_match": true,
+      "is_compound": false,
+      "vlm_escalate": true,
+      "vlm_reasons": [
+        "HINT_FMB_SKETCH"
+      ],
+      "checked_fields": [
+        "survey_no",
+        "extent_hectares",
+        "extent_acres"
+      ],
+      "matched_fields": [
+        "survey_no",
+        "extent_hectares",
+        "extent_acres"
+      ],
+      "missed_fields": [],
+      "extractions": [
+        {
+          "source_file": "05_fmb_boundary_sketch.png",
+          "document_type": "FMB_SKETCH",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": null,
+            "registration_date": null,
+            "sro_name": null,
+            "patta_number": null,
+            "survey_numbers": [
+              "142/3B"
+            ],
+            "old_survey_numbers": [],
+            "resurvey_numbers": [],
+            "extent": {
+              "raw_text": "1.33 ஏக்கர்",
+              "acres": 1.33,
+              "hectares": 0.538
+            },
+            "parties": [],
+            "boundaries_nsew": {
+              "north": "ச௪.எண் 142/3A (R. Venkataraman)",
+              "south": "௪.எண் 142/4 (வண்டிப் பாதை / Cart Track)",
+              "east": null,
+              "west": null
+            },
+            "encumbrance_entries": [],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [],
+          "extraction_confidence": 0.723
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_a_unpartitioned_estate",
+      "filename": "06_unregistered_koorchit_2012.png",
+      "gt_doc_type": "UNREGISTERED_KOORCHIT",
+      "expected_schema_types": [
+        "FAMILY_KOORCHIT"
+      ],
+      "predicted_types": [
+        "FAMILY_KOORCHIT"
+      ],
+      "classification_match": true,
+      "is_compound": false,
+      "vlm_escalate": true,
+      "vlm_reasons": [
+        "HINT_HANDWRITTEN_NOTE"
+      ],
+      "checked_fields": [],
+      "matched_fields": [],
+      "missed_fields": [],
+      "extractions": [
+        {
+          "source_file": "06_unregistered_koorchit_2012.png",
+          "document_type": "FAMILY_KOORCHIT",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": null,
+            "registration_date": "19-08-2012",
+            "sro_name": null,
+            "patta_number": null,
+            "survey_numbers": [],
+            "old_survey_numbers": [],
+            "resurvey_numbers": [],
+            "extent": {
+              "raw_text": "1.40\n\nஏக்கர்",
+              "acres": 1.4,
+              "hectares": 0.567
+            },
+            "parties": [],
+            "boundaries_nsew": null,
+            "encumbrance_entries": [],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [
+            "Oral / unregistered family partition noted"
+          ],
+          "extraction_confidence": 0.689
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_a_unpartitioned_estate",
+      "filename": "07_lawyer_preliminary_note_2025.pdf",
+      "gt_doc_type": "LAWYER_SCRUTINY_NOTE",
+      "expected_schema_types": [
+        "LAWYER_NOTICE"
+      ],
+      "predicted_types": [
+        "LAWYER_NOTICE"
+      ],
+      "classification_match": true,
+      "is_compound": false,
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "checked_fields": [],
+      "matched_fields": [],
+      "missed_fields": [],
+      "extractions": [
+        {
+          "source_file": "07_lawyer_preliminary_note_2025.pdf",
+          "document_type": "LAWYER_NOTICE",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": "D-2011-33-0412",
+            "registration_date": "15-12-2025",
+            "sro_name": "SRO Tambaram",
+            "patta_number": null,
+            "survey_numbers": [
+              "142/3B"
+            ],
+            "old_survey_numbers": [],
+            "resurvey_numbers": [],
+            "extent": null,
+            "parties": [
+              {
+                "role": "APPLICANT",
+                "name": "K. Subramaniyan",
+                "father_or_spouse_name": null,
+                "status_note": null
+              }
+            ],
+            "boundaries_nsew": null,
+            "encumbrance_entries": [],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [
+            "Recorded owner / pattadar reported deceased",
+            "Original parent title deed missing (photocopy only)",
+            "Legal heirship (Varisu) certificate required"
+          ],
+          "extraction_confidence": 0.959
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_b_boundary_drift",
+      "filename": "01_pre_resurvey_sale_deed_1989.pdf",
+      "gt_doc_type": "SALE_DEED",
+      "expected_schema_types": [
+        "SALE_DEED"
+      ],
+      "predicted_types": [
+        "SALE_DEED"
+      ],
+      "classification_match": true,
+      "is_compound": false,
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "checked_fields": [
+        "doc_no",
+        "old_survey_no",
+        "extent_acres"
+      ],
+      "matched_fields": [
+        "doc_no",
+        "old_survey_no",
+        "extent_acres"
+      ],
+      "missed_fields": [],
+      "extractions": [
+        {
+          "source_file": "01_pre_resurvey_sale_deed_1989.pdf",
+          "document_type": "SALE_DEED",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": "742/1989",
+            "registration_date": "09-05-1989",
+            "sro_name": "SRO Sriperumbudur",
+            "patta_number": "193",
+            "survey_numbers": [
+              "88/2",
+              "88/1",
+              "88/3",
+              "89/1",
+              "87/4"
+            ],
+            "old_survey_numbers": [
+              "88/2",
+              "88/1",
+              "88/3",
+              "89/1",
+              "87/4"
+            ],
+            "resurvey_numbers": [],
+            "extent": {
+              "raw_text": "0.85 ஏக்கர்",
+              "acres": 0.85,
+              "hectares": 0.345
+            },
+            "parties": [
+              {
+                "role": "VENDOR",
+                "name": "P. Thirumalai",
+                "father_or_spouse_name": "Periasamy",
+                "status_note": null
+              },
+              {
+                "role": "VENDEE",
+                "name": "R. Balasubramanian",
+                "father_or_spouse_name": "Ramalingam",
+                "status_note": null
+              }
+            ],
+            "boundaries_nsew": {
+              "north": "பழைய ச௪.எண் 88/1 (Old Survey No. 88/1 - Muthusamy நிலம்)",
+              "south": "பழைய ச.எண் 88/3 (Old Survey No. 88/3 - Sanne FA rene /",
+              "east": "பழைய ச௪.எண் 89/1 (Old Survey No. 89/1 - 6 Selvam நிலம்)",
+              "west": "பழைய ச.எண் 87/4 (Old Survey No. 87/4 - R. Ganesan நிலம்)"
+            },
+            "encumbrance_entries": [],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [],
+          "extraction_confidence": 0.93
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_b_boundary_drift",
+      "filename": "02_current_patta_resurvey_2025.pdf",
+      "gt_doc_type": "PATTA_CHITTA",
+      "expected_schema_types": [
+        "PATTA_CHITTA"
+      ],
+      "predicted_types": [
+        "PATTA_CHITTA"
+      ],
+      "classification_match": true,
+      "is_compound": false,
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "checked_fields": [
+        "patta_no",
+        "resurvey_no",
+        "extent_acres"
+      ],
+      "matched_fields": [
+        "patta_no",
+        "resurvey_no",
+        "extent_acres"
+      ],
+      "missed_fields": [],
+      "extractions": [
+        {
+          "source_file": "02_current_patta_resurvey_2025.pdf",
+          "document_type": "PATTA_CHITTA",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": "TN-PAT-2025-1192-1194A",
+            "registration_date": "02-12-2025",
+            "sro_name": null,
+            "patta_number": "1192",
+            "survey_numbers": [
+              "119/4A"
+            ],
+            "old_survey_numbers": [],
+            "resurvey_numbers": [
+              "119/4A"
+            ],
+            "extent": {
+              "raw_text": "0.34.5 ஹெக்டேர்",
+              "acres": 0.853,
+              "hectares": 0.345
+            },
+            "parties": [],
+            "boundaries_nsew": null,
+            "encumbrance_entries": [],
+            "handwritten_margin_notes": [
+              "குறிப்பு / Note: கணினிப் பட்டா (UDR) மறு அளவை எண் 119/4A அடிப்படையில் வழங்கப்பட்டுள்ளது. முந்தைய சர்வே எண் ஒப்புமை"
+            ]
+          },
+          "anomalies_observed": [],
+          "extraction_confidence": 0.945
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_b_boundary_drift",
+      "filename": "03_fmb_boundary_conflict_sketch.png",
+      "gt_doc_type": "FMB_SKETCH",
+      "expected_schema_types": [
+        "FMB_SKETCH"
+      ],
+      "predicted_types": [
+        "FMB_SKETCH"
+      ],
+      "classification_match": true,
+      "is_compound": false,
+      "vlm_escalate": true,
+      "vlm_reasons": [
+        "HINT_FMB_SKETCH"
+      ],
+      "checked_fields": [
+        "resurvey_no"
+      ],
+      "matched_fields": [
+        "resurvey_no"
+      ],
+      "missed_fields": [],
+      "extractions": [
+        {
+          "source_file": "03_fmb_boundary_conflict_sketch.png",
+          "document_type": "FMB_SKETCH",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": null,
+            "registration_date": null,
+            "sro_name": null,
+            "patta_number": null,
+            "survey_numbers": [
+              "119/4A"
+            ],
+            "old_survey_numbers": [],
+            "resurvey_numbers": [
+              "119/4A"
+            ],
+            "extent": {
+              "raw_text": "0.85 ஏக்கர்",
+              "acres": 0.85,
+              "hectares": 0.345
+            },
+            "parties": [],
+            "boundaries_nsew": {
+              "north": "௪.எண் 120/2 (பொறம்போக்கு கால்வாய் / Poramboke Canal)",
+              "south": "௪.எண் 119/48 (ஊராட்௫ சாலை / Road)",
+              "east": null,
+              "west": null
+            },
+            "encumbrance_entries": [],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [],
+          "extraction_confidence": 0.74
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_b_boundary_drift",
+      "filename": "04_subregistrar_ec_1988_2026.pdf",
+      "gt_doc_type": "ENCUMBRANCE_CERTIFICATE",
+      "expected_schema_types": [
+        "ENCUMBRANCE_CERTIFICATE"
+      ],
+      "predicted_types": [
+        "ENCUMBRANCE_CERTIFICATE"
+      ],
+      "classification_match": true,
+      "is_compound": false,
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "checked_fields": [],
+      "matched_fields": [],
+      "missed_fields": [],
+      "extractions": [
+        {
+          "source_file": "04_subregistrar_ec_1988_2026.pdf",
+          "document_type": "ENCUMBRANCE_CERTIFICATE",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": "EC/SRP/2026/001874",
+            "registration_date": "11-04-2026",
+            "sro_name": "SRO Sriperumbudur",
+            "patta_number": null,
+            "survey_numbers": [
+              "119/4A"
+            ],
+            "old_survey_numbers": [
+              "88/2"
+            ],
+            "resurvey_numbers": [
+              "119/4A"
+            ],
+            "extent": {
+              "raw_text": "0.85 ஏக்கர்",
+              "acres": 0.85,
+              "hectares": 0.344
+            },
+            "parties": [],
+            "boundaries_nsew": null,
+            "encumbrance_entries": [
+              {
+                "doc_no_year": "742/1989",
+                "nature": "Sale / Conveyance",
+                "executant": "P. Thirumalai",
+                "claimant": "",
+                "amount_inr": 72500.0,
+                "discharge_recorded": false
+              }
+            ],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [],
+          "extraction_confidence": 0.931
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_c_clean_control",
+      "filename": "01_sale_deed_2018.pdf",
+      "gt_doc_type": "SALE_DEED",
+      "expected_schema_types": [
+        "SALE_DEED"
+      ],
+      "predicted_types": [
+        "SALE_DEED"
+      ],
+      "classification_match": true,
+      "is_compound": false,
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "checked_fields": [
+        "doc_no",
+        "vendee",
+        "survey_no",
+        "extent_acres"
+      ],
+      "matched_fields": [
+        "doc_no",
+        "vendee",
+        "survey_no",
+        "extent_acres"
+      ],
+      "missed_fields": [],
+      "extractions": [
+        {
+          "source_file": "01_sale_deed_2018.pdf",
+          "document_type": "SALE_DEED",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": "4210/2018",
+            "registration_date": "19-09-2018",
+            "sro_name": "SRO Poonamallee",
+            "patta_number": "1680",
+            "survey_numbers": [
+              "205/1A2",
+              "205/1A1",
+              "205/1B",
+              "206/3",
+              "204/8"
+            ],
+            "old_survey_numbers": [],
+            "resurvey_numbers": [],
+            "extent": {
+              "raw_text": "2.10 ஏக்கர்",
+              "acres": 2.1,
+              "hectares": 0.85
+            },
+            "parties": [
+              {
+                "role": "VENDOR",
+                "name": "G. Narayanan",
+                "father_or_spouse_name": "Govindasamy",
+                "status_note": null
+              },
+              {
+                "role": "VENDEE",
+                "name": "S. Anitha",
+                "father_or_spouse_name": "V. Karthikeyan",
+                "status_note": null
+              }
+            ],
+            "boundaries_nsew": {
+              "north": "சர்வே எண் 205/1A1 (Survey No. 205/1A1 - 14. Rajendran நிலம்)",
+              "south": "சர்வே எண் 205/1B (Survey No. 205/1B - 30 அடி ஊராட்சி",
+              "east": "சர்வே எண் 206/3 (Survey No. 206/3 - K. Vasudevan நிலம்)",
+              "west": "சர்வே எண் 204/8 (Survey No. 204/8 - 1. Devi நிலம்)"
+            },
+            "encumbrance_entries": [],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [],
+          "extraction_confidence": 0.922
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_c_clean_control",
+      "filename": "02_mutated_patta_2025.pdf",
+      "gt_doc_type": "PATTA_CHITTA",
+      "expected_schema_types": [
+        "PATTA_CHITTA"
+      ],
+      "predicted_types": [
+        "PATTA_CHITTA"
+      ],
+      "classification_match": true,
+      "is_compound": false,
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "checked_fields": [
+        "patta_no",
+        "pattadar",
+        "survey_no",
+        "extent_acres"
+      ],
+      "matched_fields": [
+        "patta_no",
+        "pattadar",
+        "survey_no",
+        "extent_acres"
+      ],
+      "missed_fields": [],
+      "extractions": [
+        {
+          "source_file": "02_mutated_patta_2025.pdf",
+          "document_type": "PATTA_CHITTA",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": "TN-PAT-2025-2407-2051A2",
+            "registration_date": "14-12-2025",
+            "sro_name": null,
+            "patta_number": "2407",
+            "survey_numbers": [
+              "205/1A2"
+            ],
+            "old_survey_numbers": [],
+            "resurvey_numbers": [],
+            "extent": {
+              "raw_text": "2.10 ஏக்கர்",
+              "acres": 2.1,
+              "hectares": 0.85
+            },
+            "parties": [
+              {
+                "role": "PATTADAR",
+                "name": "S. Anitha",
+                "father_or_spouse_name": "V. Karthikeyan",
+                "status_note": null
+              }
+            ],
+            "boundaries_nsew": null,
+            "encumbrance_entries": [],
+            "handwritten_margin_notes": [
+              "குறிப்பு / Note: வட்டாட்சியர் பட்டா மாற்ற ஆணை TK8A/412/2018-19 அடிப்படையில் கணினிப் பட்டா வழங்கப்பட்டது. பதிவு"
+            ]
+          },
+          "anomalies_observed": [],
+          "extraction_confidence": 0.914
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_c_clean_control",
+      "filename": "03_subregistrar_ec_2015_2026.pdf",
+      "gt_doc_type": "ENCUMBRANCE_CERTIFICATE",
+      "expected_schema_types": [
+        "ENCUMBRANCE_CERTIFICATE"
+      ],
+      "predicted_types": [
+        "ENCUMBRANCE_CERTIFICATE"
+      ],
+      "classification_match": true,
+      "is_compound": false,
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "checked_fields": [],
+      "matched_fields": [],
+      "missed_fields": [],
+      "extractions": [
+        {
+          "source_file": "03_subregistrar_ec_2015_2026.pdf",
+          "document_type": "ENCUMBRANCE_CERTIFICATE",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": null,
+            "registration_date": "12-04-2026",
+            "sro_name": null,
+            "patta_number": null,
+            "survey_numbers": [
+              "205/1A2",
+              "205/1"
+            ],
+            "old_survey_numbers": [],
+            "resurvey_numbers": [],
+            "extent": {
+              "raw_text": "2.10 ஏக்கர்",
+              "acres": 2.1,
+              "hectares": 0.85
+            },
+            "parties": [],
+            "boundaries_nsew": null,
+            "encumbrance_entries": [
+              {
+                "doc_no_year": "4210/2018",
+                "nature": "Sale / Conveyance",
+                "executant": "G. Narayanan",
+                "claimant": "S. Anitha Bk1 V4102/210",
+                "amount_inr": 4850000.0,
+                "discharge_recorded": true
+              }
+            ],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [],
+          "extraction_confidence": 0.856
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_c_clean_control",
+      "filename": "04_fmb_aligned_sketch.png",
+      "gt_doc_type": "FMB_SKETCH",
+      "expected_schema_types": [
+        "FMB_SKETCH"
+      ],
+      "predicted_types": [
+        "FMB_SKETCH"
+      ],
+      "classification_match": true,
+      "is_compound": false,
+      "vlm_escalate": true,
+      "vlm_reasons": [
+        "HINT_FMB_SKETCH"
+      ],
+      "checked_fields": [
+        "survey_no",
+        "extent_hectares",
+        "extent_acres"
+      ],
+      "matched_fields": [
+        "survey_no",
+        "extent_hectares",
+        "extent_acres"
+      ],
+      "missed_fields": [],
+      "extractions": [
+        {
+          "source_file": "04_fmb_aligned_sketch.png",
+          "document_type": "FMB_SKETCH",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": null,
+            "registration_date": null,
+            "sro_name": null,
+            "patta_number": null,
+            "survey_numbers": [
+              "205/122",
+              "205/1A2"
+            ],
+            "old_survey_numbers": [],
+            "resurvey_numbers": [],
+            "extent": {
+              "raw_text": "2.10 ஏக்கர்",
+              "acres": 2.1,
+              "hectares": 0.85
+            },
+            "parties": [],
+            "boundaries_nsew": {
+              "north": "௪.எண் 205/1A1 (M. Rajendran)",
+              "south": "௪.எண் 205/18 (30 அடி சாலை / Road)",
+              "east": null,
+              "west": null
+            },
+            "encumbrance_entries": [],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [],
+          "extraction_confidence": 0.751
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_d_heavily_entangled_estate",
+      "filename": "01_sro_sale_deed_1983_faded_scan.pdf",
+      "gt_doc_type": "SALE_DEED",
+      "expected_schema_types": [
+        "SALE_DEED"
+      ],
+      "predicted_types": [
+        "SALE_DEED"
+      ],
+      "classification_match": true,
+      "is_compound": false,
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "checked_fields": [
+        "doc_no",
+        "vendee",
+        "old_survey_no",
+        "extent_acres"
+      ],
+      "matched_fields": [
+        "doc_no",
+        "vendee",
+        "old_survey_no",
+        "extent_acres"
+      ],
+      "missed_fields": [],
+      "extractions": [
+        {
+          "source_file": "01_sro_sale_deed_1983_faded_scan.pdf",
+          "document_type": "SALE_DEED",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": "742/1983",
+            "registration_date": "11-03-1983",
+            "sro_name": "SRO Kundrathur",
+            "patta_number": "118",
+            "survey_numbers": [
+              "64/1",
+              "64/3"
+            ],
+            "old_survey_numbers": [
+              "64/2"
+            ],
+            "resurvey_numbers": [],
+            "extent": {
+              "raw_text": "2.25 ஏக்கர்",
+              "acres": 2.25,
+              "hectares": 0.911
+            },
+            "parties": [
+              {
+                "role": "VENDOR",
+                "name": "K. Thiruvengadam",
+                "father_or_spouse_name": "Kuppusamy Mudaliar",
+                "status_note": null
+              },
+              {
+                "role": "VENDEE",
+                "name": "P. Velayutham",
+                "father_or_spouse_name": "Periyasamy Gounder",
+                "status_note": null
+              }
+            ],
+            "boundaries_nsew": {
+              "north": "ச.எண் 64/1 (S.No. 64/1 - A. Gopalakrishnan நிலம்)",
+              "south": "ஊ ராட் வண்டிப் பாதை (Panchayat Cart Track)",
+              "east": "ச.எண் 65/3 (5 No. 65/3 - M. Rangasamy நிலம்)",
+              "west": "ச.எண் 64/3 (S.No. 64/3 - ஓடை / Odai Stream)"
+            },
+            "encumbrance_entries": [],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [],
+          "extraction_confidence": 0.904
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_d_heavily_entangled_estate",
+      "filename": "02_taluk_patta_chitta_2025_unmutated.pdf",
+      "gt_doc_type": "PATTA_CHITTA",
+      "expected_schema_types": [
+        "PATTA_CHITTA"
+      ],
+      "predicted_types": [
+        "PATTA_CHITTA"
+      ],
+      "classification_match": true,
+      "is_compound": false,
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "checked_fields": [
+        "patta_no",
+        "pattadar",
+        "resurvey_no",
+        "extent_acres"
+      ],
+      "matched_fields": [
+        "patta_no",
+        "pattadar",
+        "resurvey_no",
+        "extent_acres"
+      ],
+      "missed_fields": [],
+      "extractions": [
+        {
+          "source_file": "02_taluk_patta_chitta_2025_unmutated.pdf",
+          "document_type": "PATTA_CHITTA",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": "TN-PAT-2025-412-1083A",
+            "registration_date": "19-12-2025",
+            "sro_name": null,
+            "patta_number": "412",
+            "survey_numbers": [
+              "108/3A"
+            ],
+            "old_survey_numbers": [],
+            "resurvey_numbers": [
+              "108/3A"
+            ],
+            "extent": {
+              "raw_text": "2.14 ஏக்கர்",
+              "acres": 2.14,
+              "hectares": 0.866
+            },
+            "parties": [
+              {
+                "role": "PATTADAR",
+                "name": "P. Velayudam",
+                "father_or_spouse_name": null,
+                "status_note": null
+              }
+            ],
+            "boundaries_nsew": null,
+            "encumbrance_entries": [],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [],
+          "extraction_confidence": 0.955
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_d_heavily_entangled_estate",
+      "filename": "03_vao_adangal_tamil_only_2025.png",
+      "gt_doc_type": "VAO_ADANGAL",
+      "expected_schema_types": [
+        "VAO_ADANGAL"
+      ],
+      "predicted_types": [
+        "VAO_ADANGAL"
+      ],
+      "classification_match": true,
+      "is_compound": false,
+      "vlm_escalate": true,
+      "vlm_reasons": [
+        "HINT_HANDWRITTEN_NOTE"
+      ],
+      "checked_fields": [
+        "extent_acres"
+      ],
+      "matched_fields": [
+        "extent_acres"
+      ],
+      "missed_fields": [],
+      "extractions": [
+        {
+          "source_file": "03_vao_adangal_tamil_only_2025.png",
+          "document_type": "VAO_ADANGAL",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": null,
+            "registration_date": "22-12-2025",
+            "sro_name": null,
+            "patta_number": "412",
+            "survey_numbers": [],
+            "old_survey_numbers": [],
+            "resurvey_numbers": [],
+            "extent": {
+              "raw_text": "0.85.0 ஹெ",
+              "acres": 2.1,
+              "hectares": 0.85
+            },
+            "parties": [],
+            "boundaries_nsew": null,
+            "encumbrance_entries": [],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [
+            "Recorded owner / pattadar reported deceased",
+            "Oral / unregistered family partition noted"
+          ],
+          "extraction_confidence": 0.747
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_d_heavily_entangled_estate",
+      "filename": "04_subregistrar_ec_1980_2026.pdf",
+      "gt_doc_type": "ENCUMBRANCE_CERTIFICATE",
+      "expected_schema_types": [
+        "ENCUMBRANCE_CERTIFICATE"
+      ],
+      "predicted_types": [
+        "ENCUMBRANCE_CERTIFICATE"
+      ],
+      "classification_match": true,
+      "is_compound": false,
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "checked_fields": [
+        "active_mortgage_doc",
+        "active_gpa_doc"
+      ],
+      "matched_fields": [
+        "active_mortgage_doc",
+        "active_gpa_doc"
+      ],
+      "missed_fields": [],
+      "extractions": [
+        {
+          "source_file": "04_subregistrar_ec_1980_2026.pdf",
+          "document_type": "ENCUMBRANCE_CERTIFICATE",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": "EC/KDR/2026/009142",
+            "registration_date": "14-04-2026",
+            "sro_name": "SRO Kundrathur",
+            "patta_number": null,
+            "survey_numbers": [
+              "108/3A"
+            ],
+            "old_survey_numbers": [
+              "64/2"
+            ],
+            "resurvey_numbers": [
+              "108/3A"
+            ],
+            "extent": {
+              "raw_text": "2.25 ஏக்கர்",
+              "acres": 2.25,
+              "hectares": 0.911
+            },
+            "parties": [],
+            "boundaries_nsew": null,
+            "encumbrance_entries": [
+              {
+                "doc_no_year": "742/1983",
+                "nature": "Sale / Conveyance",
+                "executant": "K. Thiruvengadam",
+                "claimant": "P. Velayutham",
+                "amount_inr": 48000.0,
+                "discharge_recorded": true
+              },
+              {
+                "doc_no_year": "1105/1998",
+                "nature": "Simple Mortgage",
+                "executant": "P. Velayutham",
+                "claimant": "Poonamallee Agricultural Co-op Society",
+                "amount_inr": 120000.0,
+                "discharge_recorded": false
+              },
+              {
+                "doc_no_year": "2219/2014",
+                "nature": "General Power of Attorney",
+                "executant": "V. Murugan; V. Kumar",
+                "claimant": "S. Gunasekaran (Broker / Agent)",
+                "amount_inr": null,
+                "discharge_recorded": false
+              }
+            ],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [
+            "No registered partition deed recorded",
+            "Undischarged mortgage encumbrance active",
+            "Active unrevoked General Power of Attorney"
+          ],
+          "extraction_confidence": 0.938
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_d_heavily_entangled_estate",
+      "filename": "05_fmb_boundary_sketch_worn.png",
+      "gt_doc_type": "FMB_SKETCH",
+      "expected_schema_types": [
+        "FMB_SKETCH"
+      ],
+      "predicted_types": [
+        "FMB_SKETCH"
+      ],
+      "classification_match": true,
+      "is_compound": false,
+      "vlm_escalate": true,
+      "vlm_reasons": [
+        "HINT_FMB_SKETCH",
+        "LOW_AVG_CONFIDENCE (0.69 < 0.78)"
+      ],
+      "checked_fields": [
+        "resurvey_no",
+        "extent_acres"
+      ],
+      "matched_fields": [
+        "resurvey_no",
+        "extent_acres"
+      ],
+      "missed_fields": [],
+      "extractions": [
+        {
+          "source_file": "05_fmb_boundary_sketch_worn.png",
+          "document_type": "FMB_SKETCH",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": null,
+            "registration_date": null,
+            "sro_name": null,
+            "patta_number": null,
+            "survey_numbers": [
+              "108/3A"
+            ],
+            "old_survey_numbers": [],
+            "resurvey_numbers": [
+              "108/3A"
+            ],
+            "extent": {
+              "raw_text": "2.14 ஏக்கர்",
+              "acres": 2.14,
+              "hectares": 0.866
+            },
+            "parties": [],
+            "boundaries_nsew": {
+              "north": "௪.எண் 109/1 (பாசன வாய்க்கால் / Irrigation Canal)",
+              "south": "ஊராட்டி வண்டிப் பாதை (Panchayat Cart Track)",
+              "east": null,
+              "west": null
+            },
+            "encumbrance_entries": [],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [],
+          "extraction_confidence": 0.657
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_d_heavily_entangled_estate",
+      "filename": "06_unregistered_chain_koorchit_and_sale_memo.png",
+      "gt_doc_type": "UNREGISTERED_CHAIN_MEMO",
+      "expected_schema_types": [
+        "FAMILY_KOORCHIT",
+        "PRIVATE_SALE_MEMO"
+      ],
+      "predicted_types": [
+        "FAMILY_KOORCHIT",
+        "PRIVATE_SALE_MEMO"
+      ],
+      "classification_match": true,
+      "is_compound": true,
+      "vlm_escalate": true,
+      "vlm_reasons": [
+        "HINT_HANDWRITTEN_NOTE"
+      ],
+      "checked_fields": [
+        "partial_extent_acres",
+        "buyer"
+      ],
+      "matched_fields": [
+        "partial_extent_acres"
+      ],
+      "missed_fields": [
+        "buyer"
+      ],
+      "extractions": [
+        {
+          "source_file": "06_unregistered_chain_koorchit_and_sale_memo.png",
+          "document_type": "FAMILY_KOORCHIT",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": null,
+            "registration_date": "14-04-2010",
+            "sro_name": null,
+            "patta_number": null,
+            "survey_numbers": [],
+            "old_survey_numbers": [],
+            "resurvey_numbers": [],
+            "extent": {
+              "raw_text": "1.07 ஏக்கர்",
+              "acres": 1.07,
+              "hectares": 0.433
+            },
+            "parties": [],
+            "boundaries_nsew": null,
+            "encumbrance_entries": [],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [
+            "Recorded owner / pattadar reported deceased"
+          ],
+          "extraction_confidence": 0.689
+        },
+        {
+          "source_file": "06_unregistered_chain_koorchit_and_sale_memo.png",
+          "document_type": "PRIVATE_SALE_MEMO",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": null,
+            "registration_date": "22-06-2017",
+            "sro_name": null,
+            "patta_number": null,
+            "survey_numbers": [
+              "108/3A"
+            ],
+            "old_survey_numbers": [],
+            "resurvey_numbers": [],
+            "extent": {
+              "raw_text": "0.45 ஏக்கர்",
+              "acres": 0.45,
+              "hectares": 0.182
+            },
+            "parties": [
+              {
+                "role": "BUYER",
+                "name": "ஆர். கார்த்திகேயன்",
+                "father_or_spouse_name": null,
+                "status_note": null
+              }
+            ],
+            "boundaries_nsew": null,
+            "encumbrance_entries": [],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [],
+          "extraction_confidence": 0.829
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_d_heavily_entangled_estate",
+      "filename": "07_death_cert_and_moneylender_notice.pdf",
+      "gt_doc_type": "DEATH_CERT_AND_PRIVATE_NOTICE",
+      "expected_schema_types": [
+        "DEATH_CERTIFICATE",
+        "MONEYLENDER_NOTICE"
+      ],
+      "predicted_types": [
+        "DEATH_CERTIFICATE",
+        "MONEYLENDER_NOTICE"
+      ],
+      "classification_match": true,
+      "is_compound": true,
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "checked_fields": [],
+      "matched_fields": [],
+      "missed_fields": [],
+      "extractions": [
+        {
+          "source_file": "07_death_cert_and_moneylender_notice.pdf",
+          "document_type": "DEATH_CERTIFICATE",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": "D-2007-02-0194",
+            "registration_date": "02-07-2007",
+            "sro_name": null,
+            "patta_number": null,
+            "survey_numbers": [],
+            "old_survey_numbers": [],
+            "resurvey_numbers": [],
+            "extent": null,
+            "parties": [
+              {
+                "role": "DECEASED",
+                "name": "P. Velayutham",
+                "father_or_spouse_name": "Periyasamy Gounder",
+                "status_note": null
+              }
+            ],
+            "boundaries_nsew": null,
+            "encumbrance_entries": [],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [
+            "Recorded owner / pattadar reported deceased"
+          ],
+          "extraction_confidence": 0.812
+        },
+        {
+          "source_file": "07_death_cert_and_moneylender_notice.pdf",
+          "document_type": "MONEYLENDER_NOTICE",
+          "language_detected": [
+            "ta",
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": "KTF/REC/2026/408",
+            "registration_date": "04-09-2026",
+            "sro_name": null,
+            "patta_number": null,
+            "survey_numbers": [],
+            "old_survey_numbers": [],
+            "resurvey_numbers": [],
+            "extent": null,
+            "parties": [
+              {
+                "role": "LENDER",
+                "name": "K. THIRUMALAI FINANCE",
+                "father_or_spouse_name": null,
+                "status_note": null
+              },
+              {
+                "role": "BORROWER",
+                "name": "V. Murugan",
+                "father_or_spouse_name": "P. Velayutham",
+                "status_note": null
+              },
+              {
+                "role": "BORROWER",
+                "name": "V. Kumar",
+                "father_or_spouse_name": "P. Velayutham",
+                "status_note": null
+              }
+            ],
+            "boundaries_nsew": null,
+            "encumbrance_entries": [],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [
+            "Informal private moneylender notice holding deed custody"
+          ],
+          "extraction_confidence": 0.812
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_d_heavily_entangled_estate",
+      "filename": "08_lawyer_notice_and_rival_claim_suit.pdf",
+      "gt_doc_type": "LAWYER_NOTICE_AND_CIVIL_SUIT",
+      "expected_schema_types": [
+        "CIVIL_SUIT_SUMMONS",
+        "LAWYER_NOTICE"
+      ],
+      "predicted_types": [
+        "LAWYER_NOTICE",
+        "CIVIL_SUIT_SUMMONS"
+      ],
+      "classification_match": true,
+      "is_compound": true,
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "checked_fields": [
+        "suit_no"
+      ],
+      "matched_fields": [
+        "suit_no"
+      ],
+      "missed_fields": [],
+      "extractions": [
+        {
+          "source_file": "08_lawyer_notice_and_rival_claim_suit.pdf",
+          "document_type": "LAWYER_NOTICE",
+          "language_detected": [
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": "DRAFT/PNM/2026/77",
+            "registration_date": "12-10-2026",
+            "sro_name": null,
+            "patta_number": null,
+            "survey_numbers": [
+              "108/3A"
+            ],
+            "old_survey_numbers": [],
+            "resurvey_numbers": [
+              "108/3A"
+            ],
+            "extent": {
+              "raw_text": "2.14 Acres",
+              "acres": 2.14,
+              "hectares": 0.866
+            },
+            "parties": [
+              {
+                "role": "APPLICANT",
+                "name": "P. Velayutham",
+                "father_or_spouse_name": null,
+                "status_note": null
+              }
+            ],
+            "boundaries_nsew": null,
+            "encumbrance_entries": [],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [],
+          "extraction_confidence": 0.956
+        },
+        {
+          "source_file": "08_lawyer_notice_and_rival_claim_suit.pdf",
+          "document_type": "CIVIL_SUIT_SUMMONS",
+          "language_detected": [
+            "en"
+          ],
+          "extracted_fields": {
+            "document_number": "184/2025",
+            "registration_date": "22-06-2017",
+            "sro_name": null,
+            "patta_number": null,
+            "survey_numbers": [
+              "108/3A"
+            ],
+            "old_survey_numbers": [],
+            "resurvey_numbers": [
+              "108/3A"
+            ],
+            "extent": {
+              "raw_text": "0.45 Acres",
+              "acres": 0.45,
+              "hectares": 0.182
+            },
+            "parties": [
+              {
+                "role": "RIVAL_CLAIMANT",
+                "name": "R. Karthikeyan",
+                "father_or_spouse_name": null,
+                "status_note": null
+              },
+              {
+                "role": "DEFENDANT",
+                "name": "V. Murugan",
+                "father_or_spouse_name": null,
+                "status_note": null
+              },
+              {
+                "role": "DEFENDANT",
+                "name": "V. Kumar",
+                "father_or_spouse_name": null,
+                "status_note": null
+              }
+            ],
+            "boundaries_nsew": {
+              "north": "Eastern portion of Resurvey No. 108/3A based on the private sale agreement dated 22-06-2017",
+              "south": null,
+              "east": null,
+              "west": null
+            },
+            "encumbrance_entries": [],
+            "handwritten_margin_notes": []
+          },
+          "anomalies_observed": [
+            "Pending civil suit / rival ownership claim"
+          ],
+          "extraction_confidence": 0.956
+        }
+      ]
+    }
+  ]
+}

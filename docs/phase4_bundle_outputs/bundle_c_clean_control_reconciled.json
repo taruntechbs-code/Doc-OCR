@@ -1,0 +1,120 @@
+{
+  "bundle_id": "bundle_c_clean_control",
+  "document_count": 4,
+  "extraction_count": 4,
+  "vlm_escalated_files": [
+    "04_fmb_aligned_sketch.png"
+  ],
+  "fmb_spatial_reports": [
+    {
+      "filename": "04_fmb_aligned_sketch.png",
+      "resolution": "1785x1462",
+      "aspect_ratio": 1.221,
+      "solid_boundary_segments": 49,
+      "interior_hough_segments": 92,
+      "thin_dashed_row_hits": 12,
+      "worn_grid_cells": 8,
+      "luminance_p5": 211.0,
+      "laplacian_variance": 1241.6,
+      "dashed_partition_detected": false,
+      "worn_zone_detected": false,
+      "parsed_surveys": [
+        "205/122",
+        "205/1A2"
+      ],
+      "parsed_resurveys": [],
+      "parsed_extent": {
+        "raw_text": "2.10 ஏக்கர்",
+        "acres": 2.1,
+        "hectares": 0.85
+      },
+      "parsed_boundaries_nsew": {
+        "north": "௪.எண் 205/1A1 (M. Rajendran)",
+        "south": "௪.எண் 205/18 (30 அடி சாலை / Road)",
+        "east": null,
+        "west": null
+      },
+      "needs_vlm_geometry_review": true
+    }
+  ],
+  "survey_lineage": {
+    "old_surveys": [],
+    "resurveys": [],
+    "primary_surveys": [
+      "204/8",
+      "205/1",
+      "205/122",
+      "205/1A1",
+      "205/1A2",
+      "205/1B",
+      "206/3"
+    ],
+    "edges": []
+  },
+  "ocr_confusion_candidates": [
+    {
+      "raw_value": "205/18",
+      "canonical_candidate": "205/1B",
+      "source_files": [
+        "01_sale_deed_2018.pdf",
+        "04_fmb_aligned_sketch.png"
+      ],
+      "reason": "Boundary OCR homoglyph candidate (205/18 <-> 205/1B)"
+    }
+  ],
+  "entity_clusters": [
+    {
+      "canonical_name": "G. Narayanan",
+      "variants": [
+        "G. Narayanan"
+      ],
+      "roles": [
+        "VENDOR"
+      ],
+      "sources": [
+        "01_sale_deed_2018.pdf"
+      ],
+      "notes": []
+    },
+    {
+      "canonical_name": "S. Anitha",
+      "variants": [
+        "S. Anitha"
+      ],
+      "roles": [
+        "PATTADAR",
+        "VENDEE"
+      ],
+      "sources": [
+        "01_sale_deed_2018.pdf",
+        "02_mutated_patta_2025.pdf"
+      ],
+      "notes": []
+    }
+  ],
+  "discrepancies": [],
+  "readiness_assessment": {
+    "collateral_status": "COLLATERAL_ELIGIBLE",
+    "bankability_score": 96,
+    "discrepancy_count": 0
+  },
+  "temenos_collateral_bridge": {
+    "bridgeVersion": "1.0.0",
+    "targetSystem": "Temenos Transact / Origination Collateral Management",
+    "caseReference": "BUNDLE_C_CLEAN_CONTROL",
+    "loanApplicationId": "TEM-LOS-2026-75906",
+    "collateralAssessment": {
+      "collateralId": "COL-TN-204-8",
+      "collateralType": "AGRICULTURAL_SEMI_URBAN_LAND",
+      "collateralStatus": "COLLATERAL_ELIGIBLE",
+      "bankabilityScore": 96,
+      "riskTier": "A-CLEAR",
+      "eligibleLtvPercent": 75,
+      "evaluatedExtentAcres": 2.1,
+      "deedExtentAcres": 2.1,
+      "valuationHoldReason": "Clear mutated title and clean EC"
+    },
+    "detectedDiscrepancyFlags": [],
+    "collateralCureChecklist": []
+  }
+}

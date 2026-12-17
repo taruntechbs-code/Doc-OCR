@@ -1,0 +1,51 @@
+{
+  "source_file": "01_sro_sale_deed_1983_faded_scan.pdf",
+  "document_type": "SALE_DEED",
+  "language_detected": [
+    "ta",
+    "en"
+  ],
+  "extracted_fields": {
+    "document_number": "742/1983",
+    "registration_date": "11-03-1983",
+    "sro_name": "SRO Kundrathur",
+    "patta_number": "118",
+    "survey_numbers": [
+      "64/1",
+      "64/3"
+    ],
+    "old_survey_numbers": [
+      "64/2"
+    ],
+    "resurvey_numbers": [],
+    "extent": {
+      "raw_text": "2.25 ஏக்கர்",
+      "acres": 2.25,
+      "hectares": 0.911
+    },
+    "parties": [
+      {
+        "role": "VENDOR",
+        "name": "K. Thiruvengadam",
+        "father_or_spouse_name": "Kuppusamy Mudaliar",
+        "status_note": null
+      },
+      {
+        "role": "VENDEE",
+        "name": "P. Velayutham",
+        "father_or_spouse_name": "Periyasamy Gounder",
+        "status_note": null
+      }
+    ],
+    "boundaries_nsew": {
+      "north": "ச.எண் 64/1 (S.No. 64/1 - A. Gopalakrishnan நிலம்)",
+      "south": "ஊ ராட் வண்டிப் பாதை (Panchayat Cart Track)",
+      "east": "ச.எண் 65/3 (5 No. 65/3 - M. Rangasamy நிலம்)",
+      "west": "ச.எண் 64/3 (S.No. 64/3 - ஓடை / Odai Stream)"
+    },
+    "encumbrance_entries": [],
+    "handwritten_margin_notes": []
+  },
+  "anomalies_observed": [],
+  "extraction_confidence": 0.904
+}

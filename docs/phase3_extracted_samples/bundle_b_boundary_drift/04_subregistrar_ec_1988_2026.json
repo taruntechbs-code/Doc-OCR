@@ -1,0 +1,43 @@
+{
+  "source_file": "04_subregistrar_ec_1988_2026.pdf",
+  "document_type": "ENCUMBRANCE_CERTIFICATE",
+  "language_detected": [
+    "ta",
+    "en"
+  ],
+  "extracted_fields": {
+    "document_number": "EC/SRP/2026/001874",
+    "registration_date": "11-04-2026",
+    "sro_name": "SRO Sriperumbudur",
+    "patta_number": null,
+    "survey_numbers": [
+      "119/4A"
+    ],
+    "old_survey_numbers": [
+      "88/2"
+    ],
+    "resurvey_numbers": [
+      "119/4A"
+    ],
+    "extent": {
+      "raw_text": "0.85 ஏக்கர்",
+      "acres": 0.85,
+      "hectares": 0.344
+    },
+    "parties": [],
+    "boundaries_nsew": null,
+    "encumbrance_entries": [
+      {
+        "doc_no_year": "742/1989",
+        "nature": "Sale / Conveyance",
+        "executant": "P. Thirumalai",
+        "claimant": "",
+        "amount_inr": 72500.0,
+        "discharge_recorded": false
+      }
+    ],
+    "handwritten_margin_notes": []
+  },
+  "anomalies_observed": [],
+  "extraction_confidence": 0.931
+}

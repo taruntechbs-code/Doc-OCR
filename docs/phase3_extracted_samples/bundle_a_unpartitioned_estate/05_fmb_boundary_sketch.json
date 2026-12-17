@@ -1,0 +1,35 @@
+{
+  "source_file": "05_fmb_boundary_sketch.png",
+  "document_type": "FMB_SKETCH",
+  "language_detected": [
+    "ta",
+    "en"
+  ],
+  "extracted_fields": {
+    "document_number": null,
+    "registration_date": null,
+    "sro_name": null,
+    "patta_number": null,
+    "survey_numbers": [
+      "142/3B"
+    ],
+    "old_survey_numbers": [],
+    "resurvey_numbers": [],
+    "extent": {
+      "raw_text": "1.33 ஏக்கர்",
+      "acres": 1.33,
+      "hectares": 0.538
+    },
+    "parties": [],
+    "boundaries_nsew": {
+      "north": "ச௪.எண் 142/3A (R. Venkataraman)",
+      "south": "௪.எண் 142/4 (வண்டிப் பாதை / Cart Track)",
+      "east": null,
+      "west": null
+    },
+    "encumbrance_entries": [],
+    "handwritten_margin_notes": []
+  },
+  "anomalies_observed": [],
+  "extraction_confidence": 0.723
+}

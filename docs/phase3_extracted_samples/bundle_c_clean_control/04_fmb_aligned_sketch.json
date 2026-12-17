@@ -1,0 +1,36 @@
+{
+  "source_file": "04_fmb_aligned_sketch.png",
+  "document_type": "FMB_SKETCH",
+  "language_detected": [
+    "ta",
+    "en"
+  ],
+  "extracted_fields": {
+    "document_number": null,
+    "registration_date": null,
+    "sro_name": null,
+    "patta_number": null,
+    "survey_numbers": [
+      "205/122",
+      "205/1A2"
+    ],
+    "old_survey_numbers": [],
+    "resurvey_numbers": [],
+    "extent": {
+      "raw_text": "2.10 ஏக்கர்",
+      "acres": 2.1,
+      "hectares": 0.85
+    },
+    "parties": [],
+    "boundaries_nsew": {
+      "north": "௪.எண் 205/1A1 (M. Rajendran)",
+      "south": "௪.எண் 205/18 (30 அடி சாலை / Road)",
+      "east": null,
+      "west": null
+    },
+    "encumbrance_entries": [],
+    "handwritten_margin_notes": []
+  },
+  "anomalies_observed": [],
+  "extraction_confidence": 0.751
+}

@@ -1,0 +1,49 @@
+{
+  "source_file": "04_subregistrar_ec_1990_2026.pdf",
+  "document_type": "ENCUMBRANCE_CERTIFICATE",
+  "language_detected": [
+    "ta",
+    "en"
+  ],
+  "extracted_fields": {
+    "document_number": "EC/TBM/2026/004192",
+    "registration_date": "10-04-2026",
+    "sro_name": "SRO Tambaram",
+    "patta_number": null,
+    "survey_numbers": [
+      "142/38"
+    ],
+    "old_survey_numbers": [],
+    "resurvey_numbers": [],
+    "extent": {
+      "raw_text": "1.40 ஏக்கர்",
+      "acres": 1.4,
+      "hectares": 0.567
+    },
+    "parties": [],
+    "boundaries_nsew": null,
+    "encumbrance_entries": [
+      {
+        "doc_no_year": "1482/1994",
+        "nature": "Unknown",
+        "executant": "",
+        "claimant": "",
+        "amount_inr": null,
+        "discharge_recorded": false
+      },
+      {
+        "doc_no_year": "3915/2008",
+        "nature": "Simple Mortgage",
+        "executant": "M. Loganathan",
+        "claimant": "K. Subramanian; K. Subramanian",
+        "amount_inr": 350000.0,
+        "discharge_recorded": false
+      }
+    ],
+    "handwritten_margin_notes": []
+  },
+  "anomalies_observed": [
+    "Undischarged mortgage encumbrance active"
+  ],
+  "extraction_confidence": 0.929
+}

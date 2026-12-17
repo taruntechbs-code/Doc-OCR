@@ -1,0 +1,2448 @@
+{
+  "engine": {
+    "selected": "tesserocr / Tesseract LSTM (tam+eng, tessdata_fast)",
+    "tesseract_version": "tesseract 5.5.4",
+    "tessdata_files": {
+      "tam.traineddata": {
+        "bytes": 3237963,
+        "mb": 3.09,
+        "sha256": "d02fbec24be4b07e32e80d0ccfc3b6b67a3c5d61c9d0a7c8532677990912c6ec"
+      },
+      "eng.traineddata": {
+        "bytes": 4113088,
+        "mb": 3.92,
+        "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+      }
+    },
+    "skipped_candidates": [
+      {
+        "name": "monkt/paddleocr-onnx (det.onnx + languages/tamil/rec.onnx + dict.txt)",
+        "reason": "Verified via HTTP HEAD/GET: detection/v5/det.onnx is 88.0 MB (~84 MiB), rec.onnx is 8.97 MB, and languages/tamil/dict.txt contains only 128 tokens (incomplete English/punctuation coverage), making it impractical for offline bilingual mobile APK size and mixed Tamil+English land record fidelity."
+      }
+    ]
+  },
+  "documents": [
+    {
+      "bundle": "bundle_a_unpartitioned_estate",
+      "filename": "01_sale_deed_1994.pdf",
+      "doc_type": "SALE_DEED",
+      "hint": "PRINTED_FORM_OR_DEED",
+      "page_count": 2,
+      "raw_avg_conf": 0.8789,
+      "preprocessed_avg_conf": 0.8754,
+      "raw_latency_ms": 3609,
+      "preprocessed_latency_ms": 2542,
+      "script": {
+        "script_detected": "MIXED_TAMIL_LATIN",
+        "non_ws_chars": 3039,
+        "tamil_chars": 723,
+        "latin_chars": 1786,
+        "digit_chars": 175,
+        "noise_chars": 83,
+        "tamil_ratio": 0.2379,
+        "latin_ratio": 0.5877,
+        "digit_ratio": 0.0576,
+        "noise_ratio": 0.0273
+      },
+      "anchors_checked": [
+        "1482/1994",
+        "Subramanian",
+        "142/3B",
+        "1.4",
+        "Madambakkam"
+      ],
+      "raw_anchors_matched": [
+        "1482/1994",
+        "Subramanian",
+        "142/3B",
+        "1.4",
+        "Madambakkam"
+      ],
+      "preprocessed_anchors_matched": [
+        "1482/1994",
+        "Subramanian",
+        "142/3B",
+        "1.4",
+        "Madambakkam"
+      ],
+      "raw_recall": "5/5",
+      "preprocessed_recall": "5/5",
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "pages_raw": [
+        {
+          "word_count": 306,
+          "mean_conf": 0.897,
+          "median_conf": 0.95,
+          "latency_ms": 2009,
+          "script": {
+            "script_detected": "LATIN",
+            "non_ws_chars": 1667,
+            "tamil_chars": 234,
+            "latin_chars": 1198,
+            "digit_chars": 92,
+            "noise_chars": 30,
+            "tamil_ratio": 0.1404,
+            "latin_ratio": 0.7187,
+            "digit_ratio": 0.0552,
+            "noise_ratio": 0.018
+          },
+          "page": 1
+        },
+        {
+          "word_count": 237,
+          "mean_conf": 0.8608,
+          "median_conf": 0.93,
+          "latency_ms": 1600,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1078,
+            "tamil_chars": 381,
+            "latin_chars": 454,
+            "digit_chars": 89,
+            "noise_chars": 43,
+            "tamil_ratio": 0.3534,
+            "latin_ratio": 0.4212,
+            "digit_ratio": 0.0826,
+            "noise_ratio": 0.0399
+          },
+          "page": 2
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 318,
+          "mean_conf": 0.8968,
+          "median_conf": 0.95,
+          "latency_ms": 1362,
+          "script": {
+            "script_detected": "LATIN",
+            "non_ws_chars": 1643,
+            "tamil_chars": 231,
+            "latin_chars": 1174,
+            "digit_chars": 91,
+            "noise_chars": 31,
+            "tamil_ratio": 0.1406,
+            "latin_ratio": 0.7145,
+            "digit_ratio": 0.0554,
+            "noise_ratio": 0.0189
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 511.18,
+            "p5": 145.0,
+            "p50": 220.0,
+            "p95": 235.0,
+            "contrast_spread": 90.0
+          }
+        },
+        {
+          "word_count": 265,
+          "mean_conf": 0.854,
+          "median_conf": 0.93,
+          "latency_ms": 1180,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1304,
+            "tamil_chars": 492,
+            "latin_chars": 546,
+            "digit_chars": 82,
+            "noise_chars": 52,
+            "tamil_ratio": 0.3773,
+            "latin_ratio": 0.4187,
+            "digit_ratio": 0.0629,
+            "noise_ratio": 0.0399
+          },
+          "page": 2,
+          "quality": {
+            "laplacian_var": 511.59,
+            "p5": 154.0,
+            "p50": 218.0,
+            "p95": 234.0,
+            "contrast_spread": 80.0
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_a_unpartitioned_estate",
+      "filename": "02_taluk_patta_chitta_2025.pdf",
+      "doc_type": "PATTA_CHITTA",
+      "hint": "PRINTED_FORM_OR_DEED",
+      "page_count": 1,
+      "raw_avg_conf": 0.9074,
+      "preprocessed_avg_conf": 0.9084,
+      "raw_latency_ms": 1764,
+      "preprocessed_latency_ms": 1277,
+      "script": {
+        "script_detected": "MIXED_TAMIL_LATIN",
+        "non_ws_chars": 1469,
+        "tamil_chars": 638,
+        "latin_chars": 620,
+        "digit_chars": 49,
+        "noise_chars": 54,
+        "tamil_ratio": 0.4343,
+        "latin_ratio": 0.4221,
+        "digit_ratio": 0.0334,
+        "noise_ratio": 0.0368
+      },
+      "anchors_checked": [
+        "814",
+        "Subramaniyan",
+        "142/3B",
+        "1.33",
+        "140",
+        "Madambakkam"
+      ],
+      "raw_anchors_matched": [
+        "814",
+        "Subramaniyan",
+        "142/3B",
+        "Madambakkam"
+      ],
+      "preprocessed_anchors_matched": [
+        "814",
+        "Subramaniyan",
+        "1.33",
+        "Madambakkam"
+      ],
+      "raw_recall": "4/6",
+      "preprocessed_recall": "4/6",
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "pages_raw": [
+        {
+          "word_count": 266,
+          "mean_conf": 0.9074,
+          "median_conf": 0.95,
+          "latency_ms": 1764,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1375,
+            "tamil_chars": 600,
+            "latin_chars": 592,
+            "digit_chars": 43,
+            "noise_chars": 52,
+            "tamil_ratio": 0.4364,
+            "latin_ratio": 0.4305,
+            "digit_ratio": 0.0313,
+            "noise_ratio": 0.0378
+          },
+          "page": 1
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 321,
+          "mean_conf": 0.9084,
+          "median_conf": 0.95,
+          "latency_ms": 1277,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1423,
+            "tamil_chars": 638,
+            "latin_chars": 587,
+            "digit_chars": 48,
+            "noise_chars": 54,
+            "tamil_ratio": 0.4483,
+            "latin_ratio": 0.4125,
+            "digit_ratio": 0.0337,
+            "noise_ratio": 0.0379
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 649.58,
+            "p5": 120.0,
+            "p50": 231.0,
+            "p95": 242.0,
+            "contrast_spread": 122.0
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_a_unpartitioned_estate",
+      "filename": "03_vao_adangal_handwritten_note.png",
+      "doc_type": "VAO_ADANGAL",
+      "hint": "HANDWRITTEN_NOTE",
+      "page_count": 1,
+      "raw_avg_conf": 0.8695,
+      "preprocessed_avg_conf": 0.838,
+      "raw_latency_ms": 1024,
+      "preprocessed_latency_ms": 1079,
+      "script": {
+        "script_detected": "MIXED_TAMIL_LATIN",
+        "non_ws_chars": 1438,
+        "tamil_chars": 608,
+        "latin_chars": 536,
+        "digit_chars": 98,
+        "noise_chars": 64,
+        "tamil_ratio": 0.4228,
+        "latin_ratio": 0.3727,
+        "digit_ratio": 0.0682,
+        "noise_ratio": 0.0445
+      },
+      "anchors_checked": [
+        "2012",
+        "140",
+        "420",
+        "Madambakkam"
+      ],
+      "raw_anchors_matched": [
+        "2012",
+        "140",
+        "420",
+        "Madambakkam"
+      ],
+      "preprocessed_anchors_matched": [
+        "2012",
+        "140",
+        "420",
+        "Madambakkam"
+      ],
+      "raw_recall": "4/4",
+      "preprocessed_recall": "4/4",
+      "vlm_escalate": true,
+      "vlm_reasons": [
+        "HINT_HANDWRITTEN_NOTE"
+      ],
+      "pages_raw": [
+        {
+          "word_count": 256,
+          "mean_conf": 0.8695,
+          "median_conf": 0.93,
+          "latency_ms": 1024,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1360,
+            "tamil_chars": 567,
+            "latin_chars": 526,
+            "digit_chars": 91,
+            "noise_chars": 54,
+            "tamil_ratio": 0.4169,
+            "latin_ratio": 0.3868,
+            "digit_ratio": 0.0669,
+            "noise_ratio": 0.0397
+          },
+          "page": 1
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 284,
+          "mean_conf": 0.838,
+          "median_conf": 0.92,
+          "latency_ms": 1079,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1396,
+            "tamil_chars": 608,
+            "latin_chars": 505,
+            "digit_chars": 97,
+            "noise_chars": 64,
+            "tamil_ratio": 0.4355,
+            "latin_ratio": 0.3617,
+            "digit_ratio": 0.0695,
+            "noise_ratio": 0.0458
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 2664.89,
+            "p5": 156.0,
+            "p50": 221.0,
+            "p95": 239.0,
+            "contrast_spread": 83.0
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_a_unpartitioned_estate",
+      "filename": "04_subregistrar_ec_1990_2026.pdf",
+      "doc_type": "ENCUMBRANCE_CERTIFICATE",
+      "hint": "PRINTED_FORM_OR_DEED",
+      "page_count": 1,
+      "raw_avg_conf": 0.8768,
+      "preprocessed_avg_conf": 0.8913,
+      "raw_latency_ms": 1794,
+      "preprocessed_latency_ms": 1300,
+      "script": {
+        "script_detected": "MIXED_TAMIL_LATIN",
+        "non_ws_chars": 1491,
+        "tamil_chars": 534,
+        "latin_chars": 557,
+        "digit_chars": 191,
+        "noise_chars": 59,
+        "tamil_ratio": 0.3581,
+        "latin_ratio": 0.3736,
+        "digit_ratio": 0.1281,
+        "noise_ratio": 0.0396
+      },
+      "anchors_checked": [
+        "3915/2008",
+        "PACCS",
+        "Madambakkam"
+      ],
+      "raw_anchors_matched": [
+        "3915/2008",
+        "PACCS",
+        "Madambakkam"
+      ],
+      "preprocessed_anchors_matched": [
+        "3915/2008",
+        "PACCS",
+        "Madambakkam"
+      ],
+      "raw_recall": "3/3",
+      "preprocessed_recall": "3/3",
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "pages_raw": [
+        {
+          "word_count": 285,
+          "mean_conf": 0.8768,
+          "median_conf": 0.95,
+          "latency_ms": 1794,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1465,
+            "tamil_chars": 546,
+            "latin_chars": 535,
+            "digit_chars": 185,
+            "noise_chars": 60,
+            "tamil_ratio": 0.3727,
+            "latin_ratio": 0.3652,
+            "digit_ratio": 0.1263,
+            "noise_ratio": 0.041
+          },
+          "page": 1
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 339,
+          "mean_conf": 0.8913,
+          "median_conf": 0.95,
+          "latency_ms": 1300,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1445,
+            "tamil_chars": 534,
+            "latin_chars": 524,
+            "digit_chars": 190,
+            "noise_chars": 59,
+            "tamil_ratio": 0.3696,
+            "latin_ratio": 0.3626,
+            "digit_ratio": 0.1315,
+            "noise_ratio": 0.0408
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 605.51,
+            "p5": 146.0,
+            "p50": 233.0,
+            "p95": 243.0,
+            "contrast_spread": 97.0
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_a_unpartitioned_estate",
+      "filename": "05_fmb_boundary_sketch.png",
+      "doc_type": "FMB_SKETCH",
+      "hint": "FMB_SKETCH",
+      "page_count": 1,
+      "raw_avg_conf": 0.835,
+      "preprocessed_avg_conf": 0.7898,
+      "raw_latency_ms": 547,
+      "preprocessed_latency_ms": 534,
+      "script": {
+        "script_detected": "MIXED_TAMIL_LATIN",
+        "non_ws_chars": 621,
+        "tamil_chars": 240,
+        "latin_chars": 211,
+        "digit_chars": 59,
+        "noise_chars": 22,
+        "tamil_ratio": 0.3865,
+        "latin_ratio": 0.3398,
+        "digit_ratio": 0.095,
+        "noise_ratio": 0.0354
+      },
+      "anchors_checked": [
+        "142/3B",
+        "0.538",
+        "1.33"
+      ],
+      "raw_anchors_matched": [
+        "142/3B",
+        "0.538",
+        "1.33"
+      ],
+      "preprocessed_anchors_matched": [
+        "142/3B",
+        "0.538",
+        "1.33"
+      ],
+      "raw_recall": "3/3",
+      "preprocessed_recall": "3/3",
+      "vlm_escalate": true,
+      "vlm_reasons": [
+        "HINT_FMB_SKETCH"
+      ],
+      "pages_raw": [
+        {
+          "word_count": 104,
+          "mean_conf": 0.835,
+          "median_conf": 0.925,
+          "latency_ms": 547,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 579,
+            "tamil_chars": 237,
+            "latin_chars": 182,
+            "digit_chars": 57,
+            "noise_chars": 23,
+            "tamil_ratio": 0.4093,
+            "latin_ratio": 0.3143,
+            "digit_ratio": 0.0984,
+            "noise_ratio": 0.0397
+          },
+          "page": 1
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 109,
+          "mean_conf": 0.7898,
+          "median_conf": 0.91,
+          "latency_ms": 534,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 585,
+            "tamil_chars": 240,
+            "latin_chars": 186,
+            "digit_chars": 58,
+            "noise_chars": 22,
+            "tamil_ratio": 0.4103,
+            "latin_ratio": 0.3179,
+            "digit_ratio": 0.0991,
+            "noise_ratio": 0.0376
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 1226.62,
+            "p5": 203.0,
+            "p50": 232.0,
+            "p95": 239.0,
+            "contrast_spread": 36.0
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_a_unpartitioned_estate",
+      "filename": "06_unregistered_koorchit_2012.png",
+      "doc_type": "UNREGISTERED_KOORCHIT",
+      "hint": "HANDWRITTEN_NOTE",
+      "page_count": 1,
+      "raw_avg_conf": 0.8671,
+      "preprocessed_avg_conf": 0.8443,
+      "raw_latency_ms": 583,
+      "preprocessed_latency_ms": 585,
+      "script": {
+        "script_detected": "MIXED_TAMIL_LATIN",
+        "non_ws_chars": 553,
+        "tamil_chars": 138,
+        "latin_chars": 272,
+        "digit_chars": 49,
+        "noise_chars": 20,
+        "tamil_ratio": 0.2495,
+        "latin_ratio": 0.4919,
+        "digit_ratio": 0.0886,
+        "noise_ratio": 0.0362
+      },
+      "anchors_checked": [
+        "50",
+        "40",
+        "Meenakshi"
+      ],
+      "raw_anchors_matched": [
+        "50",
+        "40"
+      ],
+      "preprocessed_anchors_matched": [
+        "50",
+        "40"
+      ],
+      "raw_recall": "2/3",
+      "preprocessed_recall": "2/3",
+      "vlm_escalate": true,
+      "vlm_reasons": [
+        "HINT_HANDWRITTEN_NOTE"
+      ],
+      "pages_raw": [
+        {
+          "word_count": 156,
+          "mean_conf": 0.8671,
+          "median_conf": 0.95,
+          "latency_ms": 583,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 488,
+            "tamil_chars": 124,
+            "latin_chars": 268,
+            "digit_chars": 25,
+            "noise_chars": 17,
+            "tamil_ratio": 0.2541,
+            "latin_ratio": 0.5492,
+            "digit_ratio": 0.0512,
+            "noise_ratio": 0.0348
+          },
+          "page": 1
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 173,
+          "mean_conf": 0.8443,
+          "median_conf": 0.94,
+          "latency_ms": 585,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 511,
+            "tamil_chars": 138,
+            "latin_chars": 241,
+            "digit_chars": 48,
+            "noise_chars": 20,
+            "tamil_ratio": 0.2701,
+            "latin_ratio": 0.4716,
+            "digit_ratio": 0.0939,
+            "noise_ratio": 0.0391
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 1515.73,
+            "p5": 139.0,
+            "p50": 213.0,
+            "p95": 238.0,
+            "contrast_spread": 99.0
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_a_unpartitioned_estate",
+      "filename": "07_lawyer_preliminary_note_2025.pdf",
+      "doc_type": "LAWYER_SCRUTINY_NOTE",
+      "hint": "PRINTED_FORM_OR_DEED",
+      "page_count": 1,
+      "raw_avg_conf": 0.93,
+      "preprocessed_avg_conf": 0.9362,
+      "raw_latency_ms": 1234,
+      "preprocessed_latency_ms": 880,
+      "script": {
+        "script_detected": "LATIN",
+        "non_ws_chars": 1385,
+        "tamil_chars": 33,
+        "latin_chars": 1159,
+        "digit_chars": 85,
+        "noise_chars": 6,
+        "tamil_ratio": 0.0238,
+        "latin_ratio": 0.8368,
+        "digit_ratio": 0.0614,
+        "noise_ratio": 0.0043
+      },
+      "anchors_checked": [
+        "2011"
+      ],
+      "raw_anchors_matched": [
+        "2011"
+      ],
+      "preprocessed_anchors_matched": [
+        "2011"
+      ],
+      "raw_recall": "1/1",
+      "preprocessed_recall": "1/1",
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "pages_raw": [
+        {
+          "word_count": 220,
+          "mean_conf": 0.93,
+          "median_conf": 0.96,
+          "latency_ms": 1234,
+          "script": {
+            "script_detected": "LATIN",
+            "non_ws_chars": 1335,
+            "tamil_chars": 25,
+            "latin_chars": 1130,
+            "digit_chars": 84,
+            "noise_chars": 6,
+            "tamil_ratio": 0.0187,
+            "latin_ratio": 0.8464,
+            "digit_ratio": 0.0629,
+            "noise_ratio": 0.0045
+          },
+          "page": 1
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 229,
+          "mean_conf": 0.9362,
+          "median_conf": 0.96,
+          "latency_ms": 880,
+          "script": {
+            "script_detected": "LATIN",
+            "non_ws_chars": 1339,
+            "tamil_chars": 33,
+            "latin_chars": 1126,
+            "digit_chars": 84,
+            "noise_chars": 6,
+            "tamil_ratio": 0.0246,
+            "latin_ratio": 0.8409,
+            "digit_ratio": 0.0627,
+            "noise_ratio": 0.0045
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 473.23,
+            "p5": 190.0,
+            "p50": 238.0,
+            "p95": 244.0,
+            "contrast_spread": 54.0
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_b_boundary_drift",
+      "filename": "01_pre_resurvey_sale_deed_1989.pdf",
+      "doc_type": "SALE_DEED",
+      "hint": "PRINTED_FORM_OR_DEED",
+      "page_count": 2,
+      "raw_avg_conf": 0.8427,
+      "preprocessed_avg_conf": 0.8919,
+      "raw_latency_ms": 3454,
+      "preprocessed_latency_ms": 2445,
+      "script": {
+        "script_detected": "MIXED_TAMIL_LATIN",
+        "non_ws_chars": 3042,
+        "tamil_chars": 709,
+        "latin_chars": 1810,
+        "digit_chars": 179,
+        "noise_chars": 74,
+        "tamil_ratio": 0.2331,
+        "latin_ratio": 0.595,
+        "digit_ratio": 0.0588,
+        "noise_ratio": 0.0243
+      },
+      "anchors_checked": [
+        "742/1989",
+        "88/2",
+        "Survey",
+        "88/1",
+        "Muthusamy",
+        "0.85",
+        "Nemili"
+      ],
+      "raw_anchors_matched": [
+        "742/1989",
+        "88/2",
+        "Survey",
+        "0.85",
+        "Nemili"
+      ],
+      "preprocessed_anchors_matched": [
+        "742/1989",
+        "88/2",
+        "Survey",
+        "88/1",
+        "Muthusamy",
+        "0.85",
+        "Nemili"
+      ],
+      "raw_recall": "5/7",
+      "preprocessed_recall": "7/7",
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "pages_raw": [
+        {
+          "word_count": 358,
+          "mean_conf": 0.8959,
+          "median_conf": 0.95,
+          "latency_ms": 2060,
+          "script": {
+            "script_detected": "LATIN",
+            "non_ws_chars": 1739,
+            "tamil_chars": 237,
+            "latin_chars": 1228,
+            "digit_chars": 115,
+            "noise_chars": 30,
+            "tamil_ratio": 0.1363,
+            "latin_ratio": 0.7062,
+            "digit_ratio": 0.0661,
+            "noise_ratio": 0.0173
+          },
+          "page": 1
+        },
+        {
+          "word_count": 213,
+          "mean_conf": 0.7894,
+          "median_conf": 0.92,
+          "latency_ms": 1394,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 928,
+            "tamil_chars": 346,
+            "latin_chars": 389,
+            "digit_chars": 56,
+            "noise_chars": 36,
+            "tamil_ratio": 0.3728,
+            "latin_ratio": 0.4192,
+            "digit_ratio": 0.0603,
+            "noise_ratio": 0.0388
+          },
+          "page": 2
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 310,
+          "mean_conf": 0.9086,
+          "median_conf": 0.95,
+          "latency_ms": 1333,
+          "script": {
+            "script_detected": "LATIN",
+            "non_ws_chars": 1658,
+            "tamil_chars": 238,
+            "latin_chars": 1182,
+            "digit_chars": 96,
+            "noise_chars": 30,
+            "tamil_ratio": 0.1435,
+            "latin_ratio": 0.7129,
+            "digit_ratio": 0.0579,
+            "noise_ratio": 0.0181
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 511.99,
+            "p5": 145.0,
+            "p50": 220.0,
+            "p95": 235.0,
+            "contrast_spread": 90.0
+          }
+        },
+        {
+          "word_count": 263,
+          "mean_conf": 0.8752,
+          "median_conf": 0.93,
+          "latency_ms": 1112,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1292,
+            "tamil_chars": 471,
+            "latin_chars": 562,
+            "digit_chars": 81,
+            "noise_chars": 44,
+            "tamil_ratio": 0.3646,
+            "latin_ratio": 0.435,
+            "digit_ratio": 0.0627,
+            "noise_ratio": 0.0341
+          },
+          "page": 2,
+          "quality": {
+            "laplacian_var": 513.39,
+            "p5": 153.0,
+            "p50": 217.0,
+            "p95": 234.0,
+            "contrast_spread": 81.0
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_b_boundary_drift",
+      "filename": "02_current_patta_resurvey_2025.pdf",
+      "doc_type": "PATTA_CHITTA",
+      "hint": "PRINTED_FORM_OR_DEED",
+      "page_count": 1,
+      "raw_avg_conf": 0.9107,
+      "preprocessed_avg_conf": 0.915,
+      "raw_latency_ms": 1796,
+      "preprocessed_latency_ms": 1240,
+      "script": {
+        "script_detected": "MIXED_TAMIL_LATIN",
+        "non_ws_chars": 1478,
+        "tamil_chars": 604,
+        "latin_chars": 645,
+        "digit_chars": 56,
+        "noise_chars": 52,
+        "tamil_ratio": 0.4087,
+        "latin_ratio": 0.4364,
+        "digit_ratio": 0.0379,
+        "noise_ratio": 0.0352
+      },
+      "anchors_checked": [
+        "1192",
+        "119/4A",
+        "0.85",
+        "Nemili"
+      ],
+      "raw_anchors_matched": [
+        "1192",
+        "119/4A",
+        "Nemili"
+      ],
+      "preprocessed_anchors_matched": [
+        "1192",
+        "119/4A",
+        "Nemili"
+      ],
+      "raw_recall": "3/4",
+      "preprocessed_recall": "3/4",
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "pages_raw": [
+        {
+          "word_count": 310,
+          "mean_conf": 0.9107,
+          "median_conf": 0.95,
+          "latency_ms": 1796,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1403,
+            "tamil_chars": 590,
+            "latin_chars": 608,
+            "digit_chars": 57,
+            "noise_chars": 49,
+            "tamil_ratio": 0.4205,
+            "latin_ratio": 0.4334,
+            "digit_ratio": 0.0406,
+            "noise_ratio": 0.0349
+          },
+          "page": 1
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 303,
+          "mean_conf": 0.915,
+          "median_conf": 0.95,
+          "latency_ms": 1240,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1432,
+            "tamil_chars": 604,
+            "latin_chars": 612,
+            "digit_chars": 55,
+            "noise_chars": 52,
+            "tamil_ratio": 0.4218,
+            "latin_ratio": 0.4274,
+            "digit_ratio": 0.0384,
+            "noise_ratio": 0.0363
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 654.96,
+            "p5": 120.0,
+            "p50": 231.0,
+            "p95": 241.0,
+            "contrast_spread": 121.0
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_b_boundary_drift",
+      "filename": "03_fmb_boundary_conflict_sketch.png",
+      "doc_type": "FMB_SKETCH",
+      "hint": "FMB_SKETCH",
+      "page_count": 1,
+      "raw_avg_conf": 0.8431,
+      "preprocessed_avg_conf": 0.816,
+      "raw_latency_ms": 523,
+      "preprocessed_latency_ms": 569,
+      "script": {
+        "script_detected": "MIXED_TAMIL_LATIN",
+        "non_ws_chars": 668,
+        "tamil_chars": 245,
+        "latin_chars": 249,
+        "digit_chars": 60,
+        "noise_chars": 22,
+        "tamil_ratio": 0.3668,
+        "latin_ratio": 0.3728,
+        "digit_ratio": 0.0898,
+        "noise_ratio": 0.0329
+      },
+      "anchors_checked": [
+        "119/4A",
+        "120/2",
+        "Poramboke",
+        "Canal"
+      ],
+      "raw_anchors_matched": [
+        "119/4A",
+        "120/2",
+        "Poramboke",
+        "Canal"
+      ],
+      "preprocessed_anchors_matched": [
+        "119/4A",
+        "120/2",
+        "Poramboke",
+        "Canal"
+      ],
+      "raw_recall": "4/4",
+      "preprocessed_recall": "4/4",
+      "vlm_escalate": true,
+      "vlm_reasons": [
+        "HINT_FMB_SKETCH"
+      ],
+      "pages_raw": [
+        {
+          "word_count": 110,
+          "mean_conf": 0.8431,
+          "median_conf": 0.92,
+          "latency_ms": 523,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 589,
+            "tamil_chars": 233,
+            "latin_chars": 195,
+            "digit_chars": 60,
+            "noise_chars": 23,
+            "tamil_ratio": 0.3956,
+            "latin_ratio": 0.3311,
+            "digit_ratio": 0.1019,
+            "noise_ratio": 0.039
+          },
+          "page": 1
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 122,
+          "mean_conf": 0.816,
+          "median_conf": 0.92,
+          "latency_ms": 569,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 632,
+            "tamil_chars": 245,
+            "latin_chars": 224,
+            "digit_chars": 59,
+            "noise_chars": 22,
+            "tamil_ratio": 0.3877,
+            "latin_ratio": 0.3544,
+            "digit_ratio": 0.0934,
+            "noise_ratio": 0.0348
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 1267.29,
+            "p5": 205.0,
+            "p50": 232.0,
+            "p95": 239.0,
+            "contrast_spread": 34.0
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_b_boundary_drift",
+      "filename": "04_subregistrar_ec_1988_2026.pdf",
+      "doc_type": "ENCUMBRANCE_CERTIFICATE",
+      "hint": "PRINTED_FORM_OR_DEED",
+      "page_count": 1,
+      "raw_avg_conf": 0.8816,
+      "preprocessed_avg_conf": 0.8935,
+      "raw_latency_ms": 1515,
+      "preprocessed_latency_ms": 1088,
+      "script": {
+        "script_detected": "MIXED_TAMIL_LATIN",
+        "non_ws_chars": 1235,
+        "tamil_chars": 414,
+        "latin_chars": 559,
+        "digit_chars": 94,
+        "noise_chars": 46,
+        "tamil_ratio": 0.3352,
+        "latin_ratio": 0.4526,
+        "digit_ratio": 0.0761,
+        "noise_ratio": 0.0372
+      },
+      "anchors_checked": [
+        "Nemili"
+      ],
+      "raw_anchors_matched": [
+        "Nemili"
+      ],
+      "preprocessed_anchors_matched": [
+        "Nemili"
+      ],
+      "raw_recall": "1/1",
+      "preprocessed_recall": "1/1",
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "pages_raw": [
+        {
+          "word_count": 238,
+          "mean_conf": 0.8816,
+          "median_conf": 0.95,
+          "latency_ms": 1515,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1251,
+            "tamil_chars": 429,
+            "latin_chars": 547,
+            "digit_chars": 113,
+            "noise_chars": 50,
+            "tamil_ratio": 0.3429,
+            "latin_ratio": 0.4373,
+            "digit_ratio": 0.0903,
+            "noise_ratio": 0.04
+          },
+          "page": 1
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 209,
+          "mean_conf": 0.8935,
+          "median_conf": 0.94,
+          "latency_ms": 1088,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1189,
+            "tamil_chars": 414,
+            "latin_chars": 526,
+            "digit_chars": 93,
+            "noise_chars": 46,
+            "tamil_ratio": 0.3482,
+            "latin_ratio": 0.4424,
+            "digit_ratio": 0.0782,
+            "noise_ratio": 0.0387
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 532.98,
+            "p5": 159.0,
+            "p50": 233.0,
+            "p95": 243.0,
+            "contrast_spread": 84.0
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_c_clean_control",
+      "filename": "01_sale_deed_2018.pdf",
+      "doc_type": "SALE_DEED",
+      "hint": "PRINTED_FORM_OR_DEED",
+      "page_count": 2,
+      "raw_avg_conf": 0.8621,
+      "preprocessed_avg_conf": 0.8801,
+      "raw_latency_ms": 3592,
+      "preprocessed_latency_ms": 2419,
+      "script": {
+        "script_detected": "MIXED_TAMIL_LATIN",
+        "non_ws_chars": 3118,
+        "tamil_chars": 734,
+        "latin_chars": 1827,
+        "digit_chars": 203,
+        "noise_chars": 80,
+        "tamil_ratio": 0.2354,
+        "latin_ratio": 0.586,
+        "digit_ratio": 0.0651,
+        "noise_ratio": 0.0257
+      },
+      "anchors_checked": [
+        "4210/2018",
+        "Anitha",
+        "205/1A2",
+        "2.1",
+        "Kattupakkam"
+      ],
+      "raw_anchors_matched": [
+        "4210/2018",
+        "Anitha",
+        "205/1A2",
+        "2.1",
+        "Kattupakkam"
+      ],
+      "preprocessed_anchors_matched": [
+        "4210/2018",
+        "Anitha",
+        "205/1A2",
+        "2.1",
+        "Kattupakkam"
+      ],
+      "raw_recall": "5/5",
+      "preprocessed_recall": "5/5",
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "pages_raw": [
+        {
+          "word_count": 325,
+          "mean_conf": 0.8941,
+          "median_conf": 0.96,
+          "latency_ms": 1996,
+          "script": {
+            "script_detected": "LATIN",
+            "non_ws_chars": 1747,
+            "tamil_chars": 260,
+            "latin_chars": 1211,
+            "digit_chars": 119,
+            "noise_chars": 35,
+            "tamil_ratio": 0.1488,
+            "latin_ratio": 0.6932,
+            "digit_ratio": 0.0681,
+            "noise_ratio": 0.02
+          },
+          "page": 1
+        },
+        {
+          "word_count": 219,
+          "mean_conf": 0.8301,
+          "median_conf": 0.93,
+          "latency_ms": 1596,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1000,
+            "tamil_chars": 352,
+            "latin_chars": 440,
+            "digit_chars": 69,
+            "noise_chars": 36,
+            "tamil_ratio": 0.352,
+            "latin_ratio": 0.44,
+            "digit_ratio": 0.069,
+            "noise_ratio": 0.036
+          },
+          "page": 2
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 326,
+          "mean_conf": 0.8941,
+          "median_conf": 0.95,
+          "latency_ms": 1223,
+          "script": {
+            "script_detected": "LATIN",
+            "non_ws_chars": 1726,
+            "tamil_chars": 260,
+            "latin_chars": 1197,
+            "digit_chars": 115,
+            "noise_chars": 34,
+            "tamil_ratio": 0.1506,
+            "latin_ratio": 0.6935,
+            "digit_ratio": 0.0666,
+            "noise_ratio": 0.0197
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 644.25,
+            "p5": 134.0,
+            "p50": 230.0,
+            "p95": 241.0,
+            "contrast_spread": 107.0
+          }
+        },
+        {
+          "word_count": 259,
+          "mean_conf": 0.8662,
+          "median_conf": 0.93,
+          "latency_ms": 1196,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1300,
+            "tamil_chars": 474,
+            "latin_chars": 564,
+            "digit_chars": 86,
+            "noise_chars": 46,
+            "tamil_ratio": 0.3646,
+            "latin_ratio": 0.4338,
+            "digit_ratio": 0.0662,
+            "noise_ratio": 0.0354
+          },
+          "page": 2,
+          "quality": {
+            "laplacian_var": 564.06,
+            "p5": 165.0,
+            "p50": 232.0,
+            "p95": 241.0,
+            "contrast_spread": 76.0
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_c_clean_control",
+      "filename": "02_mutated_patta_2025.pdf",
+      "doc_type": "PATTA_CHITTA",
+      "hint": "PRINTED_FORM_OR_DEED",
+      "page_count": 1,
+      "raw_avg_conf": 0.8745,
+      "preprocessed_avg_conf": 0.8671,
+      "raw_latency_ms": 1791,
+      "preprocessed_latency_ms": 1280,
+      "script": {
+        "script_detected": "MIXED_TAMIL_LATIN",
+        "non_ws_chars": 1540,
+        "tamil_chars": 651,
+        "latin_chars": 591,
+        "digit_chars": 106,
+        "noise_chars": 62,
+        "tamil_ratio": 0.4227,
+        "latin_ratio": 0.3838,
+        "digit_ratio": 0.0688,
+        "noise_ratio": 0.0403
+      },
+      "anchors_checked": [
+        "2407",
+        "Anitha",
+        "205/1A2",
+        "2.1",
+        "Kattupakkam"
+      ],
+      "raw_anchors_matched": [
+        "2407",
+        "Anitha",
+        "205/1A2",
+        "Kattupakkam"
+      ],
+      "preprocessed_anchors_matched": [
+        "2407",
+        "Anitha",
+        "205/1A2",
+        "2.1",
+        "Kattupakkam"
+      ],
+      "raw_recall": "4/5",
+      "preprocessed_recall": "5/5",
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "pages_raw": [
+        {
+          "word_count": 231,
+          "mean_conf": 0.8745,
+          "median_conf": 0.93,
+          "latency_ms": 1791,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1435,
+            "tamil_chars": 608,
+            "latin_chars": 562,
+            "digit_chars": 97,
+            "noise_chars": 58,
+            "tamil_ratio": 0.4237,
+            "latin_ratio": 0.3916,
+            "digit_ratio": 0.0676,
+            "noise_ratio": 0.0404
+          },
+          "page": 1
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 262,
+          "mean_conf": 0.8671,
+          "median_conf": 0.93,
+          "latency_ms": 1280,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1494,
+            "tamil_chars": 651,
+            "latin_chars": 558,
+            "digit_chars": 105,
+            "noise_chars": 62,
+            "tamil_ratio": 0.4357,
+            "latin_ratio": 0.3735,
+            "digit_ratio": 0.0703,
+            "noise_ratio": 0.0415
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 670.09,
+            "p5": 124.0,
+            "p50": 232.0,
+            "p95": 241.0,
+            "contrast_spread": 117.0
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_c_clean_control",
+      "filename": "03_subregistrar_ec_2015_2026.pdf",
+      "doc_type": "ENCUMBRANCE_CERTIFICATE",
+      "hint": "PRINTED_FORM_OR_DEED",
+      "page_count": 1,
+      "raw_avg_conf": 0.8773,
+      "preprocessed_avg_conf": 0.8854,
+      "raw_latency_ms": 1549,
+      "preprocessed_latency_ms": 1069,
+      "script": {
+        "script_detected": "MIXED_TAMIL_LATIN",
+        "non_ws_chars": 1211,
+        "tamil_chars": 429,
+        "latin_chars": 466,
+        "digit_chars": 136,
+        "noise_chars": 49,
+        "tamil_ratio": 0.3543,
+        "latin_ratio": 0.3848,
+        "digit_ratio": 0.1123,
+        "noise_ratio": 0.0405
+      },
+      "anchors_checked": [
+        "Kattupakkam"
+      ],
+      "raw_anchors_matched": [
+        "Kattupakkam"
+      ],
+      "preprocessed_anchors_matched": [
+        "Kattupakkam"
+      ],
+      "raw_recall": "1/1",
+      "preprocessed_recall": "1/1",
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "pages_raw": [
+        {
+          "word_count": 200,
+          "mean_conf": 0.8773,
+          "median_conf": 0.94,
+          "latency_ms": 1549,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1167,
+            "tamil_chars": 439,
+            "latin_chars": 443,
+            "digit_chars": 120,
+            "noise_chars": 53,
+            "tamil_ratio": 0.3762,
+            "latin_ratio": 0.3796,
+            "digit_ratio": 0.1028,
+            "noise_ratio": 0.0454
+          },
+          "page": 1
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 207,
+          "mean_conf": 0.8854,
+          "median_conf": 0.94,
+          "latency_ms": 1069,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1165,
+            "tamil_chars": 429,
+            "latin_chars": 433,
+            "digit_chars": 135,
+            "noise_chars": 49,
+            "tamil_ratio": 0.3682,
+            "latin_ratio": 0.3717,
+            "digit_ratio": 0.1159,
+            "noise_ratio": 0.0421
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 539.94,
+            "p5": 164.0,
+            "p50": 233.0,
+            "p95": 242.0,
+            "contrast_spread": 78.0
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_c_clean_control",
+      "filename": "04_fmb_aligned_sketch.png",
+      "doc_type": "FMB_SKETCH",
+      "hint": "FMB_SKETCH",
+      "page_count": 1,
+      "raw_avg_conf": 0.8186,
+      "preprocessed_avg_conf": 0.8328,
+      "raw_latency_ms": 519,
+      "preprocessed_latency_ms": 522,
+      "script": {
+        "script_detected": "MIXED_TAMIL_LATIN",
+        "non_ws_chars": 618,
+        "tamil_chars": 238,
+        "latin_chars": 199,
+        "digit_chars": 69,
+        "noise_chars": 21,
+        "tamil_ratio": 0.3851,
+        "latin_ratio": 0.322,
+        "digit_ratio": 0.1117,
+        "noise_ratio": 0.034
+      },
+      "anchors_checked": [
+        "205/1A2",
+        "0.85",
+        "2.1"
+      ],
+      "raw_anchors_matched": [
+        "205/1A2",
+        "0.85",
+        "2.1"
+      ],
+      "preprocessed_anchors_matched": [
+        "205/1A2",
+        "0.85",
+        "2.1"
+      ],
+      "raw_recall": "3/3",
+      "preprocessed_recall": "3/3",
+      "vlm_escalate": true,
+      "vlm_reasons": [
+        "HINT_FMB_SKETCH"
+      ],
+      "pages_raw": [
+        {
+          "word_count": 109,
+          "mean_conf": 0.8186,
+          "median_conf": 0.92,
+          "latency_ms": 519,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 573,
+            "tamil_chars": 233,
+            "latin_chars": 171,
+            "digit_chars": 67,
+            "noise_chars": 21,
+            "tamil_ratio": 0.4066,
+            "latin_ratio": 0.2984,
+            "digit_ratio": 0.1169,
+            "noise_ratio": 0.0366
+          },
+          "page": 1
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 110,
+          "mean_conf": 0.8328,
+          "median_conf": 0.925,
+          "latency_ms": 522,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 582,
+            "tamil_chars": 238,
+            "latin_chars": 174,
+            "digit_chars": 68,
+            "noise_chars": 21,
+            "tamil_ratio": 0.4089,
+            "latin_ratio": 0.299,
+            "digit_ratio": 0.1168,
+            "noise_ratio": 0.0361
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 1241.48,
+            "p5": 212.0,
+            "p50": 232.0,
+            "p95": 237.0,
+            "contrast_spread": 25.0
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_d_heavily_entangled_estate",
+      "filename": "01_sro_sale_deed_1983_faded_scan.pdf",
+      "doc_type": "SALE_DEED",
+      "hint": "PRINTED_FORM_OR_DEED",
+      "page_count": 2,
+      "raw_avg_conf": 0.7893,
+      "preprocessed_avg_conf": 0.8524,
+      "raw_latency_ms": 3547,
+      "preprocessed_latency_ms": 2513,
+      "script": {
+        "script_detected": "MIXED_TAMIL_LATIN",
+        "non_ws_chars": 2860,
+        "tamil_chars": 706,
+        "latin_chars": 1674,
+        "digit_chars": 141,
+        "noise_chars": 82,
+        "tamil_ratio": 0.2469,
+        "latin_ratio": 0.5853,
+        "digit_ratio": 0.0493,
+        "noise_ratio": 0.0287
+      },
+      "anchors_checked": [
+        "742/1983",
+        "Velayutham",
+        "64/2",
+        "2.25",
+        "Kuthambakkam"
+      ],
+      "raw_anchors_matched": [
+        "742/1983",
+        "Velayutham",
+        "64/2",
+        "2.25",
+        "Kuthambakkam"
+      ],
+      "preprocessed_anchors_matched": [
+        "742/1983",
+        "Velayutham",
+        "64/2",
+        "2.25",
+        "Kuthambakkam"
+      ],
+      "raw_recall": "5/5",
+      "preprocessed_recall": "5/5",
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "pages_raw": [
+        {
+          "word_count": 342,
+          "mean_conf": 0.8058,
+          "median_conf": 0.935,
+          "latency_ms": 2074,
+          "script": {
+            "script_detected": "LATIN",
+            "non_ws_chars": 1572,
+            "tamil_chars": 250,
+            "latin_chars": 1076,
+            "digit_chars": 100,
+            "noise_chars": 33,
+            "tamil_ratio": 0.159,
+            "latin_ratio": 0.6845,
+            "digit_ratio": 0.0636,
+            "noise_ratio": 0.021
+          },
+          "page": 1
+        },
+        {
+          "word_count": 268,
+          "mean_conf": 0.7729,
+          "median_conf": 0.915,
+          "latency_ms": 1473,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 929,
+            "tamil_chars": 348,
+            "latin_chars": 387,
+            "digit_chars": 53,
+            "noise_chars": 45,
+            "tamil_ratio": 0.3746,
+            "latin_ratio": 0.4166,
+            "digit_ratio": 0.0571,
+            "noise_ratio": 0.0484
+          },
+          "page": 2
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 296,
+          "mean_conf": 0.8865,
+          "median_conf": 0.95,
+          "latency_ms": 1332,
+          "script": {
+            "script_detected": "LATIN",
+            "non_ws_chars": 1494,
+            "tamil_chars": 253,
+            "latin_chars": 1027,
+            "digit_chars": 81,
+            "noise_chars": 30,
+            "tamil_ratio": 0.1693,
+            "latin_ratio": 0.6874,
+            "digit_ratio": 0.0542,
+            "noise_ratio": 0.0201
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 172.68,
+            "p5": 164.0,
+            "p50": 217.0,
+            "p95": 236.0,
+            "contrast_spread": 72.0
+          }
+        },
+        {
+          "word_count": 277,
+          "mean_conf": 0.8183,
+          "median_conf": 0.92,
+          "latency_ms": 1181,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1274,
+            "tamil_chars": 453,
+            "latin_chars": 581,
+            "digit_chars": 58,
+            "noise_chars": 52,
+            "tamil_ratio": 0.3556,
+            "latin_ratio": 0.456,
+            "digit_ratio": 0.0455,
+            "noise_ratio": 0.0408
+          },
+          "page": 2,
+          "quality": {
+            "laplacian_var": 169.5,
+            "p5": 169.0,
+            "p50": 215.0,
+            "p95": 235.0,
+            "contrast_spread": 66.0
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_d_heavily_entangled_estate",
+      "filename": "02_taluk_patta_chitta_2025_unmutated.pdf",
+      "doc_type": "PATTA_CHITTA",
+      "hint": "PRINTED_FORM_OR_DEED",
+      "page_count": 1,
+      "raw_avg_conf": 0.9188,
+      "preprocessed_avg_conf": 0.9308,
+      "raw_latency_ms": 1716,
+      "preprocessed_latency_ms": 1219,
+      "script": {
+        "script_detected": "MIXED_TAMIL_LATIN",
+        "non_ws_chars": 1439,
+        "tamil_chars": 609,
+        "latin_chars": 625,
+        "digit_chars": 47,
+        "noise_chars": 52,
+        "tamil_ratio": 0.4232,
+        "latin_ratio": 0.4343,
+        "digit_ratio": 0.0327,
+        "noise_ratio": 0.0361
+      },
+      "anchors_checked": [
+        "412",
+        "Velayudam",
+        "108/3A",
+        "2.14",
+        "180",
+        "Kuthambakkam"
+      ],
+      "raw_anchors_matched": [
+        "412",
+        "108/3A",
+        "Kuthambakkam"
+      ],
+      "preprocessed_anchors_matched": [
+        "412",
+        "Velayudam",
+        "108/3A",
+        "2.14",
+        "Kuthambakkam"
+      ],
+      "raw_recall": "3/6",
+      "preprocessed_recall": "5/6",
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "pages_raw": [
+        {
+          "word_count": 267,
+          "mean_conf": 0.9188,
+          "median_conf": 0.95,
+          "latency_ms": 1716,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1314,
+            "tamil_chars": 579,
+            "latin_chars": 560,
+            "digit_chars": 46,
+            "noise_chars": 49,
+            "tamil_ratio": 0.4406,
+            "latin_ratio": 0.4262,
+            "digit_ratio": 0.035,
+            "noise_ratio": 0.0373
+          },
+          "page": 1
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 308,
+          "mean_conf": 0.9308,
+          "median_conf": 0.95,
+          "latency_ms": 1219,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1393,
+            "tamil_chars": 609,
+            "latin_chars": 592,
+            "digit_chars": 46,
+            "noise_chars": 52,
+            "tamil_ratio": 0.4372,
+            "latin_ratio": 0.425,
+            "digit_ratio": 0.033,
+            "noise_ratio": 0.0373
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 645.68,
+            "p5": 121.0,
+            "p50": 232.0,
+            "p95": 242.0,
+            "contrast_spread": 121.0
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_d_heavily_entangled_estate",
+      "filename": "03_vao_adangal_tamil_only_2025.png",
+      "doc_type": "VAO_ADANGAL",
+      "hint": "HANDWRITTEN_NOTE",
+      "page_count": 1,
+      "raw_avg_conf": 0.8504,
+      "preprocessed_avg_conf": 0.8258,
+      "raw_latency_ms": 794,
+      "preprocessed_latency_ms": 883,
+      "script": {
+        "script_detected": "TAMIL",
+        "non_ws_chars": 1181,
+        "tamil_chars": 916,
+        "latin_chars": 47,
+        "digit_chars": 66,
+        "noise_chars": 72,
+        "tamil_ratio": 0.7756,
+        "latin_ratio": 0.0398,
+        "digit_ratio": 0.0559,
+        "noise_ratio": 0.061
+      },
+      "anchors_checked": [
+        "2007",
+        "2.1",
+        "540",
+        "Karthikeyan",
+        "Kuthambakkam"
+      ],
+      "raw_anchors_matched": [
+        "2007",
+        "540"
+      ],
+      "preprocessed_anchors_matched": [
+        "2007",
+        "540"
+      ],
+      "raw_recall": "2/5",
+      "preprocessed_recall": "2/5",
+      "vlm_escalate": true,
+      "vlm_reasons": [
+        "HINT_HANDWRITTEN_NOTE"
+      ],
+      "pages_raw": [
+        {
+          "word_count": 199,
+          "mean_conf": 0.8504,
+          "median_conf": 0.94,
+          "latency_ms": 794,
+          "script": {
+            "script_detected": "TAMIL",
+            "non_ws_chars": 1107,
+            "tamil_chars": 883,
+            "latin_chars": 20,
+            "digit_chars": 66,
+            "noise_chars": 72,
+            "tamil_ratio": 0.7977,
+            "latin_ratio": 0.0181,
+            "digit_ratio": 0.0596,
+            "noise_ratio": 0.065
+          },
+          "page": 1
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 219,
+          "mean_conf": 0.8258,
+          "median_conf": 0.93,
+          "latency_ms": 883,
+          "script": {
+            "script_detected": "TAMIL",
+            "non_ws_chars": 1139,
+            "tamil_chars": 916,
+            "latin_chars": 16,
+            "digit_chars": 65,
+            "noise_chars": 72,
+            "tamil_ratio": 0.8042,
+            "latin_ratio": 0.014,
+            "digit_ratio": 0.0571,
+            "noise_ratio": 0.0632
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 2577.05,
+            "p5": 160.0,
+            "p50": 221.0,
+            "p95": 239.0,
+            "contrast_spread": 79.0
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_d_heavily_entangled_estate",
+      "filename": "04_subregistrar_ec_1980_2026.pdf",
+      "doc_type": "ENCUMBRANCE_CERTIFICATE",
+      "hint": "PRINTED_FORM_OR_DEED",
+      "page_count": 1,
+      "raw_avg_conf": 0.8682,
+      "preprocessed_avg_conf": 0.9048,
+      "raw_latency_ms": 1916,
+      "preprocessed_latency_ms": 1430,
+      "script": {
+        "script_detected": "MIXED_TAMIL_LATIN",
+        "non_ws_chars": 1682,
+        "tamil_chars": 558,
+        "latin_chars": 696,
+        "digit_chars": 202,
+        "noise_chars": 57,
+        "tamil_ratio": 0.3317,
+        "latin_ratio": 0.4138,
+        "digit_ratio": 0.1201,
+        "noise_ratio": 0.0339
+      },
+      "anchors_checked": [
+        "1105/1998",
+        "2219/2014",
+        "Kuthambakkam"
+      ],
+      "raw_anchors_matched": [
+        "1105/1998",
+        "2219/2014",
+        "Kuthambakkam"
+      ],
+      "preprocessed_anchors_matched": [
+        "1105/1998",
+        "2219/2014",
+        "Kuthambakkam"
+      ],
+      "raw_recall": "3/3",
+      "preprocessed_recall": "3/3",
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "pages_raw": [
+        {
+          "word_count": 341,
+          "mean_conf": 0.8682,
+          "median_conf": 0.94,
+          "latency_ms": 1916,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1728,
+            "tamil_chars": 605,
+            "latin_chars": 701,
+            "digit_chars": 195,
+            "noise_chars": 67,
+            "tamil_ratio": 0.3501,
+            "latin_ratio": 0.4057,
+            "digit_ratio": 0.1128,
+            "noise_ratio": 0.0388
+          },
+          "page": 1
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 388,
+          "mean_conf": 0.9048,
+          "median_conf": 0.95,
+          "latency_ms": 1430,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 1636,
+            "tamil_chars": 558,
+            "latin_chars": 663,
+            "digit_chars": 201,
+            "noise_chars": 57,
+            "tamil_ratio": 0.3411,
+            "latin_ratio": 0.4053,
+            "digit_ratio": 0.1229,
+            "noise_ratio": 0.0348
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 661.76,
+            "p5": 135.0,
+            "p50": 233.0,
+            "p95": 243.0,
+            "contrast_spread": 108.0
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_d_heavily_entangled_estate",
+      "filename": "05_fmb_boundary_sketch_worn.png",
+      "doc_type": "FMB_SKETCH",
+      "hint": "FMB_SKETCH",
+      "page_count": 1,
+      "raw_avg_conf": 0.7665,
+      "preprocessed_avg_conf": 0.6882,
+      "raw_latency_ms": 606,
+      "preprocessed_latency_ms": 674,
+      "script": {
+        "script_detected": "MIXED_TAMIL_LATIN",
+        "non_ws_chars": 783,
+        "tamil_chars": 265,
+        "latin_chars": 309,
+        "digit_chars": 81,
+        "noise_chars": 28,
+        "tamil_ratio": 0.3384,
+        "latin_ratio": 0.3946,
+        "digit_ratio": 0.1034,
+        "noise_ratio": 0.0358
+      },
+      "anchors_checked": [
+        "108/3A",
+        "2.14",
+        "109/1 Canal",
+        "108/3B Disputed Fence"
+      ],
+      "raw_anchors_matched": [
+        "2.14"
+      ],
+      "preprocessed_anchors_matched": [
+        "108/3A",
+        "2.14"
+      ],
+      "raw_recall": "1/4",
+      "preprocessed_recall": "2/4",
+      "vlm_escalate": true,
+      "vlm_reasons": [
+        "HINT_FMB_SKETCH",
+        "LOW_AVG_CONFIDENCE (0.69 < 0.78)"
+      ],
+      "pages_raw": [
+        {
+          "word_count": 132,
+          "mean_conf": 0.7665,
+          "median_conf": 0.905,
+          "latency_ms": 606,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 691,
+            "tamil_chars": 240,
+            "latin_chars": 279,
+            "digit_chars": 62,
+            "noise_chars": 24,
+            "tamil_ratio": 0.3473,
+            "latin_ratio": 0.4038,
+            "digit_ratio": 0.0897,
+            "noise_ratio": 0.0347
+          },
+          "page": 1
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 145,
+          "mean_conf": 0.6882,
+          "median_conf": 0.88,
+          "latency_ms": 674,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 747,
+            "tamil_chars": 265,
+            "latin_chars": 284,
+            "digit_chars": 80,
+            "noise_chars": 28,
+            "tamil_ratio": 0.3548,
+            "latin_ratio": 0.3802,
+            "digit_ratio": 0.1071,
+            "noise_ratio": 0.0375
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 1255.07,
+            "p5": 190.0,
+            "p50": 231.0,
+            "p95": 239.0,
+            "contrast_spread": 49.0
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_d_heavily_entangled_estate",
+      "filename": "06_unregistered_chain_koorchit_and_sale_memo.png",
+      "doc_type": "UNREGISTERED_CHAIN_MEMO",
+      "hint": "HANDWRITTEN_NOTE",
+      "page_count": 1,
+      "raw_avg_conf": 0.8548,
+      "preprocessed_avg_conf": 0.8442,
+      "raw_latency_ms": 810,
+      "preprocessed_latency_ms": 867,
+      "script": {
+        "script_detected": "MIXED_TAMIL_LATIN",
+        "non_ws_chars": 914,
+        "tamil_chars": 452,
+        "latin_chars": 253,
+        "digit_chars": 73,
+        "noise_chars": 41,
+        "tamil_ratio": 0.4945,
+        "latin_ratio": 0.2768,
+        "digit_ratio": 0.0799,
+        "noise_ratio": 0.0449
+      },
+      "anchors_checked": [
+        "2010",
+        "2017",
+        "0.45",
+        "900000",
+        "Karthikeyan"
+      ],
+      "raw_anchors_matched": [
+        "2010",
+        "2017",
+        "0.45",
+        "900000",
+        "Karthikeyan"
+      ],
+      "preprocessed_anchors_matched": [
+        "2010",
+        "2017",
+        "0.45",
+        "900000",
+        "Karthikeyan"
+      ],
+      "raw_recall": "5/5",
+      "preprocessed_recall": "5/5",
+      "vlm_escalate": true,
+      "vlm_reasons": [
+        "HINT_HANDWRITTEN_NOTE"
+      ],
+      "pages_raw": [
+        {
+          "word_count": 173,
+          "mean_conf": 0.8548,
+          "median_conf": 0.95,
+          "latency_ms": 810,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 898,
+            "tamil_chars": 469,
+            "latin_chars": 235,
+            "digit_chars": 65,
+            "noise_chars": 42,
+            "tamil_ratio": 0.5223,
+            "latin_ratio": 0.2617,
+            "digit_ratio": 0.0724,
+            "noise_ratio": 0.0468
+          },
+          "page": 1
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 175,
+          "mean_conf": 0.8442,
+          "median_conf": 0.93,
+          "latency_ms": 867,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 872,
+            "tamil_chars": 452,
+            "latin_chars": 222,
+            "digit_chars": 72,
+            "noise_chars": 41,
+            "tamil_ratio": 0.5183,
+            "latin_ratio": 0.2546,
+            "digit_ratio": 0.0826,
+            "noise_ratio": 0.047
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 1395.29,
+            "p5": 103.0,
+            "p50": 210.0,
+            "p95": 237.0,
+            "contrast_spread": 134.0
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_d_heavily_entangled_estate",
+      "filename": "07_death_cert_and_moneylender_notice.pdf",
+      "doc_type": "DEATH_CERT_AND_PRIVATE_NOTICE",
+      "hint": "PRINTED_FORM_OR_DEED",
+      "page_count": 2,
+      "raw_avg_conf": 0.8511,
+      "preprocessed_avg_conf": 0.9258,
+      "raw_latency_ms": 1985,
+      "preprocessed_latency_ms": 1316,
+      "script": {
+        "script_detected": "LATIN",
+        "non_ws_chars": 1740,
+        "tamil_chars": 155,
+        "latin_chars": 1293,
+        "digit_chars": 128,
+        "noise_chars": 18,
+        "tamil_ratio": 0.0891,
+        "latin_ratio": 0.7431,
+        "digit_ratio": 0.0736,
+        "noise_ratio": 0.0103
+      },
+      "anchors_checked": [
+        "2007",
+        "Finance",
+        "650000",
+        "36"
+      ],
+      "raw_anchors_matched": [
+        "2007",
+        "Finance",
+        "650000",
+        "36"
+      ],
+      "preprocessed_anchors_matched": [
+        "2007",
+        "Finance",
+        "650000",
+        "36"
+      ],
+      "raw_recall": "4/4",
+      "preprocessed_recall": "4/4",
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "pages_raw": [
+        {
+          "word_count": 73,
+          "mean_conf": 0.763,
+          "median_conf": 0.93,
+          "latency_ms": 898,
+          "script": {
+            "script_detected": "LATIN",
+            "non_ws_chars": 329,
+            "tamil_chars": 61,
+            "latin_chars": 207,
+            "digit_chars": 27,
+            "noise_chars": 6,
+            "tamil_ratio": 0.1854,
+            "latin_ratio": 0.6292,
+            "digit_ratio": 0.0821,
+            "noise_ratio": 0.0182
+          },
+          "page": 1
+        },
+        {
+          "word_count": 183,
+          "mean_conf": 0.9391,
+          "median_conf": 0.96,
+          "latency_ms": 1087,
+          "script": {
+            "script_detected": "LATIN",
+            "non_ws_chars": 1057,
+            "tamil_chars": 28,
+            "latin_chars": 853,
+            "digit_chars": 89,
+            "noise_chars": 5,
+            "tamil_ratio": 0.0265,
+            "latin_ratio": 0.807,
+            "digit_ratio": 0.0842,
+            "noise_ratio": 0.0047
+          },
+          "page": 2
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 118,
+          "mean_conf": 0.9106,
+          "median_conf": 0.93,
+          "latency_ms": 619,
+          "script": {
+            "script_detected": "MIXED_TAMIL_LATIN",
+            "non_ws_chars": 603,
+            "tamil_chars": 127,
+            "latin_chars": 376,
+            "digit_chars": 42,
+            "noise_chars": 13,
+            "tamil_ratio": 0.2106,
+            "latin_ratio": 0.6235,
+            "digit_ratio": 0.0697,
+            "noise_ratio": 0.0216
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 400.3,
+            "p5": 195.0,
+            "p50": 231.0,
+            "p95": 241.0,
+            "contrast_spread": 46.0
+          }
+        },
+        {
+          "word_count": 187,
+          "mean_conf": 0.941,
+          "median_conf": 0.96,
+          "latency_ms": 697,
+          "script": {
+            "script_detected": "LATIN",
+            "non_ws_chars": 1045,
+            "tamil_chars": 28,
+            "latin_chars": 851,
+            "digit_chars": 84,
+            "noise_chars": 5,
+            "tamil_ratio": 0.0268,
+            "latin_ratio": 0.8144,
+            "digit_ratio": 0.0804,
+            "noise_ratio": 0.0048
+          },
+          "page": 2,
+          "quality": {
+            "laplacian_var": 411.19,
+            "p5": 198.0,
+            "p50": 231.0,
+            "p95": 241.0,
+            "contrast_spread": 43.0
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "bundle_d_heavily_entangled_estate",
+      "filename": "08_lawyer_notice_and_rival_claim_suit.pdf",
+      "doc_type": "LAWYER_NOTICE_AND_CIVIL_SUIT",
+      "hint": "PRINTED_FORM_OR_DEED",
+      "page_count": 2,
+      "raw_avg_conf": 0.9131,
+      "preprocessed_avg_conf": 0.9325,
+      "raw_latency_ms": 1753,
+      "preprocessed_latency_ms": 1277,
+      "script": {
+        "script_detected": "LATIN",
+        "non_ws_chars": 1882,
+        "tamil_chars": 0,
+        "latin_chars": 1615,
+        "digit_chars": 110,
+        "noise_chars": 5,
+        "tamil_ratio": 0.0,
+        "latin_ratio": 0.8581,
+        "digit_ratio": 0.0584,
+        "noise_ratio": 0.0027
+      },
+      "anchors_checked": [
+        "O.S. 184/2025",
+        "Na.Ka. 418/2025/A2"
+      ],
+      "raw_anchors_matched": [
+        "Na.Ka. 418/2025/A2"
+      ],
+      "preprocessed_anchors_matched": [
+        "Na.Ka. 418/2025/A2"
+      ],
+      "raw_recall": "1/2",
+      "preprocessed_recall": "1/2",
+      "vlm_escalate": false,
+      "vlm_reasons": [],
+      "pages_raw": [
+        {
+          "word_count": 101,
+          "mean_conf": 0.928,
+          "median_conf": 0.96,
+          "latency_ms": 752,
+          "script": {
+            "script_detected": "LATIN",
+            "non_ws_chars": 578,
+            "tamil_chars": 0,
+            "latin_chars": 510,
+            "digit_chars": 25,
+            "noise_chars": 3,
+            "tamil_ratio": 0.0,
+            "latin_ratio": 0.8824,
+            "digit_ratio": 0.0433,
+            "noise_ratio": 0.0052
+          },
+          "page": 1
+        },
+        {
+          "word_count": 147,
+          "mean_conf": 0.8981,
+          "median_conf": 0.96,
+          "latency_ms": 1001,
+          "script": {
+            "script_detected": "LATIN",
+            "non_ws_chars": 848,
+            "tamil_chars": 6,
+            "latin_chars": 724,
+            "digit_chars": 60,
+            "noise_chars": 4,
+            "tamil_ratio": 0.0071,
+            "latin_ratio": 0.8538,
+            "digit_ratio": 0.0708,
+            "noise_ratio": 0.0047
+          },
+          "page": 2
+        }
+      ],
+      "pages_preprocessed": [
+        {
+          "word_count": 140,
+          "mean_conf": 0.9244,
+          "median_conf": 0.96,
+          "latency_ms": 582,
+          "script": {
+            "script_detected": "LATIN",
+            "non_ws_chars": 787,
+            "tamil_chars": 0,
+            "latin_chars": 703,
+            "digit_chars": 27,
+            "noise_chars": 4,
+            "tamil_ratio": 0.0,
+            "latin_ratio": 0.8933,
+            "digit_ratio": 0.0343,
+            "noise_ratio": 0.0051
+          },
+          "page": 1,
+          "quality": {
+            "laplacian_var": 354.11,
+            "p5": 226.0,
+            "p50": 240.0,
+            "p95": 245.0,
+            "contrast_spread": 19.0
+          }
+        },
+        {
+          "word_count": 172,
+          "mean_conf": 0.9405,
+          "median_conf": 0.96,
+          "latency_ms": 695,
+          "script": {
+            "script_detected": "LATIN",
+            "non_ws_chars": 1003,
+            "tamil_chars": 0,
+            "latin_chars": 846,
+            "digit_chars": 81,
+            "noise_chars": 1,
+            "tamil_ratio": 0.0,
+            "latin_ratio": 0.8435,
+            "digit_ratio": 0.0808,
+            "noise_ratio": 0.001
+          },
+          "page": 2,
+          "quality": {
+            "laplacian_var": 423.13,
+            "p5": 182.0,
+            "p50": 225.0,
+            "p95": 237.0,
+            "contrast_spread": 55.0
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total_documents": 23,
+    "total_pages": 29,
+    "mean_raw_conf": 0.8647,
+    "mean_preprocessed_conf": 0.8682,
+    "total_anchors_checked": 89,
+    "raw_anchors_matched": 72,
+    "preprocessed_anchors_matched": 78,
+    "vlm_escalated_docs": 8
+  }
+}

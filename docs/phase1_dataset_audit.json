@@ -1,0 +1,743 @@
+{
+  "bundles_root": "dataset/khacks_dataset-feat-ps1-entangled-realism/data/bundles",
+  "bundles": {
+    "bundle_a_unpartitioned_estate": {
+      "pdf_count": 4,
+      "png_count": 3,
+      "pdfs": [
+        {
+          "filename": "01_sale_deed_1994.pdf",
+          "file_size_mb": 2.2373,
+          "page_count": 2,
+          "unique_dimensions_pt": [
+            "595.28x841.89"
+          ],
+          "has_selectable_text": false,
+          "total_text_chars": 0,
+          "total_embedded_images": 2,
+          "content_kind": "SCANNED_RASTER_ONLY",
+          "pages": [
+            {
+              "page": 1,
+              "width_pt": 595.28,
+              "height_pt": 841.89,
+              "width_in": 8.27,
+              "height_in": 11.69,
+              "text_chars": 0,
+              "embedded_images": 1
+            },
+            {
+              "page": 2,
+              "width_pt": 595.28,
+              "height_pt": 841.89,
+              "width_in": 8.27,
+              "height_in": 11.69,
+              "text_chars": 0,
+              "embedded_images": 1
+            }
+          ]
+        },
+        {
+          "filename": "02_taluk_patta_chitta_2025.pdf",
+          "file_size_mb": 0.9617,
+          "page_count": 1,
+          "unique_dimensions_pt": [
+            "595.28x841.89"
+          ],
+          "has_selectable_text": false,
+          "total_text_chars": 0,
+          "total_embedded_images": 1,
+          "content_kind": "SCANNED_RASTER_ONLY",
+          "pages": [
+            {
+              "page": 1,
+              "width_pt": 595.28,
+              "height_pt": 841.89,
+              "width_in": 8.27,
+              "height_in": 11.69,
+              "text_chars": 0,
+              "embedded_images": 1
+            }
+          ]
+        },
+        {
+          "filename": "04_subregistrar_ec_1990_2026.pdf",
+          "file_size_mb": 0.9473,
+          "page_count": 1,
+          "unique_dimensions_pt": [
+            "595.28x841.89"
+          ],
+          "has_selectable_text": false,
+          "total_text_chars": 0,
+          "total_embedded_images": 1,
+          "content_kind": "SCANNED_RASTER_ONLY",
+          "pages": [
+            {
+              "page": 1,
+              "width_pt": 595.28,
+              "height_pt": 841.89,
+              "width_in": 8.27,
+              "height_in": 11.69,
+              "text_chars": 0,
+              "embedded_images": 1
+            }
+          ]
+        },
+        {
+          "filename": "07_lawyer_preliminary_note_2025.pdf",
+          "file_size_mb": 0.7136,
+          "page_count": 1,
+          "unique_dimensions_pt": [
+            "595.28x841.89"
+          ],
+          "has_selectable_text": false,
+          "total_text_chars": 0,
+          "total_embedded_images": 1,
+          "content_kind": "SCANNED_RASTER_ONLY",
+          "pages": [
+            {
+              "page": 1,
+              "width_pt": 595.28,
+              "height_pt": 841.89,
+              "width_in": 8.27,
+              "height_in": 11.69,
+              "text_chars": 0,
+              "embedded_images": 1
+            }
+          ]
+        }
+      ],
+      "pngs": [
+        {
+          "filename": "03_vao_adangal_handwritten_note.png",
+          "width_px": 1400,
+          "height_px": 1980,
+          "resolution": "1400x1980",
+          "color_mode": "RGB",
+          "channels": 3,
+          "file_size_mb": 4.6326,
+          "blur_laplacian_variance": 2664.89,
+          "luminance_stats": {
+            "mean": 213.87,
+            "std": 35.2,
+            "p1": 31.0,
+            "p5": 156.0,
+            "p25": 213.0,
+            "p50": 221.0,
+            "p75": 228.0,
+            "p95": 239.0,
+            "p99": 246.0,
+            "contrast_spread_p95_p5": 83.0
+          }
+        },
+        {
+          "filename": "05_fmb_boundary_sketch.png",
+          "width_px": 1785,
+          "height_px": 1462,
+          "resolution": "1785x1462",
+          "color_mode": "RGB",
+          "channels": 3,
+          "file_size_mb": 3.1943,
+          "blur_laplacian_variance": 1226.62,
+          "luminance_stats": {
+            "mean": 223.51,
+            "std": 34.66,
+            "p1": 26.0,
+            "p5": 203.0,
+            "p25": 226.0,
+            "p50": 232.0,
+            "p75": 235.0,
+            "p95": 239.0,
+            "p99": 247.0,
+            "contrast_spread_p95_p5": 36.0
+          }
+        },
+        {
+          "filename": "06_unregistered_koorchit_2012.png",
+          "width_px": 1400,
+          "height_px": 1980,
+          "resolution": "1400x1980",
+          "color_mode": "RGB",
+          "channels": 3,
+          "file_size_mb": 4.3931,
+          "blur_laplacian_variance": 1515.71,
+          "luminance_stats": {
+            "mean": 206.09,
+            "std": 30.97,
+            "p1": 71.0,
+            "p5": 139.0,
+            "p25": 196.0,
+            "p50": 213.0,
+            "p75": 225.0,
+            "p95": 238.0,
+            "p99": 246.0,
+            "contrast_spread_p95_p5": 99.0
+          }
+        }
+      ],
+      "ground_truth": {
+        "exists": true,
+        "top_level_keys": [
+          "bundle_id",
+          "case_name",
+          "case_type",
+          "language_detected",
+          "jurisdiction",
+          "loan_application_context",
+          "canonical_property",
+          "legal_heirs",
+          "documents",
+          "discrepancies",
+          "supporting_encumbrance_risks",
+          "readiness_assessment",
+          "expected_outcome"
+        ],
+        "bundle_id": "bundle_a_unpartitioned_estate",
+        "case_type": "UNPARTITIONED_ESTATE",
+        "language_detected": [
+          "ta",
+          "en"
+        ],
+        "counts": {
+          "legal_heirs": 4,
+          "documents": 7,
+          "discrepancies": 5,
+          "expected_discrepancy_count": 5,
+          "blocking_conditions": 4,
+          "resolution_path_steps": 4
+        },
+        "expected_collateral_status": "COLLATERAL_HOLD",
+        "expected_bankability_score": 28
+      }
+    },
+    "bundle_b_boundary_drift": {
+      "pdf_count": 3,
+      "png_count": 1,
+      "pdfs": [
+        {
+          "filename": "01_pre_resurvey_sale_deed_1989.pdf",
+          "file_size_mb": 2.236,
+          "page_count": 2,
+          "unique_dimensions_pt": [
+            "595.28x841.89"
+          ],
+          "has_selectable_text": false,
+          "total_text_chars": 0,
+          "total_embedded_images": 2,
+          "content_kind": "SCANNED_RASTER_ONLY",
+          "pages": [
+            {
+              "page": 1,
+              "width_pt": 595.28,
+              "height_pt": 841.89,
+              "width_in": 8.27,
+              "height_in": 11.69,
+              "text_chars": 0,
+              "embedded_images": 1
+            },
+            {
+              "page": 2,
+              "width_pt": 595.28,
+              "height_pt": 841.89,
+              "width_in": 8.27,
+              "height_in": 11.69,
+              "text_chars": 0,
+              "embedded_images": 1
+            }
+          ]
+        },
+        {
+          "filename": "02_current_patta_resurvey_2025.pdf",
+          "file_size_mb": 0.9659,
+          "page_count": 1,
+          "unique_dimensions_pt": [
+            "595.28x841.89"
+          ],
+          "has_selectable_text": false,
+          "total_text_chars": 0,
+          "total_embedded_images": 1,
+          "content_kind": "SCANNED_RASTER_ONLY",
+          "pages": [
+            {
+              "page": 1,
+              "width_pt": 595.28,
+              "height_pt": 841.89,
+              "width_in": 8.27,
+              "height_in": 11.69,
+              "text_chars": 0,
+              "embedded_images": 1
+            }
+          ]
+        },
+        {
+          "filename": "04_subregistrar_ec_1988_2026.pdf",
+          "file_size_mb": 0.9167,
+          "page_count": 1,
+          "unique_dimensions_pt": [
+            "595.28x841.89"
+          ],
+          "has_selectable_text": false,
+          "total_text_chars": 0,
+          "total_embedded_images": 1,
+          "content_kind": "SCANNED_RASTER_ONLY",
+          "pages": [
+            {
+              "page": 1,
+              "width_pt": 595.28,
+              "height_pt": 841.89,
+              "width_in": 8.27,
+              "height_in": 11.69,
+              "text_chars": 0,
+              "embedded_images": 1
+            }
+          ]
+        }
+      ],
+      "pngs": [
+        {
+          "filename": "03_fmb_boundary_conflict_sketch.png",
+          "width_px": 1785,
+          "height_px": 1462,
+          "resolution": "1785x1462",
+          "color_mode": "RGB",
+          "channels": 3,
+          "file_size_mb": 3.2044,
+          "blur_laplacian_variance": 1267.29,
+          "luminance_stats": {
+            "mean": 223.69,
+            "std": 34.64,
+            "p1": 25.0,
+            "p5": 205.0,
+            "p25": 226.0,
+            "p50": 232.0,
+            "p75": 235.0,
+            "p95": 239.0,
+            "p99": 247.0,
+            "contrast_spread_p95_p5": 34.0
+          }
+        }
+      ],
+      "ground_truth": {
+        "exists": true,
+        "top_level_keys": [
+          "bundle_id",
+          "case_name",
+          "case_type",
+          "language_detected",
+          "jurisdiction",
+          "loan_application_context",
+          "canonical_property",
+          "legal_heirs",
+          "documents",
+          "discrepancies",
+          "expected_outcome"
+        ],
+        "bundle_id": "bundle_b_boundary_drift",
+        "case_type": "BOUNDARY_DRIFT",
+        "language_detected": [
+          "ta",
+          "en"
+        ],
+        "counts": {
+          "legal_heirs": 1,
+          "documents": 4,
+          "discrepancies": 2,
+          "expected_discrepancy_count": 2,
+          "blocking_conditions": 2,
+          "resolution_path_steps": 0
+        },
+        "expected_collateral_status": "COLLATERAL_HOLD",
+        "expected_bankability_score": 52
+      }
+    },
+    "bundle_c_clean_control": {
+      "pdf_count": 3,
+      "png_count": 1,
+      "pdfs": [
+        {
+          "filename": "01_sale_deed_2018.pdf",
+          "file_size_mb": 1.9677,
+          "page_count": 2,
+          "unique_dimensions_pt": [
+            "595.28x841.89"
+          ],
+          "has_selectable_text": false,
+          "total_text_chars": 0,
+          "total_embedded_images": 2,
+          "content_kind": "SCANNED_RASTER_ONLY",
+          "pages": [
+            {
+              "page": 1,
+              "width_pt": 595.28,
+              "height_pt": 841.89,
+              "width_in": 8.27,
+              "height_in": 11.69,
+              "text_chars": 0,
+              "embedded_images": 1
+            },
+            {
+              "page": 2,
+              "width_pt": 595.28,
+              "height_pt": 841.89,
+              "width_in": 8.27,
+              "height_in": 11.69,
+              "text_chars": 0,
+              "embedded_images": 1
+            }
+          ]
+        },
+        {
+          "filename": "02_mutated_patta_2025.pdf",
+          "file_size_mb": 0.8604,
+          "page_count": 1,
+          "unique_dimensions_pt": [
+            "595.28x841.89"
+          ],
+          "has_selectable_text": false,
+          "total_text_chars": 0,
+          "total_embedded_images": 1,
+          "content_kind": "SCANNED_RASTER_ONLY",
+          "pages": [
+            {
+              "page": 1,
+              "width_pt": 595.28,
+              "height_pt": 841.89,
+              "width_in": 8.27,
+              "height_in": 11.69,
+              "text_chars": 0,
+              "embedded_images": 1
+            }
+          ]
+        },
+        {
+          "filename": "03_subregistrar_ec_2015_2026.pdf",
+          "file_size_mb": 0.822,
+          "page_count": 1,
+          "unique_dimensions_pt": [
+            "595.28x841.89"
+          ],
+          "has_selectable_text": false,
+          "total_text_chars": 0,
+          "total_embedded_images": 1,
+          "content_kind": "SCANNED_RASTER_ONLY",
+          "pages": [
+            {
+              "page": 1,
+              "width_pt": 595.28,
+              "height_pt": 841.89,
+              "width_in": 8.27,
+              "height_in": 11.69,
+              "text_chars": 0,
+              "embedded_images": 1
+            }
+          ]
+        }
+      ],
+      "pngs": [
+        {
+          "filename": "04_fmb_aligned_sketch.png",
+          "width_px": 1785,
+          "height_px": 1462,
+          "resolution": "1785x1462",
+          "color_mode": "RGB",
+          "channels": 3,
+          "file_size_mb": 1.9027,
+          "blur_laplacian_variance": 1241.47,
+          "luminance_stats": {
+            "mean": 224.07,
+            "std": 34.21,
+            "p1": 22.0,
+            "p5": 212.0,
+            "p25": 229.0,
+            "p50": 232.0,
+            "p75": 234.0,
+            "p95": 237.0,
+            "p99": 246.0,
+            "contrast_spread_p95_p5": 25.0
+          }
+        }
+      ],
+      "ground_truth": {
+        "exists": true,
+        "top_level_keys": [
+          "bundle_id",
+          "case_name",
+          "case_type",
+          "language_detected",
+          "jurisdiction",
+          "loan_application_context",
+          "canonical_property",
+          "legal_heirs",
+          "documents",
+          "discrepancies",
+          "expected_outcome"
+        ],
+        "bundle_id": "bundle_c_clean_control",
+        "case_type": "CLEAN_CONTROL",
+        "language_detected": [
+          "ta",
+          "en"
+        ],
+        "counts": {
+          "legal_heirs": 1,
+          "documents": 4,
+          "discrepancies": 0,
+          "expected_discrepancy_count": 0,
+          "blocking_conditions": 0,
+          "resolution_path_steps": 0
+        },
+        "expected_collateral_status": "COLLATERAL_ELIGIBLE",
+        "expected_bankability_score": 96
+      }
+    },
+    "bundle_d_heavily_entangled_estate": {
+      "pdf_count": 5,
+      "png_count": 3,
+      "pdfs": [
+        {
+          "filename": "01_sro_sale_deed_1983_faded_scan.pdf",
+          "file_size_mb": 1.7785,
+          "page_count": 2,
+          "unique_dimensions_pt": [
+            "595.28x841.89"
+          ],
+          "has_selectable_text": false,
+          "total_text_chars": 0,
+          "total_embedded_images": 2,
+          "content_kind": "SCANNED_RASTER_ONLY",
+          "pages": [
+            {
+              "page": 1,
+              "width_pt": 595.28,
+              "height_pt": 841.89,
+              "width_in": 8.27,
+              "height_in": 11.69,
+              "text_chars": 0,
+              "embedded_images": 1
+            },
+            {
+              "page": 2,
+              "width_pt": 595.28,
+              "height_pt": 841.89,
+              "width_in": 8.27,
+              "height_in": 11.69,
+              "text_chars": 0,
+              "embedded_images": 1
+            }
+          ]
+        },
+        {
+          "filename": "02_taluk_patta_chitta_2025_unmutated.pdf",
+          "file_size_mb": 0.9595,
+          "page_count": 1,
+          "unique_dimensions_pt": [
+            "595.28x841.89"
+          ],
+          "has_selectable_text": false,
+          "total_text_chars": 0,
+          "total_embedded_images": 1,
+          "content_kind": "SCANNED_RASTER_ONLY",
+          "pages": [
+            {
+              "page": 1,
+              "width_pt": 595.28,
+              "height_pt": 841.89,
+              "width_in": 8.27,
+              "height_in": 11.69,
+              "text_chars": 0,
+              "embedded_images": 1
+            }
+          ]
+        },
+        {
+          "filename": "04_subregistrar_ec_1980_2026.pdf",
+          "file_size_mb": 0.9657,
+          "page_count": 1,
+          "unique_dimensions_pt": [
+            "595.28x841.89"
+          ],
+          "has_selectable_text": false,
+          "total_text_chars": 0,
+          "total_embedded_images": 1,
+          "content_kind": "SCANNED_RASTER_ONLY",
+          "pages": [
+            {
+              "page": 1,
+              "width_pt": 595.28,
+              "height_pt": 841.89,
+              "width_in": 8.27,
+              "height_in": 11.69,
+              "text_chars": 0,
+              "embedded_images": 1
+            }
+          ]
+        },
+        {
+          "filename": "07_death_cert_and_moneylender_notice.pdf",
+          "file_size_mb": 1.8234,
+          "page_count": 2,
+          "unique_dimensions_pt": [
+            "595.28x841.89"
+          ],
+          "has_selectable_text": false,
+          "total_text_chars": 0,
+          "total_embedded_images": 2,
+          "content_kind": "SCANNED_RASTER_ONLY",
+          "pages": [
+            {
+              "page": 1,
+              "width_pt": 595.28,
+              "height_pt": 841.89,
+              "width_in": 8.27,
+              "height_in": 11.69,
+              "text_chars": 0,
+              "embedded_images": 1
+            },
+            {
+              "page": 2,
+              "width_pt": 595.28,
+              "height_pt": 841.89,
+              "width_in": 8.27,
+              "height_in": 11.69,
+              "text_chars": 0,
+              "embedded_images": 1
+            }
+          ]
+        },
+        {
+          "filename": "08_lawyer_notice_and_rival_claim_suit.pdf",
+          "file_size_mb": 1.5835,
+          "page_count": 2,
+          "unique_dimensions_pt": [
+            "595.28x841.89"
+          ],
+          "has_selectable_text": false,
+          "total_text_chars": 0,
+          "total_embedded_images": 2,
+          "content_kind": "SCANNED_RASTER_ONLY",
+          "pages": [
+            {
+              "page": 1,
+              "width_pt": 595.28,
+              "height_pt": 841.89,
+              "width_in": 8.27,
+              "height_in": 11.69,
+              "text_chars": 0,
+              "embedded_images": 1
+            },
+            {
+              "page": 2,
+              "width_pt": 595.28,
+              "height_pt": 841.89,
+              "width_in": 8.27,
+              "height_in": 11.69,
+              "text_chars": 0,
+              "embedded_images": 1
+            }
+          ]
+        }
+      ],
+      "pngs": [
+        {
+          "filename": "03_vao_adangal_tamil_only_2025.png",
+          "width_px": 1400,
+          "height_px": 1980,
+          "resolution": "1400x1980",
+          "color_mode": "RGB",
+          "channels": 3,
+          "file_size_mb": 4.6235,
+          "blur_laplacian_variance": 2577.07,
+          "luminance_stats": {
+            "mean": 214.16,
+            "std": 34.96,
+            "p1": 32.0,
+            "p5": 160.0,
+            "p25": 213.0,
+            "p50": 221.0,
+            "p75": 228.0,
+            "p95": 239.0,
+            "p99": 247.0,
+            "contrast_spread_p95_p5": 79.0
+          }
+        },
+        {
+          "filename": "05_fmb_boundary_sketch_worn.png",
+          "width_px": 1785,
+          "height_px": 1462,
+          "resolution": "1785x1462",
+          "color_mode": "RGB",
+          "channels": 3,
+          "file_size_mb": 3.2315,
+          "blur_laplacian_variance": 1255.07,
+          "luminance_stats": {
+            "mean": 222.91,
+            "std": 35.14,
+            "p1": 26.0,
+            "p5": 190.0,
+            "p25": 225.0,
+            "p50": 231.0,
+            "p75": 234.0,
+            "p95": 239.0,
+            "p99": 246.0,
+            "contrast_spread_p95_p5": 49.0
+          }
+        },
+        {
+          "filename": "06_unregistered_chain_koorchit_and_sale_memo.png",
+          "width_px": 1400,
+          "height_px": 2240,
+          "resolution": "1400x2240",
+          "color_mode": "RGB",
+          "channels": 3,
+          "file_size_mb": 4.7755,
+          "blur_laplacian_variance": 1395.29,
+          "luminance_stats": {
+            "mean": 195.34,
+            "std": 42.92,
+            "p1": 61.0,
+            "p5": 103.0,
+            "p25": 185.0,
+            "p50": 210.0,
+            "p75": 224.0,
+            "p95": 237.0,
+            "p99": 246.0,
+            "contrast_spread_p95_p5": 134.0
+          }
+        }
+      ],
+      "ground_truth": {
+        "exists": true,
+        "top_level_keys": [
+          "bundle_id",
+          "case_name",
+          "case_type",
+          "language_detected",
+          "jurisdiction",
+          "loan_application_context",
+          "canonical_property",
+          "legal_heirs",
+          "documents",
+          "discrepancies",
+          "readiness_assessment",
+          "expected_outcome"
+        ],
+        "bundle_id": "bundle_d_heavily_entangled_estate",
+        "case_type": "HEAVILY_ENTANGLED_DISPUTED",
+        "language_detected": [
+          "ta",
+          "en"
+        ],
+        "counts": {
+          "legal_heirs": 5,
+          "documents": 8,
+          "discrepancies": 11,
+          "expected_discrepancy_count": 11,
+          "blocking_conditions": 6,
+          "resolution_path_steps": 4
+        },
+        "expected_collateral_status": "COLLATERAL_REJECT",
+        "expected_bankability_score": 16
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "source_file": "02_current_patta_resurvey_2025.pdf",
+  "document_type": "PATTA_CHITTA",
+  "language_detected": [
+    "ta",
+    "en"
+  ],
+  "extracted_fields": {
+    "document_number": "TN-PAT-2025-1192-1194A",
+    "registration_date": "02-12-2025",
+    "sro_name": null,
+    "patta_number": "1192",
+    "survey_numbers": [
+      "119/4A"
+    ],
+    "old_survey_numbers": [],
+    "resurvey_numbers": [
+      "119/4A"
+    ],
+    "extent": {
+      "raw_text": "0.34.5 ஹெக்டேர்",
+      "acres": 0.853,
+      "hectares": 0.345
+    },
+    "parties": [],
+    "boundaries_nsew": null,
+    "encumbrance_entries": [],
+    "handwritten_margin_notes": [
+      "குறிப்பு / Note: கணினிப் பட்டா (UDR) மறு அளவை எண் 119/4A அடிப்படையில் வழங்கப்பட்டுள்ளது. முந்தைய சர்வே எண் ஒப்புமை"
+    ]
+  },
+  "anomalies_observed": [],
+  "extraction_confidence": 0.945
+}

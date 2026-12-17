@@ -1,0 +1,210 @@
+{
+  "bundle_id": "bundle_b_boundary_drift",
+  "document_count": 4,
+  "extraction_count": 4,
+  "vlm_escalated_files": [
+    "03_fmb_boundary_conflict_sketch.png"
+  ],
+  "fmb_spatial_reports": [
+    {
+      "filename": "03_fmb_boundary_conflict_sketch.png",
+      "resolution": "1785x1462",
+      "aspect_ratio": 1.221,
+      "solid_boundary_segments": 62,
+      "interior_hough_segments": 86,
+      "thin_dashed_row_hits": 8,
+      "worn_grid_cells": 6,
+      "luminance_p5": 205.0,
+      "laplacian_variance": 1284.5,
+      "dashed_partition_detected": false,
+      "worn_zone_detected": false,
+      "parsed_surveys": [
+        "119/4A"
+      ],
+      "parsed_resurveys": [
+        "119/4A"
+      ],
+      "parsed_extent": {
+        "raw_text": "0.85 ஏக்கர்",
+        "acres": 0.85,
+        "hectares": 0.345
+      },
+      "parsed_boundaries_nsew": {
+        "north": "௪.எண் 120/2 (பொறம்போக்கு கால்வாய் / Poramboke Canal)",
+        "south": "௪.எண் 119/48 (ஊராட்௫ சாலை / Road)",
+        "east": null,
+        "west": null
+      },
+      "needs_vlm_geometry_review": true
+    }
+  ],
+  "survey_lineage": {
+    "old_surveys": [
+      "87/4",
+      "88/1",
+      "88/2",
+      "88/3",
+      "89/1"
+    ],
+    "resurveys": [
+      "119/4A"
+    ],
+    "primary_surveys": [
+      "119/4A"
+    ],
+    "edges": [
+      {
+        "from_old_survey": "87/4",
+        "to_resurvey": "119/4A",
+        "official_correlation_present": false,
+        "evidence_sources": [
+          "01_pre_resurvey_sale_deed_1989.pdf",
+          "02_current_patta_resurvey_2025.pdf",
+          "03_fmb_boundary_conflict_sketch.png",
+          "04_subregistrar_ec_1988_2026.pdf"
+        ]
+      },
+      {
+        "from_old_survey": "88/1",
+        "to_resurvey": "119/4A",
+        "official_correlation_present": false,
+        "evidence_sources": [
+          "01_pre_resurvey_sale_deed_1989.pdf",
+          "02_current_patta_resurvey_2025.pdf",
+          "03_fmb_boundary_conflict_sketch.png",
+          "04_subregistrar_ec_1988_2026.pdf"
+        ]
+      },
+      {
+        "from_old_survey": "88/2",
+        "to_resurvey": "119/4A",
+        "official_correlation_present": false,
+        "evidence_sources": [
+          "01_pre_resurvey_sale_deed_1989.pdf",
+          "02_current_patta_resurvey_2025.pdf",
+          "03_fmb_boundary_conflict_sketch.png",
+          "04_subregistrar_ec_1988_2026.pdf"
+        ]
+      },
+      {
+        "from_old_survey": "88/3",
+        "to_resurvey": "119/4A",
+        "official_correlation_present": false,
+        "evidence_sources": [
+          "01_pre_resurvey_sale_deed_1989.pdf",
+          "02_current_patta_resurvey_2025.pdf",
+          "03_fmb_boundary_conflict_sketch.png",
+          "04_subregistrar_ec_1988_2026.pdf"
+        ]
+      },
+      {
+        "from_old_survey": "89/1",
+        "to_resurvey": "119/4A",
+        "official_correlation_present": false,
+        "evidence_sources": [
+          "01_pre_resurvey_sale_deed_1989.pdf",
+          "02_current_patta_resurvey_2025.pdf",
+          "03_fmb_boundary_conflict_sketch.png",
+          "04_subregistrar_ec_1988_2026.pdf"
+        ]
+      }
+    ]
+  },
+  "ocr_confusion_candidates": [],
+  "entity_clusters": [
+    {
+      "canonical_name": "P. Thirumalai",
+      "variants": [
+        "P. Thirumalai"
+      ],
+      "roles": [
+        "VENDOR"
+      ],
+      "sources": [
+        "01_pre_resurvey_sale_deed_1989.pdf"
+      ],
+      "notes": []
+    },
+    {
+      "canonical_name": "R. Balasubramanian",
+      "variants": [
+        "R. Balasubramanian"
+      ],
+      "roles": [
+        "VENDEE"
+      ],
+      "sources": [
+        "01_pre_resurvey_sale_deed_1989.pdf"
+      ],
+      "notes": []
+    }
+  ],
+  "discrepancies": [
+    {
+      "discrepancy_id": "DISC-01",
+      "category": "SURVEY_RESURVEY_CORRELATION_GAP",
+      "severity": "HIGH",
+      "resolution_track": "REVENUE_AUTHORITY_DECISION",
+      "summary": "Old Survey (87/4, 88/1, 88/2, 88/3, 89/1) vs Resurvey (119/4A) without certified Taluk A-Register Survey Correlation Statement.",
+      "conflicting_sources": [
+        "01_pre_resurvey_sale_deed_1989.pdf",
+        "02_current_patta_resurvey_2025.pdf",
+        "03_fmb_boundary_conflict_sketch.png",
+        "04_subregistrar_ec_1988_2026.pdf"
+      ],
+      "remediation_action": "Obtain certified Old-to-New Survey Correlation Statement from Taluk Office.",
+      "court_pattern_ref": "pattern_02_fmb_resurvey_boundary_drift"
+    },
+    {
+      "discrepancy_id": "DISC-02",
+      "category": "BOUNDARY_NEIGHBOR_CONFLICT",
+      "severity": "CRITICAL",
+      "resolution_track": "REVENUE_AUTHORITY_DECISION",
+      "summary": "North boundary conflict: Deed 'பழைய ச௪.எண் 88/1 (Old Survey No. 88/1 - Muthusamy நிலம்)' vs FMB '௪.எண் 120/2 (பொறம்போக்கு கால்வாய் / Poramboke Canal)'.",
+      "conflicting_sources": [
+        "01_pre_resurvey_sale_deed_1989.pdf",
+        "03_fmb_boundary_conflict_sketch.png"
+      ],
+      "remediation_action": "Conduct joint Taluk Surveyor field verification & Rectification Deed / FMB correction.",
+      "court_pattern_ref": "pattern_02_fmb_resurvey_boundary_drift"
+    }
+  ],
+  "readiness_assessment": {
+    "collateral_status": "COLLATERAL_HOLD",
+    "bankability_score": 63,
+    "discrepancy_count": 2
+  },
+  "temenos_collateral_bridge": {
+    "bridgeVersion": "1.0.0",
+    "targetSystem": "Temenos Transact / Origination Collateral Management",
+    "caseReference": "BUNDLE_B_BOUNDARY_DRIFT",
+    "loanApplicationId": "TEM-LOS-2026-27588",
+    "collateralAssessment": {
+      "collateralId": "COL-TN-119-4A",
+      "collateralType": "AGRICULTURAL_SEMI_URBAN_LAND",
+      "collateralStatus": "COLLATERAL_HOLD",
+      "bankabilityScore": 63,
+      "riskTier": "MODERATE_HOLD",
+      "eligibleLtvPercent": 0,
+      "evaluatedExtentAcres": 0.853,
+      "deedExtentAcres": 0.85,
+      "valuationHoldReason": "Old Survey (87/4, 88/1, 88/2, 88/3, 89/1) vs Resurvey (119/4A) without certified Taluk A-Register Survey Correlation Statement.; North boundary conflict: Deed 'பழைய ச௪.எண் 88/1 (Old Survey No. 88/1 - Muthusamy நிலம்)' vs FMB '௪.எண் 120/2 (பொறம்போக்கு கால்வாய் / Poramboke Canal)'."
+    },
+    "detectedDiscrepancyFlags": [
+      {
+        "code": "SURVEY_RESURVEY_CORRELATION_GAP",
+        "severity": "HIGH",
+        "detail": "Old Survey (87/4, 88/1, 88/2, 88/3, 89/1) vs Resurvey (119/4A) without certified Taluk A-Register Survey Correlation Statement."
+      },
+      {
+        "code": "BOUNDARY_NEIGHBOR_CONFLICT",
+        "severity": "CRITICAL",
+        "detail": "North boundary conflict: Deed 'பழைய ச௪.எண் 88/1 (Old Survey No. 88/1 - Muthusamy நிலம்)' vs FMB '௪.எண் 120/2 (பொறம்போக்கு கால்வாய் / Poramboke Canal)'."
+      }
+    ],
+    "collateralCureChecklist": [
+      "Obtain certified Old-to-New Survey Correlation Statement from Taluk Office.",
+      "Conduct joint Taluk Surveyor field verification & Rectification Deed / FMB correction."
+    ]
+  }
+}

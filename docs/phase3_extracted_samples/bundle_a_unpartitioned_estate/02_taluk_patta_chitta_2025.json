@@ -1,0 +1,37 @@
+{
+  "source_file": "02_taluk_patta_chitta_2025.pdf",
+  "document_type": "PATTA_CHITTA",
+  "language_detected": [
+    "ta",
+    "en"
+  ],
+  "extracted_fields": {
+    "document_number": "TN-PAT-2025-814-1423B",
+    "registration_date": "18-11-2025",
+    "sro_name": null,
+    "patta_number": "814",
+    "survey_numbers": [
+      "142/38"
+    ],
+    "old_survey_numbers": [],
+    "resurvey_numbers": [],
+    "extent": {
+      "raw_text": "1.33 ஏக்கர்",
+      "acres": 1.33,
+      "hectares": 0.538
+    },
+    "parties": [
+      {
+        "role": "PATTADAR",
+        "name": "K. Subramaniyan",
+        "father_or_spouse_name": null,
+        "status_note": null
+      }
+    ],
+    "boundaries_nsew": null,
+    "encumbrance_entries": [],
+    "handwritten_margin_notes": []
+  },
+  "anomalies_observed": [],
+  "extraction_confidence": 0.94
+}

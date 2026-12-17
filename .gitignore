@@ -1,0 +1,35 @@
+# Dataset archive & local raw bundle copies
+*.zip
+dataset/
+android-ocr-app/app/src/androidTest/assets/samples/
+
+# Android / Gradle local config & build outputs
+android-ocr-app/local.properties
+android-ocr-app/.gradle/
+android-ocr-app/.kotlin/
+android-ocr-app/.idea/
+.idea/
+*.iml
+**/build/
+**/captures/
+*.apk
+*.aab
+*.hprof
+
+# JVM crash & diagnostic logs
+hs_err_pid*.log
+replay_pid*.log
+
+# Python tooling
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Secrets & OS artifacts
+.env
+*.jks
+*.keystore
+secrets.properties
+.DS_Store
+Thumbs.db

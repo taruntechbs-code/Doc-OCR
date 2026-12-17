@@ -1,0 +1,52 @@
+{
+  "source_file": "01_sale_deed_2018.pdf",
+  "document_type": "SALE_DEED",
+  "language_detected": [
+    "ta",
+    "en"
+  ],
+  "extracted_fields": {
+    "document_number": "4210/2018",
+    "registration_date": "19-09-2018",
+    "sro_name": "SRO Poonamallee",
+    "patta_number": "1680",
+    "survey_numbers": [
+      "205/1A2",
+      "205/1A1",
+      "205/1B",
+      "206/3",
+      "204/8"
+    ],
+    "old_survey_numbers": [],
+    "resurvey_numbers": [],
+    "extent": {
+      "raw_text": "2.10 ஏக்கர்",
+      "acres": 2.1,
+      "hectares": 0.85
+    },
+    "parties": [
+      {
+        "role": "VENDOR",
+        "name": "G. Narayanan",
+        "father_or_spouse_name": "Govindasamy",
+        "status_note": null
+      },
+      {
+        "role": "VENDEE",
+        "name": "S. Anitha",
+        "father_or_spouse_name": "V. Karthikeyan",
+        "status_note": null
+      }
+    ],
+    "boundaries_nsew": {
+      "north": "சர்வே எண் 205/1A1 (Survey No. 205/1A1 - 14. Rajendran நிலம்)",
+      "south": "சர்வே எண் 205/1B (Survey No. 205/1B - 30 அடி ஊராட்சி",
+      "east": "சர்வே எண் 206/3 (Survey No. 206/3 - K. Vasudevan நிலம்)",
+      "west": "சர்வே எண் 204/8 (Survey No. 204/8 - 1. Devi நிலம்)"
+    },
+    "encumbrance_entries": [],
+    "handwritten_margin_notes": []
+  },
+  "anomalies_observed": [],
+  "extraction_confidence": 0.922
+}

@@ -1,0 +1,46 @@
+{
+  "source_file": "01_sale_deed_1994.pdf",
+  "document_type": "SALE_DEED",
+  "language_detected": [
+    "ta",
+    "en"
+  ],
+  "extracted_fields": {
+    "document_number": "1482/1994",
+    "registration_date": "14-07-1994",
+    "sro_name": "SRO Tambaram",
+    "patta_number": "412",
+    "survey_numbers": [
+      "142/3B",
+      "142/3A",
+      "142/4",
+      "143/1",
+      "141/2"
+    ],
+    "old_survey_numbers": [],
+    "resurvey_numbers": [],
+    "extent": {
+      "raw_text": "1.40 ஏக்கர்",
+      "acres": 1.4,
+      "hectares": 0.565
+    },
+    "parties": [
+      {
+        "role": "VENDEE",
+        "name": "K. Subramanian",
+        "father_or_spouse_name": "Krishnamoorthy Iyer",
+        "status_note": null
+      }
+    ],
+    "boundaries_nsew": {
+      "north": "சர்வே எண் 142/3A (Survey No. 142/3A - R. Venkataraman நிலம்)",
+      "south": "சர்வே எண் 142/4 (Survey No. 142/4 - ஊராட்ச வண்டிப்",
+      "east": "சர்வே எண் 143/1 (Survey No. 143/1 - S. Natarajan புஞ்சை நிலம்)",
+      "west": "சர்வே எண் 141/2 (Survey No. 141/2 - வாய்க்கால் & P. Murugan"
+    },
+    "encumbrance_entries": [],
+    "handwritten_margin_notes": []
+  },
+  "anomalies_observed": [],
+  "extraction_confidence": 0.919
+}

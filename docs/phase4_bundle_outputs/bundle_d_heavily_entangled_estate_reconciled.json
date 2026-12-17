@@ -1,0 +1,405 @@
+{
+  "bundle_id": "bundle_d_heavily_entangled_estate",
+  "document_count": 8,
+  "extraction_count": 11,
+  "vlm_escalated_files": [
+    "03_vao_adangal_tamil_only_2025.png",
+    "05_fmb_boundary_sketch_worn.png",
+    "06_unregistered_chain_koorchit_and_sale_memo.png"
+  ],
+  "fmb_spatial_reports": [
+    {
+      "filename": "05_fmb_boundary_sketch_worn.png",
+      "resolution": "1785x1462",
+      "aspect_ratio": 1.221,
+      "solid_boundary_segments": 54,
+      "interior_hough_segments": 135,
+      "thin_dashed_row_hits": 9,
+      "worn_grid_cells": 4,
+      "luminance_p5": 189.0,
+      "laplacian_variance": 1271.8,
+      "dashed_partition_detected": true,
+      "worn_zone_detected": true,
+      "parsed_surveys": [
+        "108/3A"
+      ],
+      "parsed_resurveys": [
+        "108/3A"
+      ],
+      "parsed_extent": {
+        "raw_text": "2.14 ஏக்கர்",
+        "acres": 2.14,
+        "hectares": 0.866
+      },
+      "parsed_boundaries_nsew": {
+        "north": "௪.எண் 109/1 (பாசன வாய்க்கால் / Irrigation Canal)",
+        "south": "ஊராட்டி வண்டிப் பாதை (Panchayat Cart Track)",
+        "east": null,
+        "west": null
+      },
+      "needs_vlm_geometry_review": true
+    }
+  ],
+  "survey_lineage": {
+    "old_surveys": [
+      "64/2"
+    ],
+    "resurveys": [
+      "108/3A"
+    ],
+    "primary_surveys": [
+      "108/3A",
+      "64/1",
+      "64/3"
+    ],
+    "edges": [
+      {
+        "from_old_survey": "64/2",
+        "to_resurvey": "108/3A",
+        "official_correlation_present": false,
+        "evidence_sources": [
+          "01_sro_sale_deed_1983_faded_scan.pdf",
+          "02_taluk_patta_chitta_2025_unmutated.pdf",
+          "04_subregistrar_ec_1980_2026.pdf",
+          "05_fmb_boundary_sketch_worn.png",
+          "06_unregistered_chain_koorchit_and_sale_memo.png",
+          "08_lawyer_notice_and_rival_claim_suit.pdf"
+        ]
+      }
+    ]
+  },
+  "ocr_confusion_candidates": [],
+  "entity_clusters": [
+    {
+      "canonical_name": "K. Thiruvengadam",
+      "variants": [
+        "K. Thiruvengadam"
+      ],
+      "roles": [
+        "VENDOR"
+      ],
+      "sources": [
+        "01_sro_sale_deed_1983_faded_scan.pdf"
+      ],
+      "notes": []
+    },
+    {
+      "canonical_name": "P. Velayutham",
+      "variants": [
+        "P. Velayudam",
+        "P. Velayutham"
+      ],
+      "roles": [
+        "APPLICANT",
+        "DECEASED",
+        "PATTADAR",
+        "VENDEE"
+      ],
+      "sources": [
+        "01_sro_sale_deed_1983_faded_scan.pdf",
+        "02_taluk_patta_chitta_2025_unmutated.pdf",
+        "07_death_cert_and_moneylender_notice.pdf",
+        "08_lawyer_notice_and_rival_claim_suit.pdf"
+      ],
+      "notes": []
+    },
+    {
+      "canonical_name": "K. THIRUMALAI FINANCE",
+      "variants": [
+        "K. THIRUMALAI FINANCE"
+      ],
+      "roles": [
+        "LENDER"
+      ],
+      "sources": [
+        "07_death_cert_and_moneylender_notice.pdf"
+      ],
+      "notes": []
+    },
+    {
+      "canonical_name": "V. Murugan",
+      "variants": [
+        "V. Murugan"
+      ],
+      "roles": [
+        "BORROWER",
+        "DEFENDANT"
+      ],
+      "sources": [
+        "07_death_cert_and_moneylender_notice.pdf",
+        "08_lawyer_notice_and_rival_claim_suit.pdf"
+      ],
+      "notes": []
+    },
+    {
+      "canonical_name": "V. Kumar",
+      "variants": [
+        "V. Kumar"
+      ],
+      "roles": [
+        "BORROWER",
+        "DEFENDANT"
+      ],
+      "sources": [
+        "07_death_cert_and_moneylender_notice.pdf",
+        "08_lawyer_notice_and_rival_claim_suit.pdf"
+      ],
+      "notes": []
+    },
+    {
+      "canonical_name": "R. Karthikeyan",
+      "variants": [
+        "R. Karthikeyan"
+      ],
+      "roles": [
+        "RIVAL_CLAIMANT"
+      ],
+      "sources": [
+        "08_lawyer_notice_and_rival_claim_suit.pdf"
+      ],
+      "notes": []
+    }
+  ],
+  "discrepancies": [
+    {
+      "discrepancy_id": "DISC-01",
+      "category": "UNMUTATED_DECEASED_PATTADAR",
+      "severity": "CRITICAL",
+      "resolution_track": "REVENUE_AUTHORITY_DECISION",
+      "summary": "Revenue Patta still stands in deceased owner's name without completed legal-heir mutation.",
+      "conflicting_sources": [
+        "02_taluk_patta_chitta_2025_unmutated.pdf",
+        "03_vao_adangal_tamil_only_2025.png",
+        "06_unregistered_chain_koorchit_and_sale_memo.png",
+        "07_death_cert_and_moneylender_notice.pdf"
+      ],
+      "remediation_action": "Obtain Legal Heirship (Varisu) Certificate and process Tahsildar Patta mutation.",
+      "court_pattern_ref": "pattern_01_oral_partition_unmutated_patta_heirs"
+    },
+    {
+      "discrepancy_id": "DISC-02",
+      "category": "AREA_EXTENT_DRIFT",
+      "severity": "HIGH",
+      "resolution_track": "REVENUE_AUTHORITY_DECISION",
+      "summary": "Area drift detected across records: 2.25 Acres (01_sro_sale_deed_1983_faded_scan.pdf) vs 2.10 Acres (03_vao_adangal_tamil_only_2025.png).",
+      "conflicting_sources": [
+        "01_sro_sale_deed_1983_faded_scan.pdf",
+        "03_vao_adangal_tamil_only_2025.png"
+      ],
+      "remediation_action": "Commission Taluk Surveyor demarcation under TN Survey & Boundaries Act, 1923.",
+      "court_pattern_ref": "pattern_02_fmb_resurvey_boundary_drift"
+    },
+    {
+      "discrepancy_id": "DISC-03",
+      "category": "NAME_SPELLING_MISMATCH",
+      "severity": "MEDIUM",
+      "resolution_track": "ADMINISTRATIVE_OR_CONSENSUAL",
+      "summary": "Pattadar/owner spelling variant across documents: P. Velayudam vs P. Velayutham.",
+      "conflicting_sources": [
+        "01_sro_sale_deed_1983_faded_scan.pdf",
+        "02_taluk_patta_chitta_2025_unmutated.pdf",
+        "07_death_cert_and_moneylender_notice.pdf",
+        "08_lawyer_notice_and_rival_claim_suit.pdf"
+      ],
+      "remediation_action": "Submit one-and-the-same identity affidavit and reconcile spelling in Taluk mutation.",
+      "court_pattern_ref": "pattern_01_oral_partition_unmutated_patta_heirs"
+    },
+    {
+      "discrepancy_id": "DISC-04",
+      "category": "ABSENT_CO_HEIR_UNPARTITIONED",
+      "severity": "CRITICAL",
+      "resolution_track": "ADMINISTRATIVE_OR_CONSENSUAL",
+      "summary": "Informal/oral family split or unauthorized FMB partition lines noted without registered Partition Deed in EC.",
+      "conflicting_sources": [
+        "03_vao_adangal_tamil_only_2025.png",
+        "04_subregistrar_ec_1980_2026.pdf",
+        "05_fmb_boundary_sketch_worn.png",
+        "06_unregistered_chain_koorchit_and_sale_memo.png"
+      ],
+      "remediation_action": "Obtain registered Partition Deed or Release Deed executed by all living legal heirs/branches.",
+      "court_pattern_ref": "pattern_01_oral_partition_unmutated_patta_heirs"
+    },
+    {
+      "discrepancy_id": "DISC-05",
+      "category": "UNRELEASED_MORTGAGE_ENCUMBRANCE",
+      "severity": "HIGH",
+      "resolution_track": "ADMINISTRATIVE_OR_CONSENSUAL",
+      "summary": "Active/undischarged mortgage entry reflected in Sub-Registrar Encumbrance Certificate.",
+      "conflicting_sources": [
+        "04_subregistrar_ec_1980_2026.pdf"
+      ],
+      "remediation_action": "Repay cooperative/bank dues and register formal Discharge Receipt at SRO.",
+      "court_pattern_ref": "pattern_03_ec_cooperative_mortgage_subdivision"
+    },
+    {
+      "discrepancy_id": "DISC-06",
+      "category": "SURVEY_RESURVEY_CORRELATION_GAP",
+      "severity": "HIGH",
+      "resolution_track": "REVENUE_AUTHORITY_DECISION",
+      "summary": "Old Survey (64/2) vs Resurvey (108/3A) without certified Taluk A-Register Survey Correlation Statement.",
+      "conflicting_sources": [
+        "01_sro_sale_deed_1983_faded_scan.pdf",
+        "02_taluk_patta_chitta_2025_unmutated.pdf",
+        "04_subregistrar_ec_1980_2026.pdf",
+        "05_fmb_boundary_sketch_worn.png",
+        "06_unregistered_chain_koorchit_and_sale_memo.png",
+        "08_lawyer_notice_and_rival_claim_suit.pdf"
+      ],
+      "remediation_action": "Obtain certified Old-to-New Survey Correlation Statement from Taluk Office.",
+      "court_pattern_ref": "pattern_02_fmb_resurvey_boundary_drift"
+    },
+    {
+      "discrepancy_id": "DISC-07",
+      "category": "BOUNDARY_NEIGHBOR_CONFLICT",
+      "severity": "CRITICAL",
+      "resolution_track": "REVENUE_AUTHORITY_DECISION",
+      "summary": "North boundary conflict: Deed 'ச.எண் 64/1 (S.No. 64/1 - A. Gopalakrishnan நிலம்)' vs FMB '௪.எண் 109/1 (பாசன வாய்க்கால் / Irrigation Canal)'.",
+      "conflicting_sources": [
+        "01_sro_sale_deed_1983_faded_scan.pdf",
+        "05_fmb_boundary_sketch_worn.png"
+      ],
+      "remediation_action": "Conduct joint Taluk Surveyor field verification & Rectification Deed / FMB correction.",
+      "court_pattern_ref": "pattern_02_fmb_resurvey_boundary_drift"
+    },
+    {
+      "discrepancy_id": "DISC-08",
+      "category": "UNREGISTERED_CHAIN_TRANSFER",
+      "severity": "HIGH",
+      "resolution_track": "CIVIL_COURT_MATTER",
+      "summary": "Unregistered private sale agreement / cash receipt claims partial land transfer outside SRO registration.",
+      "conflicting_sources": [
+        "06_unregistered_chain_koorchit_and_sale_memo.png"
+      ],
+      "remediation_action": "Resolve/cancel unregistered sale agreement legally and record registered release/settlement.",
+      "court_pattern_ref": "pattern_01_oral_partition_unmutated_patta_heirs"
+    },
+    {
+      "discrepancy_id": "DISC-09",
+      "category": "UNAUTHORIZED_GPA_OR_PARTIAL_SALE",
+      "severity": "HIGH",
+      "resolution_track": "CIVIL_COURT_MATTER",
+      "summary": "Active unrevoked General Power of Attorney registered in EC without all legal heirs.",
+      "conflicting_sources": [
+        "04_subregistrar_ec_1980_2026.pdf"
+      ],
+      "remediation_action": "Execute registered Revocation of GPA at Sub-Registrar Office.",
+      "court_pattern_ref": "pattern_03_ec_cooperative_mortgage_subdivision"
+    },
+    {
+      "discrepancy_id": "DISC-10",
+      "category": "INFORMAL_CREDIT_PRESSURE",
+      "severity": "HIGH",
+      "resolution_track": "ADMINISTRATIVE_OR_CONSENSUAL",
+      "summary": "Private moneylender demand notice asserts physical custody of original Mother Sale Deed.",
+      "conflicting_sources": [
+        "07_death_cert_and_moneylender_notice.pdf"
+      ],
+      "remediation_action": "Settle verified private claim / retrieve original parent Sale Deed prior to loan sanction.",
+      "court_pattern_ref": "pattern_03_ec_cooperative_mortgage_subdivision"
+    },
+    {
+      "discrepancy_id": "DISC-11",
+      "category": "RIVAL_OWNERSHIP_CLAIM_COURT",
+      "severity": "CRITICAL",
+      "resolution_track": "CIVIL_COURT_MATTER",
+      "summary": "Pending civil suit (O.S.) and Tahsildar demarcation stay contesting title and possession.",
+      "conflicting_sources": [
+        "08_lawyer_notice_and_rival_claim_suit.pdf"
+      ],
+      "remediation_action": "Collateral ineligible until final civil court decree / compromise disposal and revenue stay vacation.",
+      "court_pattern_ref": "pattern_02_fmb_resurvey_boundary_drift"
+    }
+  ],
+  "readiness_assessment": {
+    "collateral_status": "COLLATERAL_REJECT",
+    "bankability_score": 12,
+    "discrepancy_count": 11
+  },
+  "temenos_collateral_bridge": {
+    "bridgeVersion": "1.0.0",
+    "targetSystem": "Temenos Transact / Origination Collateral Management",
+    "caseReference": "BUNDLE_D_HEAVILY_ENTANGLED_ESTATE",
+    "loanApplicationId": "TEM-LOS-2026-24708",
+    "collateralAssessment": {
+      "collateralId": "COL-TN-108-3A",
+      "collateralType": "AGRICULTURAL_SEMI_URBAN_LAND",
+      "collateralStatus": "COLLATERAL_REJECT",
+      "bankabilityScore": 12,
+      "riskTier": "CRITICAL_REJECT",
+      "eligibleLtvPercent": 0,
+      "evaluatedExtentAcres": 2.14,
+      "deedExtentAcres": 2.25,
+      "valuationHoldReason": "Revenue Patta still stands in deceased owner's name without completed legal-heir mutation.; Area drift detected across records: 2.25 Acres (01_sro_sale_deed_1983_faded_scan.pdf) vs 2.10 Acres (03_vao_adangal_tamil_only_2025.png).; Pattadar/owner spelling variant across documents: P. Velayudam vs P. Velayutham."
+    },
+    "detectedDiscrepancyFlags": [
+      {
+        "code": "UNMUTATED_DECEASED_PATTADAR",
+        "severity": "CRITICAL",
+        "detail": "Revenue Patta still stands in deceased owner's name without completed legal-heir mutation."
+      },
+      {
+        "code": "AREA_EXTENT_DRIFT",
+        "severity": "HIGH",
+        "detail": "Area drift detected across records: 2.25 Acres (01_sro_sale_deed_1983_faded_scan.pdf) vs 2.10 Acres (03_vao_adangal_tamil_only_2025.png)."
+      },
+      {
+        "code": "NAME_SPELLING_MISMATCH",
+        "severity": "MEDIUM",
+        "detail": "Pattadar/owner spelling variant across documents: P. Velayudam vs P. Velayutham."
+      },
+      {
+        "code": "ABSENT_CO_HEIR_UNPARTITIONED",
+        "severity": "CRITICAL",
+        "detail": "Informal/oral family split or unauthorized FMB partition lines noted without registered Partition Deed in EC."
+      },
+      {
+        "code": "UNRELEASED_MORTGAGE_ENCUMBRANCE",
+        "severity": "HIGH",
+        "detail": "Active/undischarged mortgage entry reflected in Sub-Registrar Encumbrance Certificate."
+      },
+      {
+        "code": "SURVEY_RESURVEY_CORRELATION_GAP",
+        "severity": "HIGH",
+        "detail": "Old Survey (64/2) vs Resurvey (108/3A) without certified Taluk A-Register Survey Correlation Statement."
+      },
+      {
+        "code": "BOUNDARY_NEIGHBOR_CONFLICT",
+        "severity": "CRITICAL",
+        "detail": "North boundary conflict: Deed 'ச.எண் 64/1 (S.No. 64/1 - A. Gopalakrishnan நிலம்)' vs FMB '௪.எண் 109/1 (பாசன வாய்க்கால் / Irrigation Canal)'."
+      },
+      {
+        "code": "UNREGISTERED_CHAIN_TRANSFER",
+        "severity": "HIGH",
+        "detail": "Unregistered private sale agreement / cash receipt claims partial land transfer outside SRO registration."
+      },
+      {
+        "code": "UNAUTHORIZED_GPA_OR_PARTIAL_SALE",
+        "severity": "HIGH",
+        "detail": "Active unrevoked General Power of Attorney registered in EC without all legal heirs."
+      },
+      {
+        "code": "INFORMAL_CREDIT_PRESSURE",
+        "severity": "HIGH",
+        "detail": "Private moneylender demand notice asserts physical custody of original Mother Sale Deed."
+      },
+      {
+        "code": "RIVAL_OWNERSHIP_CLAIM_COURT",
+        "severity": "CRITICAL",
+        "detail": "Pending civil suit (O.S.) and Tahsildar demarcation stay contesting title and possession."
+      }
+    ],
+    "collateralCureChecklist": [
+      "Obtain Legal Heirship (Varisu) Certificate and process Tahsildar Patta mutation.",
+      "Commission Taluk Surveyor demarcation under TN Survey & Boundaries Act, 1923.",
+      "Submit one-and-the-same identity affidavit and reconcile spelling in Taluk mutation.",
+      "Obtain registered Partition Deed or Release Deed executed by all living legal heirs/branches.",
+      "Repay cooperative/bank dues and register formal Discharge Receipt at SRO.",
+      "Obtain certified Old-to-New Survey Correlation Statement from Taluk Office.",
+      "Conduct joint Taluk Surveyor field verification & Rectification Deed / FMB correction.",
+      "Resolve/cancel unregistered sale agreement legally and record registered release/settlement.",
+      "Execute registered Revocation of GPA at Sub-Registrar Office.",
+      "Settle verified private claim / retrieve original parent Sale Deed prior to loan sanction.",
+      "Collateral ineligible until final civil court decree / compromise disposal and revenue stay vacation."
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "source_file": "07_death_cert_and_moneylender_notice.pdf",
+    "document_type": "DEATH_CERTIFICATE",
+    "language_detected": [
+      "ta",
+      "en"
+    ],
+    "extracted_fields": {
+      "document_number": "D-2007-02-0194",
+      "registration_date": "02-07-2007",
+      "sro_name": null,
+      "patta_number": null,
+      "survey_numbers": [],
+      "old_survey_numbers": [],
+      "resurvey_numbers": [],
+      "extent": null,
+      "parties": [
+        {
+          "role": "DECEASED",
+          "name": "P. Velayutham",
+          "father_or_spouse_name": "Periyasamy Gounder",
+          "status_note": null
+        }
+      ],
+      "boundaries_nsew": null,
+      "encumbrance_entries": [],
+      "handwritten_margin_notes": []
+    },
+    "anomalies_observed": [
+      "Recorded owner / pattadar reported deceased"
+    ],
+    "extraction_confidence": 0.812
+  },
+  {
+    "source_file": "07_death_cert_and_moneylender_notice.pdf",
+    "document_type": "MONEYLENDER_NOTICE",
+    "language_detected": [
+      "ta",
+      "en"
+    ],
+    "extracted_fields": {
+      "document_number": "KTF/REC/2026/408",
+      "registration_date": "04-09-2026",
+      "sro_name": null,
+      "patta_number": null,
+      "survey_numbers": [],
+      "old_survey_numbers": [],
+      "resurvey_numbers": [],
+      "extent": null,
+      "parties": [
+        {
+          "role": "LENDER",
+          "name": "K. THIRUMALAI FINANCE",
+          "father_or_spouse_name": null,
+          "status_note": null
+        },
+        {
+          "role": "BORROWER",
+          "name": "V. Murugan",
+          "father_or_spouse_name": "P. Velayutham",
+          "status_note": null
+        },
+        {
+          "role": "BORROWER",
+          "name": "V. Kumar",
+          "father_or_spouse_name": "P. Velayutham",
+          "status_note": null
+        }
+      ],
+      "boundaries_nsew": null,
+      "encumbrance_entries": [],
+      "handwritten_margin_notes": []
+    },
+    "anomalies_observed": [
+      "Informal private moneylender notice holding deed custody"
+    ],
+    "extraction_confidence": 0.812
+  }
+]

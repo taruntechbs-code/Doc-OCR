@@ -1,0 +1,39 @@
+{
+  "source_file": "02_taluk_patta_chitta_2025_unmutated.pdf",
+  "document_type": "PATTA_CHITTA",
+  "language_detected": [
+    "ta",
+    "en"
+  ],
+  "extracted_fields": {
+    "document_number": "TN-PAT-2025-412-1083A",
+    "registration_date": "19-12-2025",
+    "sro_name": null,
+    "patta_number": "412",
+    "survey_numbers": [
+      "108/3A"
+    ],
+    "old_survey_numbers": [],
+    "resurvey_numbers": [
+      "108/3A"
+    ],
+    "extent": {
+      "raw_text": "2.14 ஏக்கர்",
+      "acres": 2.14,
+      "hectares": 0.866
+    },
+    "parties": [
+      {
+        "role": "PATTADAR",
+        "name": "P. Velayudam",
+        "father_or_spouse_name": null,
+        "status_note": null
+      }
+    ],
+    "boundaries_nsew": null,
+    "encumbrance_entries": [],
+    "handwritten_margin_notes": []
+  },
+  "anomalies_observed": [],
+  "extraction_confidence": 0.955
+}

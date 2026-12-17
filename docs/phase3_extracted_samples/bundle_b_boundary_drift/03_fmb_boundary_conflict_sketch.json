@@ -1,0 +1,37 @@
+{
+  "source_file": "03_fmb_boundary_conflict_sketch.png",
+  "document_type": "FMB_SKETCH",
+  "language_detected": [
+    "ta",
+    "en"
+  ],
+  "extracted_fields": {
+    "document_number": null,
+    "registration_date": null,
+    "sro_name": null,
+    "patta_number": null,
+    "survey_numbers": [
+      "119/4A"
+    ],
+    "old_survey_numbers": [],
+    "resurvey_numbers": [
+      "119/4A"
+    ],
+    "extent": {
+      "raw_text": "0.85 ஏக்கர்",
+      "acres": 0.85,
+      "hectares": 0.345
+    },
+    "parties": [],
+    "boundaries_nsew": {
+      "north": "௪.எண் 120/2 (பொறம்போக்கு கால்வாய் / Poramboke Canal)",
+      "south": "௪.எண் 119/48 (ஊராட்௫ சாலை / Road)",
+      "east": null,
+      "west": null
+    },
+    "encumbrance_entries": [],
+    "handwritten_margin_notes": []
+  },
+  "anomalies_observed": [],
+  "extraction_confidence": 0.74
+}

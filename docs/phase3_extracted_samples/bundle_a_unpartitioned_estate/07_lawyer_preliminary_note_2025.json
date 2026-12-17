@@ -1,0 +1,37 @@
+{
+  "source_file": "07_lawyer_preliminary_note_2025.pdf",
+  "document_type": "LAWYER_NOTICE",
+  "language_detected": [
+    "ta",
+    "en"
+  ],
+  "extracted_fields": {
+    "document_number": "D-2011-33-0412",
+    "registration_date": "15-12-2025",
+    "sro_name": "SRO Tambaram",
+    "patta_number": null,
+    "survey_numbers": [
+      "142/3B"
+    ],
+    "old_survey_numbers": [],
+    "resurvey_numbers": [],
+    "extent": null,
+    "parties": [
+      {
+        "role": "APPLICANT",
+        "name": "K. Subramaniyan",
+        "father_or_spouse_name": null,
+        "status_note": null
+      }
+    ],
+    "boundaries_nsew": null,
+    "encumbrance_entries": [],
+    "handwritten_margin_notes": []
+  },
+  "anomalies_observed": [
+    "Recorded owner / pattadar reported deceased",
+    "Original parent title deed missing (photocopy only)",
+    "Legal heirship (Varisu) certificate required"
+  ],
+  "extraction_confidence": 0.959
+}

@@ -1,0 +1,30 @@
+{
+  "source_file": "06_unregistered_koorchit_2012.png",
+  "document_type": "FAMILY_KOORCHIT",
+  "language_detected": [
+    "ta",
+    "en"
+  ],
+  "extracted_fields": {
+    "document_number": null,
+    "registration_date": "19-08-2012",
+    "sro_name": null,
+    "patta_number": null,
+    "survey_numbers": [],
+    "old_survey_numbers": [],
+    "resurvey_numbers": [],
+    "extent": {
+      "raw_text": "1.40\n\nஏக்கர்",
+      "acres": 1.4,
+      "hectares": 0.567
+    },
+    "parties": [],
+    "boundaries_nsew": null,
+    "encumbrance_entries": [],
+    "handwritten_margin_notes": []
+  },
+  "anomalies_observed": [
+    "Oral / unregistered family partition noted"
+  ],
+  "extraction_confidence": 0.689
+}

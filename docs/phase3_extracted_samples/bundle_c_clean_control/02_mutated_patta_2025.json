@@ -1,0 +1,39 @@
+{
+  "source_file": "02_mutated_patta_2025.pdf",
+  "document_type": "PATTA_CHITTA",
+  "language_detected": [
+    "ta",
+    "en"
+  ],
+  "extracted_fields": {
+    "document_number": "TN-PAT-2025-2407-2051A2",
+    "registration_date": "14-12-2025",
+    "sro_name": null,
+    "patta_number": "2407",
+    "survey_numbers": [
+      "205/1A2"
+    ],
+    "old_survey_numbers": [],
+    "resurvey_numbers": [],
+    "extent": {
+      "raw_text": "2.10 ஏக்கர்",
+      "acres": 2.1,
+      "hectares": 0.85
+    },
+    "parties": [
+      {
+        "role": "PATTADAR",
+        "name": "S. Anitha",
+        "father_or_spouse_name": "V. Karthikeyan",
+        "status_note": null
+      }
+    ],
+    "boundaries_nsew": null,
+    "encumbrance_entries": [],
+    "handwritten_margin_notes": [
+      "குறிப்பு / Note: வட்டாட்சியர் பட்டா மாற்ற ஆணை TK8A/412/2018-19 அடிப்படையில் கணினிப் பட்டா வழங்கப்பட்டது. பதிவு"
+    ]
+  },
+  "anomalies_observed": [],
+  "extraction_confidence": 0.914
+}

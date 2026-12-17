@@ -1,0 +1,97 @@
+[
+  {
+    "source_file": "08_lawyer_notice_and_rival_claim_suit.pdf",
+    "document_type": "LAWYER_NOTICE",
+    "language_detected": [
+      "en"
+    ],
+    "extracted_fields": {
+      "document_number": "DRAFT/PNM/2026/77",
+      "registration_date": "12-10-2026",
+      "sro_name": null,
+      "patta_number": null,
+      "survey_numbers": [
+        "108/3A"
+      ],
+      "old_survey_numbers": [],
+      "resurvey_numbers": [
+        "108/3A"
+      ],
+      "extent": {
+        "raw_text": "2.14 Acres",
+        "acres": 2.14,
+        "hectares": 0.866
+      },
+      "parties": [
+        {
+          "role": "APPLICANT",
+          "name": "P. Velayutham",
+          "father_or_spouse_name": null,
+          "status_note": null
+        }
+      ],
+      "boundaries_nsew": null,
+      "encumbrance_entries": [],
+      "handwritten_margin_notes": []
+    },
+    "anomalies_observed": [],
+    "extraction_confidence": 0.956
+  },
+  {
+    "source_file": "08_lawyer_notice_and_rival_claim_suit.pdf",
+    "document_type": "CIVIL_SUIT_SUMMONS",
+    "language_detected": [
+      "en"
+    ],
+    "extracted_fields": {
+      "document_number": "184/2025",
+      "registration_date": "22-06-2017",
+      "sro_name": null,
+      "patta_number": null,
+      "survey_numbers": [
+        "108/3A"
+      ],
+      "old_survey_numbers": [],
+      "resurvey_numbers": [
+        "108/3A"
+      ],
+      "extent": {
+        "raw_text": "0.45 Acres",
+        "acres": 0.45,
+        "hectares": 0.182
+      },
+      "parties": [
+        {
+          "role": "RIVAL_CLAIMANT",
+          "name": "R. Karthikeyan",
+          "father_or_spouse_name": null,
+          "status_note": null
+        },
+        {
+          "role": "DEFENDANT",
+          "name": "V. Murugan",
+          "father_or_spouse_name": null,
+          "status_note": null
+        },
+        {
+          "role": "DEFENDANT",
+          "name": "V. Kumar",
+          "father_or_spouse_name": null,
+          "status_note": null
+        }
+      ],
+      "boundaries_nsew": {
+        "north": "Eastern portion of Resurvey No. 108/3A based on the private sale agreement dated 22-06-2017",
+        "south": null,
+        "east": null,
+        "west": null
+      },
+      "encumbrance_entries": [],
+      "handwritten_margin_notes": []
+    },
+    "anomalies_observed": [
+      "Pending civil suit / rival ownership claim"
+    ],
+    "extraction_confidence": 0.956
+  }
+]

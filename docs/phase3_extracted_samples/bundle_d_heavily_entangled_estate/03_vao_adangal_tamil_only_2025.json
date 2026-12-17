@@ -1,0 +1,31 @@
+{
+  "source_file": "03_vao_adangal_tamil_only_2025.png",
+  "document_type": "VAO_ADANGAL",
+  "language_detected": [
+    "ta",
+    "en"
+  ],
+  "extracted_fields": {
+    "document_number": null,
+    "registration_date": "22-12-2025",
+    "sro_name": null,
+    "patta_number": "412",
+    "survey_numbers": [],
+    "old_survey_numbers": [],
+    "resurvey_numbers": [],
+    "extent": {
+      "raw_text": "0.85.0 ஹெ",
+      "acres": 2.1,
+      "hectares": 0.85
+    },
+    "parties": [],
+    "boundaries_nsew": null,
+    "encumbrance_entries": [],
+    "handwritten_margin_notes": []
+  },
+  "anomalies_observed": [
+    "Recorded owner / pattadar reported deceased",
+    "Oral / unregistered family partition noted"
+  ],
+  "extraction_confidence": 0.747
+}

@@ -1,0 +1,34 @@
+{
+  "source_file": "03_vao_adangal_handwritten_note.png",
+  "document_type": "VAO_ADANGAL",
+  "language_detected": [
+    "ta",
+    "en"
+  ],
+  "extracted_fields": {
+    "document_number": null,
+    "registration_date": "04-12-2025",
+    "sro_name": null,
+    "patta_number": "814",
+    "survey_numbers": [],
+    "old_survey_numbers": [],
+    "resurvey_numbers": [],
+    "extent": {
+      "raw_text": "0.53.8 Ha",
+      "acres": 1.329,
+      "hectares": 0.538
+    },
+    "parties": [],
+    "boundaries_nsew": null,
+    "encumbrance_entries": [],
+    "handwritten_margin_notes": [
+      "VAO ஆய்வு & கிஸ்த குறிப்பு / Inspection Note (Handwritten):"
+    ]
+  },
+  "anomalies_observed": [
+    "Recorded owner / pattadar reported deceased",
+    "Oral / unregistered family partition noted",
+    "No registered partition deed recorded"
+  ],
+  "extraction_confidence": 0.755
+}
