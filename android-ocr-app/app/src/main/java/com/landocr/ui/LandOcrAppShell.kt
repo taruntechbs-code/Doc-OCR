@@ -15,15 +15,13 @@ import androidx.compose.material.icons.filled.CloudQueue
 import androidx.compose.material.icons.filled.DocumentScanner
 import androidx.compose.material3.Badge
 import androidx.compose.material3.BadgedBox
-import androidx.compose.material3.CenterAlignedTopAppBar
-import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
-import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
-import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -32,8 +30,11 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.landocr.export.BatchBundleCoordinator
 import com.landocr.export.BatchProgressState
 import com.landocr.export.BilingualFamilySummary
@@ -65,18 +66,19 @@ import com.landocr.vlm.VlmClientConfig
 import com.landocr.vlm.VlmEscalationJob
 import com.landocr.vlm.VlmEscalationStatus
 import com.landocr.vlm.VlmMode
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import java.io.File
 
 private enum class AppTab(val label: String) {
-    INTAKE("Intake & OCR"),
-    AUDIT("Case & Audit"),
-    VLM("VLM Queue")
+    SCAN("Scan"),
+    CASES("Cases"),
+    QUEUE("Queue")
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun LandOcrAppShell() {
     val context = LocalContext.current
@@ -87,14 +89,13 @@ fun LandOcrAppShell() {
     val bundleStore = remember(context) { CaseBundleStore.forContext(context.applicationContext) }
     val escalationQueue = remember(context) { OfflineEscalationQueue.forContext(context.applicationContext) }
 
-    var activeTab by remember { mutableStateOf(AppTab.INTAKE) }
+    var activeTab by remember { mutableStateOf(AppTab.SCAN) }
     var showCamera by remember { mutableStateOf(false) }
 
     // Intake & OCR state
     var selectedUri by remember { mutableStateOf<Uri?>(null) }
     var selectedIsPdf by remember { mutableStateOf(false) }
     var selectedSourceLabel by remember { mutableStateOf("") }
-    var suggestedHint by remember { mutableStateOf<DocumentHint?>(null) }
     var selectedHint by remember { mutableStateOf(DocumentHint.PRINTED_FORM_OR_DEED) }
     var enableShadowFlattening by remember { mutableStateOf(true) }
     var enableDeskew by remember { mutableStateOf(true) }
@@ -110,6 +111,9 @@ fun LandOcrAppShell() {
     var ocrProgressText by remember { mutableStateOf("") }
     var statusMessage by remember { mutableStateOf<String?>(null) }
     var batchProgress by remember { mutableStateOf(BatchProgressState()) }
+    var batchJob by remember { mutableStateOf<Job?>(null) }
+    var isCurrentScanAdded by remember { mutableStateOf(false) }
+    var isCurrentScanQueuedVlm by remember { mutableStateOf(false) }
 
     // Case & Audit state
     var activeBundleId by remember { mutableStateOf("active_case_01") }
@@ -157,21 +161,25 @@ fun LandOcrAppShell() {
     fun loadSingleBitmapForPreview(
         bitmap: Bitmap,
         label: String,
-        hint: DocumentHint
+        hint: DocumentHint,
+        clearExistingOcr: Boolean = true
     ) {
         scope.launch {
             isProcessingSingle = true
-            statusMessage = "Preprocessing $label..."
-            ocrResult = null
-            extractionBundle = null
-            fmbReport = null
+            statusMessage = null
+            if (clearExistingOcr) {
+                ocrResult = null
+                extractionBundle = null
+                fmbReport = null
+                isCurrentScanAdded = false
+                isCurrentScanQueuedVlm = false
+            }
             try {
                 val res = withContext(Dispatchers.Default) {
                     DocumentPreprocessor.enhance(bitmap, hint, currentConfig())
                 }
                 originalBitmap = bitmap
                 preprocessResult = res
-                statusMessage = "Ready: $label (${res.appliedMode.name})"
             } catch (t: Throwable) {
                 statusMessage = "Preprocess error: ${t.message}"
             } finally {
@@ -191,7 +199,6 @@ fun LandOcrAppShell() {
                 val name = BatchBundleCoordinator.resolveDisplayName(context, uri) ?: "picked_image.png"
                 selectedSourceLabel = name
                 val autoHint = BatchBundleCoordinator.suggestDocumentHint(name, "image/*")
-                suggestedHint = autoHint
                 selectedHint = autoHint
                 try {
                     val bmp = withContext(Dispatchers.IO) { ImageDecoderHelper.decodeBitmapFromUri(context, uri) }
@@ -215,7 +222,6 @@ fun LandOcrAppShell() {
                 val name = BatchBundleCoordinator.resolveDisplayName(context, uri) ?: "picked_document.pdf"
                 selectedSourceLabel = name
                 val autoHint = BatchBundleCoordinator.suggestDocumentHint(name, "application/pdf")
-                suggestedHint = autoHint
                 selectedHint = autoHint
                 try {
                     val firstPage = withContext(Dispatchers.IO) {
@@ -235,9 +241,10 @@ fun LandOcrAppShell() {
         contract = ActivityResultContracts.OpenMultipleDocuments()
     ) { uris ->
         if (uris.isNotEmpty()) {
-            scope.launch {
+            batchJob?.cancel()
+            batchJob = scope.launch {
                 batchProgress = BatchProgressState(isRunning = true, totalFiles = uris.size)
-                statusMessage = "Batch importing ${uris.size} documents..."
+                statusMessage = null
                 try {
                     val result = BatchBundleCoordinator.processBatchUris(
                         context = context,
@@ -255,8 +262,13 @@ fun LandOcrAppShell() {
                     reconciliationReport = result.report
                     bilingualSummary = result.summary
                     refreshQueue()
-                    statusMessage = "Batch done: ${result.progress.completedFiles.size}/${uris.size} imported into $activeBundleId"
-                    activeTab = AppTab.AUDIT
+                    statusMessage = "${result.progress.completedFiles.size} of ${uris.size} imported into $activeBundleId"
+                    activeTab = AppTab.CASES
+                } catch (_: CancellationException) {
+                    statusMessage = "Batch import cancelled"
+                    batchProgress = batchProgress.copy(isRunning = false)
+                    refreshBundlesAndReport(activeBundleId)
+                    refreshQueue()
                 } catch (t: Throwable) {
                     statusMessage = "Batch import failed: ${t.message}"
                     batchProgress = batchProgress.copy(isRunning = false)
@@ -302,6 +314,8 @@ fun LandOcrAppShell() {
                 ocrResult = res
                 val extracted = DeterministicFieldExtractor.extractBundle(res, label)
                 extractionBundle = extracted
+                isCurrentScanAdded = false
+                isCurrentScanQueuedVlm = false
                 val isFmb = selectedHint == DocumentHint.FMB_SKETCH ||
                     extracted.extractions.any { it.documentType == DocumentType.FMB_SKETCH }
                 fmbReport = if (isFmb && preprocessResult != null) {
@@ -312,7 +326,7 @@ fun LandOcrAppShell() {
                         extraction = extracted.extractions.firstOrNull()
                     )
                 } else null
-                statusMessage = "OCR + extraction completed (${res.totalLatencyMs} ms)"
+                statusMessage = null
             } catch (t: Throwable) {
                 statusMessage = "OCR failed: ${t.message}"
             } finally {
@@ -329,10 +343,9 @@ fun LandOcrAppShell() {
         selectedUri = null
         selectedIsPdf = false
         selectedSourceLabel = label
-        suggestedHint = selectedHint
         scope.launch {
             isProcessingSingle = true
-            ocrProgressText = "Processing ${pages.size} camera pages..."
+            ocrProgressText = "Processing ${pages.size} pages..."
             try {
                 val preview = withContext(Dispatchers.Default) {
                     DocumentPreprocessor.enhance(pages.first(), selectedHint, currentConfig())
@@ -345,11 +358,13 @@ fun LandOcrAppShell() {
                     sourceLabel = label,
                     hint = selectedHint,
                     preprocessConfig = currentConfig(),
-                    onProgress = { cur, tot -> ocrProgressText = "Camera page $cur of $tot..." }
+                    onProgress = { cur, tot -> ocrProgressText = "Page $cur of $tot..." }
                 )
                 ocrResult = res
                 val extracted = DeterministicFieldExtractor.extractBundle(res, label)
                 extractionBundle = extracted
+                isCurrentScanAdded = false
+                isCurrentScanQueuedVlm = false
                 fmbReport = if (selectedHint == DocumentHint.FMB_SKETCH) {
                     FmbSketchAnalyzer.analyze(
                         image = preview.rawGrayscale,
@@ -359,9 +374,9 @@ fun LandOcrAppShell() {
                     )
                 } else null
                 cameraQueue = emptyList()
-                statusMessage = "Camera multi-page OCR complete (${res.pageCount} pages, ${res.totalLatencyMs} ms)"
+                statusMessage = null
             } catch (t: Throwable) {
-                statusMessage = "Camera queue OCR failed: ${t.message}"
+                statusMessage = "Camera OCR failed: ${t.message}"
             } finally {
                 isProcessingSingle = false
                 ocrProgressText = ""
@@ -392,64 +407,84 @@ fun LandOcrAppShell() {
     }
 
     val pendingVlmCount = vlmJobs.count { it.status == VlmEscalationStatus.PENDING }
+    val navColors = NavigationBarItemDefaults.colors(
+        selectedIconColor = AccentBlue,
+        selectedTextColor = AccentBlue,
+        unselectedIconColor = LabelTertiary,
+        unselectedTextColor = LabelTertiary,
+        indicatorColor = Color.Transparent
+    )
 
     Scaffold(
-        topBar = {
-            CenterAlignedTopAppBar(
-                title = {
-                    Column {
-                        Text(
-                            text = "Tangled Land Audit",
-                            style = MaterialTheme.typography.titleMedium,
-                            fontWeight = FontWeight.Bold
-                        )
-                    }
-                },
-                colors = TopAppBarDefaults.topAppBarColors(
-                    containerColor = MaterialTheme.colorScheme.surface
-                )
-            )
-        },
+        containerColor = CanvasBlack,
         bottomBar = {
-            NavigationBar(containerColor = MaterialTheme.colorScheme.surface) {
-                NavigationBarItem(
-                    selected = activeTab == AppTab.INTAKE,
-                    onClick = { activeTab = AppTab.INTAKE },
-                    icon = { Icon(Icons.Default.DocumentScanner, contentDescription = null) },
-                    label = { Text(AppTab.INTAKE.label) }
-                )
-                NavigationBarItem(
-                    selected = activeTab == AppTab.AUDIT,
-                    onClick = { activeTab = AppTab.AUDIT },
-                    icon = {
-                        BadgedBox(
-                            badge = {
-                                val count = activeBundle?.documents?.size ?: 0
-                                if (count > 0) Badge { Text("$count") }
-                            }
-                        ) {
-                            Icon(Icons.Default.AccountTree, contentDescription = null)
+            Column {
+                HorizontalDivider(thickness = 0.5.dp, color = HairlineDivider)
+                NavigationBar(
+                    containerColor = NavBarDark,
+                    tonalElevation = 0.dp
+                ) {
+                    NavigationBarItem(
+                        selected = activeTab == AppTab.SCAN,
+                        onClick = { activeTab = AppTab.SCAN },
+                        colors = navColors,
+                        icon = { Icon(Icons.Default.DocumentScanner, contentDescription = null) },
+                        label = {
+                            Text(
+                                text = AppTab.SCAN.label,
+                                fontSize = 11.sp,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
+                            )
                         }
-                    },
-                    label = { Text(AppTab.AUDIT.label) }
-                )
-                NavigationBarItem(
-                    selected = activeTab == AppTab.VLM,
-                    onClick = {
-                        refreshQueue()
-                        activeTab = AppTab.VLM
-                    },
-                    icon = {
-                        BadgedBox(
-                            badge = {
-                                if (pendingVlmCount > 0) Badge { Text("$pendingVlmCount") }
-                            }
-                        ) {
-                            Icon(Icons.Default.CloudQueue, contentDescription = null)
+                    )
+                    NavigationBarItem(
+                        selected = activeTab == AppTab.CASES,
+                        onClick = { activeTab = AppTab.CASES },
+                        colors = navColors,
+                        icon = { Icon(Icons.Default.AccountTree, contentDescription = null) },
+                        label = {
+                            Text(
+                                text = AppTab.CASES.label,
+                                fontSize = 11.sp,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
+                            )
                         }
-                    },
-                    label = { Text(AppTab.VLM.label) }
-                )
+                    )
+                    NavigationBarItem(
+                        selected = activeTab == AppTab.QUEUE,
+                        onClick = {
+                            refreshQueue()
+                            activeTab = AppTab.QUEUE
+                        },
+                        colors = navColors,
+                        icon = {
+                            BadgedBox(
+                                badge = {
+                                    if (pendingVlmCount > 0) {
+                                        Badge(
+                                            containerColor = AccentAmber,
+                                            contentColor = Color.Black
+                                        ) {
+                                            Text("$pendingVlmCount", maxLines = 1)
+                                        }
+                                    }
+                                }
+                            ) {
+                                Icon(Icons.Default.CloudQueue, contentDescription = null)
+                            }
+                        },
+                        label = {
+                            Text(
+                                text = AppTab.QUEUE.label,
+                                fontSize = 11.sp,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
+                            )
+                        }
+                    )
+                }
             }
         }
     ) { innerPadding ->
@@ -459,14 +494,18 @@ fun LandOcrAppShell() {
                 .padding(innerPadding)
         ) {
             when (activeTab) {
-                AppTab.INTAKE -> IntakeAndOcrTab(
+                AppTab.SCAN -> IntakeAndOcrTab(
                     selectedSourceLabel = selectedSourceLabel,
-                    suggestedHint = suggestedHint,
                     selectedHint = selectedHint,
                     onHintSelected = { newHint ->
                         selectedHint = newHint
                         originalBitmap?.let { bmp ->
-                            loadSingleBitmapForPreview(bmp, selectedSourceLabel.ifBlank { "document" }, newHint)
+                            loadSingleBitmapForPreview(
+                                bmp,
+                                selectedSourceLabel.ifBlank { "document" },
+                                newHint,
+                                clearExistingOcr = false
+                            )
                         }
                     },
                     enableShadowFlattening = enableShadowFlattening,
@@ -475,14 +514,6 @@ fun LandOcrAppShell() {
                     onToggleDeskew = { enableDeskew = it },
                     cameraQueue = cameraQueue,
                     onOpenCamera = { showCamera = true },
-                    onMoveCameraPage = { from, to ->
-                        if (from in cameraQueue.indices && to in cameraQueue.indices) {
-                            val mutable = cameraQueue.toMutableList()
-                            val moved = mutable.removeAt(from)
-                            mutable.add(to, moved)
-                            cameraQueue = mutable
-                        }
-                    },
                     onRemoveCameraPage = { idx ->
                         if (idx in cameraQueue.indices) {
                             cameraQueue = cameraQueue.toMutableList().apply { removeAt(idx) }
@@ -501,6 +532,9 @@ fun LandOcrAppShell() {
                     onPickBatchBundle = {
                         batchLauncher.launch(arrayOf("image/*", "application/pdf"))
                     },
+                    onCancelBatch = {
+                        batchJob?.cancel()
+                    },
                     isProcessingSingle = isProcessingSingle,
                     ocrProgressText = ocrProgressText,
                     batchProgress = batchProgress,
@@ -508,13 +542,9 @@ fun LandOcrAppShell() {
                     preprocessResult = preprocessResult,
                     ocrResult = ocrResult,
                     extractionBundle = extractionBundle,
+                    isAddedToCase = isCurrentScanAdded,
+                    isQueuedForVlm = isCurrentScanQueuedVlm,
                     onRunOfflineOcr = ::runOcrOnCurrentSource,
-                    onRunExtraction = {
-                        val res = ocrResult ?: return@IntakeAndOcrTab
-                        val label = selectedSourceLabel.ifBlank { res.sourceLabel }
-                        extractionBundle = DeterministicFieldExtractor.extractBundle(res, label)
-                        statusMessage = "Structured JSON extracted"
-                    },
                     onAddToBundle = {
                         val extracted = extractionBundle ?: return@IntakeAndOcrTab
                         scope.launch {
@@ -533,7 +563,8 @@ fun LandOcrAppShell() {
                                 }
                             }
                             refreshBundlesAndReport(activeBundleId)
-                            statusMessage = "Added ${extracted.sourceFile} to $activeBundleId"
+                            isCurrentScanAdded = true
+                            statusMessage = "Added to $activeBundleId"
                         }
                     },
                     onEnqueueVlm = {
@@ -552,15 +583,16 @@ fun LandOcrAppShell() {
                                 )
                             }
                             refreshQueue()
-                            statusMessage = "Enqueued ${res.sourceLabel} for Hybrid VLM fallback"
+                            isCurrentScanQueuedVlm = true
+                            statusMessage = "Saved to VLM Queue"
                         }
                     },
                     activeBundleDocCount = activeBundle?.documents?.size ?: 0,
-                    onOpenCaseTab = { activeTab = AppTab.AUDIT },
+                    onOpenCaseTab = { activeTab = AppTab.CASES },
                     statusMessage = statusMessage
                 )
 
-                AppTab.AUDIT -> CaseAndAuditTab(
+                AppTab.CASES -> CaseAndAuditTab(
                     activeBundleId = activeBundleId,
                     activeBundle = activeBundle,
                     savedBundles = savedBundles,
@@ -582,11 +614,17 @@ fun LandOcrAppShell() {
                         refreshBundlesAndReport(activeBundleId)
                     },
                     onRunReconciliation = { refreshBundlesAndReport(activeBundleId) },
+                    onClearActiveBundle = {
+                        bundleStore.removeBundle(activeBundleId)
+                        bundleStore.saveBundle(CaseBundle(bundleId = activeBundleId))
+                        refreshBundlesAndReport(activeBundleId)
+                    },
+                    onGoToScan = { activeTab = AppTab.SCAN },
                     onExportReportJson = { bundleStore.exportReportJson(it) },
                     onExportTemenosJson = { bundleStore.exportTemenosJson(it.temenosCollateralBridge) }
                 )
 
-                AppTab.VLM -> VlmQueueTab(
+                AppTab.QUEUE -> VlmQueueTab(
                     jobs = vlmJobs,
                     vlmConfig = vlmConfig,
                     onUpdateVlmConfig = { vlmConfig = it },

@@ -2,7 +2,9 @@
 
 Offline-first Tamil + English mobile OCR, structured land-record extraction, FMB boundary geometry analysis, and cross-document collateral reconciliation (`Android / Kotlin / Jetpack Compose`).
 
-![Tangled Land Audit 3-Tab Dark UI](docs/phase5_phone_home.png)
+| Scan Tab (`Scan`) | Cases Tab (`Cases`) | Queue Tab (`Queue`) |
+|:---:|:---:|:---:|
+| ![Scan Tab](docs/phase_r1_scan_home.png) | ![Cases Tab](docs/phase_r2_cases_tab.png) | ![Queue Tab](docs/phase_r3_queue_tab.png) |
 
 ---
 
@@ -54,21 +56,19 @@ This project processes scanned PDFs, camera captures, handwritten Tamil VAO Adan
 
 ---
 
-## App Walkthrough (3-Tab Dark-Mode UI)
+## App Walkthrough (Apple-Minimal 3-Tab Dark UI)
 
-1. **`Intake & OCR` ([IntakeAndOcrTab.kt](android-ocr-app/app/src/main/java/com/landocr/ui/IntakeAndOcrTab.kt)):**
-   - **Multi-Page Camera Queue** (CameraX capture strip with reorder/delete + batch OCR), single **Image** / **PDF** intake, and **Batch Import Bundle** (`OpenMultipleDocuments`) with live per-file progress (`Processing X / Y`).
-   - Smart filename/MIME `DocumentHint` auto-suggestion (`Printed Form / Deed`, `Handwritten Note`, `FMB Sketch`), `Shadow flatten` & `Deskew` toggles, **Enhanced vs Original** preview, OCR script split (`TAMIL` / `LATIN` / `MIXED_TAMIL_LATIN`), confidence/latency pills, and on-device `GeminiDocumentExtraction` JSON inspection.
-2. **`Case & Audit` ([CaseAndAuditTab.kt](android-ocr-app/app/src/main/java/com/landocr/ui/CaseAndAuditTab.kt)):**
-   - **Saved Bundles Switcher** + **`LIVE_ON_DEVICE` Verdict Banner** (`COLLATERAL_ELIGIBLE`, `COLLATERAL_HOLD`, `COLLATERAL_REJECT`, score `0..100`).
-   - **3-Role Segmented Switcher** over the reconciled `BundleReconciliationReport`:
-     - **`Family (TA/EN)`:** Bilingual Tamil + English plain-language status, prioritized next steps, and legal disclaimer ([BilingualSummaryFormatter.kt](android-ocr-app/app/src/main/java/com/landocr/export/BilingualSummaryFormatter.kt)).
-     - **`Audit & Graph`:** Survey lineage (`Old -> Resurvey`), entity clusters, sorted discrepancies with evidence sources and court-pattern refs, plus a separate **`OCR Confusion Candidates (Non-Dispute)`** card (`142/38 ↔ 142/3B`, `205/18 ↔ 205/1B`).
-     - **`Bank / Temenos`:** `TemenosCollateralBridge` payload (`riskTier`, `eligibleLtvPercent`, `evaluatedExtentAcres` vs `deedExtentAcres`, `collateralCureChecklist`) + JSON copy/share.
-   - **Co-Heir Consensus Packet:** Shareable WhatsApp/SMS checklist (`Intent.ACTION_SEND`) and JSON export.
-3. **`VLM Queue` ([VlmQueueTab.kt](android-ocr-app/app/src/main/java/com/landocr/ui/VlmQueueTab.kt)):**
-   - Persistent offline queue (`filesDir/vlm_queue/`) with scaled JPEG thumbnails, `fallbackReasons`, Retry/Delete, and queue manifest JSON export.
-   - Collapsible **Hybrid VLM Connection** defaulting strictly to **`Offline Only`**, with runtime-only `Proxy URL` or `Gemini Direct` fields (zero hardcoded keys).
+1. **`Scan` ([IntakeAndOcrTab.kt](android-ocr-app/app/src/main/java/com/landocr/ui/IntakeAndOcrTab.kt)):**
+   - **2×2 Quick Intake Grid** (`Camera`, `Photo`, `PDF`, `Bundle`) with cancelable multi-PDF batch progress banner and horizontal multi-page CameraX thumbnail queue.
+   - Compact `Printed | Handwritten | FMB` segmented selector, `Options` bottom sheet (`Shadow Flatten`, `Deskew`), `Before / After` preview toggle, full-screen zoom sheet, and progressive-disclosure `EXTRACTION SUMMARY` rows (`TextReaderSheet` modals for Raw OCR Text, Structured JSON, and Observed Anomalies).
+2. **`Cases` ([CaseAndAuditTab.kt](android-ocr-app/app/src/main/java/com/landocr/ui/CaseAndAuditTab.kt)):**
+   - **`Saved` Cases Bottom Sheet** (`CaseBundleStore`) + Apple Wallet-style **Hero Verdict Card** (`Eligible` / `On Hold` / `Rejected`, `0..100` score, 3-column metadata strip).
+   - **`Family | Audit | Bank` Segmented Control**:
+     - **`Family`:** Bilingual Tamil + English plain-language summary, prioritized action steps, and Co-Heir Consensus Share Sheet (`Intent.ACTION_SEND`, [BilingualSummaryFormatter.kt](android-ocr-app/app/src/main/java/com/landocr/export/BilingualSummaryFormatter.kt)).
+     - **`Audit`:** Survey lineage & extent comparison, scannable Discrepancy rows opening a `Discrepancy Detail` sheet, isolated **`OCR Confusion Notes (Non-Dispute)`** (`142/38 ↔ 142/3B`, `205/18 ↔ 205/1B`), and Entities / Source Documents sheets.
+     - **`Bank`:** `TemenosCollateralBridge` assessment rows (`riskTier`, `eligibleLtvPercent`, evaluated vs. deed extent), numbered cure checklist, and monospace JSON reader sheets.
+3. **`Queue` ([VlmQueueTab.kt](android-ocr-app/app/src/main/java/com/landocr/ui/VlmQueueTab.kt)):**
+   - Apple Settings-style `Connection` rows (`Offline Only`, `Proxy URL`, `Gemini Direct` with runtime-only memory config) and `Escalated Documents` list with a `Job Detail` bottom sheet (saved JPEG crop thumbnail, fallback reasons, Retry/Remove, Draft JSON reader) and `Queue Manifest JSON` export.
 
 ---
 
@@ -98,10 +98,10 @@ This project processes scanned PDFs, camera captures, handwritten Tamil VAO Adan
 |---|---|---|
 | Device & ABI | OnePlus `CPH2585`, Android 17 (`arm64-v8a`) | `adb` serial `1a19f4d9` |
 | JVM Unit Tests (`testDebugUnitTest`) | **`39 / 39` passed** (`0` failed, `0` skipped) | 14 test classes ([phase5_handoff.md](docs/phase5_handoff.md)) |
-| Instrumented Tests (`connectedDebugAndroidTest`) | **`2 / 2` passed** (`EndToEndBundlePipelineTest` `17.629 s`, `OnDeviceOcrSmokeTest` `15.374 s`) | Full offline OCR -> FMB -> Reconciler -> Store -> Formatter |
+| Instrumented Tests (`connectedDebugAndroidTest`) | **`2 / 2` passed** (`EndToEndBundlePipelineTest` `17.846 s`, `OnDeviceOcrSmokeTest` `15.467 s`) | Full offline OCR -> FMB -> Reconciler -> Store -> Formatter |
 | Cold `TessBaseAPI` Init (`tam+eng`) | **`167 ms`** observed (`OnDeviceOcrSmokeTest` logcat) | Copies `tessdata` once + initializes native LSTM |
 | Tamil Handwritten VAO Adangal Timing | **`1,733 ms`** OCR (`initMs=88`, `setImageMs=13`, `utf8TextMs=1568`, `iteratorMs=7`, `162` blocks) | Logged in [phase3_handoff.md](docs/phase3_handoff.md) |
-| Cold App Launch (`am start -W`) | **`982 ms`** (`WaitTime: 986 ms`) | Measured on `com.landocr/.MainActivity` |
+| Cold App Launch (`am start -W`) | **`811 ms`** (`WaitTime: 818 ms`) | Measured on `com.landocr/.MainActivity` |
 | Memory Footprint (`dumpsys meminfo`) | **`120,684 KB` (`117.86 MB`)** `TOTAL PSS` | Native Heap `7,180 KB`, Dalvik `5,072 KB`, Graphics `16,880 KB` |
 | Debug APK Size (`assembleDebug`) | **`58,282,090` bytes (`55.58 MB`)** | Includes 4-ABI Tesseract `.so` + `7.01 MB` `tessdata_fast` |
 
@@ -141,7 +141,7 @@ Doc-OCR/
 │           │       ├── ocr/                  # TesseractOcrEngine, TessDataManager, MultiPageOcrPipeline, ScriptDetector, VlmFallbackRouter
 │           │       ├── preprocess/           # ImagePreprocessorCore, DocumentPreprocessor, PreprocessModels
 │           │       ├── reconcile/            # EntityAndSurveyResolver, CrossDocReconciler, CaseBundleStore, ReconciliationModels
-│           │       ├── ui/                   # Theme, UiHelpers, IntakeAndOcrTab, CaseAndAuditTab, VlmQueueTab, LandOcrAppShell
+│           │       ├── ui/                   # Theme, AppleComponents, UiHelpers, IntakeAndOcrTab, CaseAndAuditTab, VlmQueueTab, LandOcrAppShell
 │           │       └── vlm/                  # OfflineEscalationQueue, HttpProxyVlmClient, GeminiDirectVlmClient, EscalationModels
 │           └── test/java/com/landocr/        # 39 pure-JVM unit tests across 14 classes
 ├── docs/
@@ -149,7 +149,7 @@ Doc-OCR/
 │   ├── phase2_ocr_benchmark.json, phase2_handoff.md, & phase2_ocr_samples/
 │   ├── phase3_extraction_eval.json, phase3_handoff.md, & phase3_extracted_samples/
 │   ├── phase4_reconciliation_eval.json, phase4_handoff.md, & phase4_bundle_outputs/
-│   └── phase5_handoff.md & phase5_phone_home.png
+│   └── phase5_handoff.md & phase_r{1,2,3}_*.png
 └── scripts/
     ├── audit_dataset.py
     ├── benchmark_ocr_phase2.py

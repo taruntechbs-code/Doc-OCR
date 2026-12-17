@@ -9,68 +9,77 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 
-val StatusEligibleGreen = Color(0xFF4ADE80)
-val StatusEligibleBg = Color(0xFF0D2818)
-val StatusHoldAmber = Color(0xFFFBBF24)
-val StatusHoldBg = Color(0xFF2B1F09)
-val StatusRejectRed = Color(0xFFF87171)
-val StatusRejectBg = Color(0xFF2E1215)
-val AccentCyan = Color(0xFF38BDF8)
-val AccentCyanBg = Color(0xFF0C2638)
-val SurfaceElevated = Color(0xFF161E2B)
-val SurfaceBorder = Color(0xFF243044)
-val MutedSlate = Color(0xFF94A3B8)
+// Apple-minimal OLED dark palette
+val CanvasBlack = Color(0xFF000000)
+val NavBarDark = Color(0xFF0B0B0D)
+val SurfaceGrouped = Color(0xFF1C1C1E)
+val SurfaceElevated = Color(0xFF2C2C2E)
+val HairlineDivider = Color(0xFF2C2C2E)
+val LabelPrimary = Color(0xFFFFFFFF)
+val LabelSecondary = Color(0xFF98989F)
+val LabelTertiary = Color(0xFF636366)
+
+val AccentBlue = Color(0xFF0A84FF)
+val AccentGreen = Color(0xFF30D158)
+val AccentAmber = Color(0xFFFF9F0A)
+val AccentRed = Color(0xFFFF453A)
 
 private val LandOcrDarkColorScheme = darkColorScheme(
-    primary = StatusEligibleGreen,
-    onPrimary = Color(0xFF052E16),
-    primaryContainer = Color(0xFF14532D),
-    onPrimaryContainer = Color(0xFFBBF7D0),
-    secondary = AccentCyan,
-    onSecondary = Color(0xFF082F49),
-    secondaryContainer = Color(0xFF0C4A6E),
-    onSecondaryContainer = Color(0xFFBAE6FD),
-    tertiary = StatusHoldAmber,
-    onTertiary = Color(0xFF451A03),
-    background = Color(0xFF090D12),
-    onBackground = Color(0xFFF1F5F9),
-    surface = Color(0xFF111827),
-    onSurface = Color(0xFFF8FAFC),
-    surfaceVariant = Color(0xFF1E293B),
-    onSurfaceVariant = MutedSlate,
-    outline = SurfaceBorder,
-    error = StatusRejectRed,
-    onError = Color(0xFF450A0A)
+    primary = AccentBlue,
+    onPrimary = Color.White,
+    primaryContainer = Color(0xFF0D2D4D),
+    onPrimaryContainer = Color(0xFFD6EAFF),
+    secondary = AccentGreen,
+    onSecondary = Color(0xFF03210D),
+    secondaryContainer = Color(0xFF0E2F18),
+    onSecondaryContainer = Color(0xFFC8F7D4),
+    tertiary = AccentAmber,
+    onTertiary = Color(0xFF2A1800),
+    background = CanvasBlack,
+    onBackground = LabelPrimary,
+    surface = SurfaceGrouped,
+    onSurface = LabelPrimary,
+    surfaceVariant = SurfaceElevated,
+    onSurfaceVariant = LabelSecondary,
+    outline = HairlineDivider,
+    error = AccentRed,
+    onError = Color.White
 )
 
 private val LandOcrTypography = Typography(
+    headlineLarge = TextStyle(
+        fontSize = 30.sp,
+        fontWeight = FontWeight.Bold,
+        letterSpacing = (-0.6).sp,
+        lineHeight = 36.sp
+    ),
     headlineSmall = TextStyle(
         fontSize = 20.sp,
         fontWeight = FontWeight.SemiBold,
-        letterSpacing = (-0.2).sp
+        letterSpacing = (-0.3).sp
     ),
     titleMedium = TextStyle(
-        fontSize = 15.sp,
+        fontSize = 16.sp,
+        fontWeight = FontWeight.SemiBold,
+        letterSpacing = (-0.1).sp
+    ),
+    titleSmall = TextStyle(
+        fontSize = 14.sp,
         fontWeight = FontWeight.SemiBold,
         letterSpacing = 0.sp
     ),
-    titleSmall = TextStyle(
-        fontSize = 13.sp,
-        fontWeight = FontWeight.SemiBold,
-        letterSpacing = 0.1.sp
-    ),
     bodyMedium = TextStyle(
-        fontSize = 13.sp,
-        lineHeight = 18.sp
+        fontSize = 14.sp,
+        lineHeight = 19.sp
     ),
     bodySmall = TextStyle(
-        fontSize = 11.sp,
+        fontSize = 12.sp,
         lineHeight = 16.sp
     ),
     labelMedium = TextStyle(
-        fontSize = 11.sp,
+        fontSize = 12.sp,
         fontWeight = FontWeight.Medium,
-        letterSpacing = 0.3.sp
+        letterSpacing = 0.1.sp
     )
 )
 
